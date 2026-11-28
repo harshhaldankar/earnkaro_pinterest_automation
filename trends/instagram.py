@@ -134,6 +134,26 @@ def _diagnose():
             print(f"[IG] {label}: error {e}")
 
 
+def _token_expiry():
+    """Say when the token runs out, with a warning in the run a week before (a short-lived token from the
+    Graph API Explorer lasts an hour; an extended user token 60 days; a Page token from it never)."""
+    if _ig_login():
+        return
+    try:
+        exp = _api("GET", "debug_token", input_token=os.getenv("IG_ACCESS_TOKEN", ""))["data"].get("expires_at", 0)
+    except RuntimeError:
+        return
+    if not exp:
+        print("[IG] Token: never expires")
+        return
+    left = datetime.fromtimestamp(exp, IST) - datetime.now(IST)
+    when = datetime.fromtimestamp(exp, IST).strftime("%d %b %Y %H:%M IST")
+    print(f"[IG] Token expires {when}")
+    if left < timedelta(days=7):
+        print(f"::warning::The Instagram token expires {when}. Replace the IG_ACCESS_TOKEN secret with a Page token "
+              "that never expires before then, or Instagram posting stops.")
+
+
 def check() -> int:
     try:
         _api("GET", "me", fields="id")
@@ -148,6 +168,13 @@ def check() -> int:
                   "  3. business.facebook.com > Account quality: any restriction on the business or Page\n"
                   "Posting resumes on its own once Meta lifts the block (the token doesn't need changing).")
             return 1
+        if "code 190" in str(e) or "expired" in str(e).lower():  # the token ran out or was logged out
+            print(f"[IG] Meta's answer: {e}")
+            print("::error::The Instagram token has expired, so nothing can post. Make a new one that doesn't run out "
+                  "(Graph API Explorer > long-lived user token > the Page's token from me/accounts) and put it in "
+                  "the IG_ACCESS_TOKEN secret.")
+            return 1
+    _token_expiry()
     uid = ig_user_id()
     if not uid:
         print("[IG] Couldn't find an Instagram professional account this token may post to. What Facebook says:")
