@@ -404,6 +404,8 @@ def main() -> int:
         dest.unlink(missing_ok=True)  # the next try makes a fresh copy; don't leave unused videos on the site
         commit_and_push(f"Instagram: posting {key} failed", [str(POSTED_FILE), "docs"])
         # the reel stays in the inbox for the next run; meanwhile the day still gets a post
+        if any(p["ok"] and p.get("link") and p["at"].startswith(today) for p in posted):
+            return 1  # something already went out today: no extra carousel
         print("[IG] Posting a carousel instead, so today isn't empty")
         r = post_carousel(posted)
         return 1 if r is None else r
