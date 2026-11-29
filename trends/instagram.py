@@ -58,7 +58,8 @@ def _api(method: str, path: str, **params):
     if "error" in data:
         err = data["error"]
         codes = ", ".join(f"{k} {err[k]}" for k in ("type", "code", "error_subcode") if err.get(k))
-        raise RuntimeError(f"{err.get('message', err)}" + (f" ({codes})" if codes else ""))
+        extra = " - ".join(err[k] for k in ("error_user_title", "error_user_msg") if err.get(k))
+        raise RuntimeError(f"{err.get('message', err)}" + (f" ({codes})" if codes else "") + (f": {extra}" if extra else ""))
     return data
 
 
@@ -241,19 +242,30 @@ def publish_reel(video_url: str, caption: str) -> str:
     uid = ig_user_id()
     if not uid:
         raise RuntimeError("no Instagram account is linked to the Facebook Page in IG_USER_ID")
-    container = _api("POST", f"{uid}/media", media_type="REELS", video_url=video_url, caption=caption,
-                     share_to_feed="true")["id"]
-    for _ in range(60):  # up to 10 minutes
-        status = _api("GET", container, fields="status_code,status").get("status_code")
-        if status == "FINISHED":
-            break
-        if status in ("ERROR", "EXPIRED"):
-            raise RuntimeError(f"Instagram couldn't process the video ({status})")
-        time.sleep(10)
-    else:
-        raise RuntimeError("Instagram took too long to process the video")
-    media_id = _api("POST", f"{uid}/media_publish", creation_id=container)["id"]
-    return _api("GET", media_id, fields="permalink").get("permalink", media_id)
+    for attempt in (1, 2):  # Meta's advice for its unexplained errors: try once more with a new container
+        step = "upload"
+        try:
+            container = _api("POST", f"{uid}/media", media_type="REELS", video_url=video_url, caption=caption,
+                             share_to_feed="true")["id"]
+            step = "processing"
+            for _ in range(60):  # up to 10 minutes
+                st = _api("GET", container, fields="status_code,status")
+                if st.get("status_code") == "FINISHED":
+                    break
+                if st.get("status_code") in ("ERROR", "EXPIRED"):
+                    raise RuntimeError(f"Instagram couldn't process the video ({st.get('status')})")
+                time.sleep(10)
+            else:
+                raise RuntimeError("Instagram took too long to process the video")
+            step = "publish"
+            time.sleep(5)
+            media_id = _api("POST", f"{uid}/media_publish", creation_id=container)["id"]
+            return _api("GET", media_id, fields="permalink").get("permalink", media_id)
+        except RuntimeError as e:
+            print(f"[IG] Reel {step} failed (try {attempt}): {e}")
+            if attempt == 2:
+                raise RuntimeError(f"{step}: {e}") from None
+            time.sleep(60)
 
 
 def publish_story(image_url: str) -> str:
