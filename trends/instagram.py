@@ -59,6 +59,8 @@ def _api(method: str, path: str, **params):
         err = data["error"]
         codes = ", ".join(f"{k} {err[k]}" for k in ("type", "code", "error_subcode") if err.get(k))
         extra = " - ".join(err[k] for k in ("error_user_title", "error_user_msg") if err.get(k))
+        if err.get("fbtrace_id"):  # Meta's reference for this error (for a bug report); not a secret
+            extra += f" [fbtrace_id {err['fbtrace_id']}]"
         raise RuntimeError(f"{err.get('message', err)}" + (f" ({codes})" if codes else "") + (f": {extra}" if extra else ""))
     return data
 
