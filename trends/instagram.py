@@ -401,8 +401,12 @@ def main() -> int:
         posted.append({"key": key, "file": video.name, "at": datetime.now(IST).isoformat(timespec="minutes"),
                        "ok": False, "error": str(e)[:300]})
         POSTED_FILE.write_text(json.dumps(posted, ensure_ascii=False, indent=1), encoding="utf-8")
+        dest.unlink(missing_ok=True)  # the next try makes a fresh copy; don't leave unused videos on the site
         commit_and_push(f"Instagram: posting {key} failed", [str(POSTED_FILE), "docs"])
-        return 1
+        # the reel stays in the inbox for the next run; meanwhile the day still gets a post
+        print("[IG] Posting a carousel instead, so today isn't empty")
+        r = post_carousel(posted)
+        return 1 if r is None else r
 
     print(f"[IG] Posted: {link}")
     posted.append({"key": key, "file": video.name, "at": datetime.now(IST).isoformat(timespec="minutes"),
