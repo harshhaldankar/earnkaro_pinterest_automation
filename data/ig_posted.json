@@ -217,5 +217,12 @@
   "link": "https://www.instagram.com/reel/DgVQY9WI9TW/",
   "video": "https://harshhaldankar.github.io/Getyourdeal/looks/2026-11-23-men-racing-jacket-street-look/ai-reel-2026-11-23-men-racing-jacket-street-look-20261129-2202.mp4",
   "by_hand": true
+ },
+ {
+  "key": "reel-2026-11-23-women-puffer-jacket-joggers",
+  "file": "gemini_generated_video_82d077ee.mp4",
+  "at": "2026-11-29T22:13+05:30",
+  "ok": false,
+  "error": "publish: Fatal (type OAuthException, code -1, error_subcode 2207085): Generic Internal Error - An internal server error occurred. Please try again later."
  }
 ]
