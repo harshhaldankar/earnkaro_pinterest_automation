@@ -12,6 +12,7 @@ website is deployed first. Needs IG_USER_ID and IG_ACCESS_TOKEN (a Page token, w
 """
 import json
 import os
+import re
 import shutil
 import sys
 import time
@@ -335,6 +336,62 @@ def post_carousel(posted: list):
     return 0 if entry["ok"] else 1
 
 
+REEL_REFUSED = "2207085"  # Meta's "Generic Internal Error" on publishing a reel from the API
+
+
+def hand_over(key: str, url: str, caption: str):
+    """Instagram won't take the reel from the API: put the finished video and its caption in the run's
+    summary so it can be posted by hand from a phone, then marked with the workflow's posted_link."""
+    note = (f"## 📱 Post this reel by hand\n\nInstagram is refusing reels from the API (a problem on Meta's side; "
+            f"carousels still post). Posting from the Instagram app works.\n\n"
+            f"1. **Download the video:** {url}\n2. In Instagram, make a new reel with it: **no music**, and turn on "
+            f"**Advanced settings → AI label**\n3. Paste this caption:\n\n```\n{caption}\n```\n\n"
+            f"4. Then run **3 · Instagram reel** with **posted_link** = the reel's link, so it's marked as posted "
+            f"(and goes to Pinterest as a video pin).\n")
+    if os.getenv("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+            f.write(note)
+    print(f"::warning::Instagram refused the reel from the API; post it by hand. Video: {url} "
+          "(steps and caption in this run's summary)")
+
+
+def mark_posted_by_hand(link: str) -> int:
+    """The reel waiting to be posted by hand (the latest one Instagram refused) was posted from the app:
+    record it like an API post, take it out of the inbox and queue its Pinterest video pin."""
+    if not re.match(r"https://(www\.)?instagram\.com/(reel|p)/[\w-]+", link or ""):
+        print("::error::posted_link should be the reel's Instagram link, like https://www.instagram.com/reel/ABC123/")
+        return 1
+    posted = _load(POSTED_FILE, [])
+    done = {p["key"] for p in posted if p.get("ok") and p.get("key", "").startswith("reel-")}
+    waiting = [p for p in posted if p.get("by_hand") == "needed" and p["key"] not in done]
+    if not waiting:
+        print("::error::No reel is waiting to be posted by hand.")
+        return 1
+    w = waiting[-1]
+    key = w["key"]
+    folder = INBOX / key
+    shots = [f for f in folder.iterdir() if f.suffix.lower() in VIDEO_TYPES] if folder.exists() else []
+    dest = Path("docs") / w["video"].split(f"{site.SITE_URL}/", 1)[1]
+    from trends import video as tv, weekly
+    if not dest.exists() and shots:  # the copy on the site was removed: make it again
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        if not tv.finish_voice(tv.upload_order(shots), str(dest)):
+            shutil.copy2(shots[0], dest)
+    posted.append({"key": key, "file": w.get("file", ""), "at": datetime.now(IST).isoformat(timespec="minutes"),
+                   "ok": True, "link": link, "video": w["video"], "by_hand": "posted"})
+    POSTED_FILE.write_text(json.dumps(posted, ensure_ascii=False, indent=1), encoding="utf-8")
+    for f in shots:
+        f.unlink(missing_ok=True)
+    found, look = tv.find(key), weekly.find(key)
+    if dest.exists():
+        queue_video_pin(key, dest, found, look)
+    if look:
+        site.write_looks()
+    commit_and_push(f"Instagram: {key} posted by hand", [str(POSTED_FILE), "inbox", "docs", str(VIDEO_PINS_FILE)])
+    print(f"[IG] Marked {key} as posted: {link}")
+    return 0
+
+
 def main() -> int:
     if not os.getenv("IG_USER_ID") or not os.getenv("IG_ACCESS_TOKEN"):
         print("[IG] IG_USER_ID / IG_ACCESS_TOKEN not set; nothing posted.")
@@ -350,6 +407,10 @@ def main() -> int:
         return 0
     if not force and any(p["ok"] and p.get("link") and p["at"].startswith(today) for p in posted):
         print("[IG] Already posted a reel today.")
+        return 0
+    if not force and any(p.get("by_hand") == "needed" and p["at"].startswith(today) for p in posted):
+        print("[IG] Instagram refused today's reel from the API; it's waiting to be posted by hand "
+              "(see the earlier run's summary). Not trying again today.")
         return 0
     # (a fresh checkout gives every file the same time, so this is effectively kit order: slug-1, slug-2...)
     videos = sorted((p for p in INBOX.glob("*/*") if p.suffix.lower() in VIDEO_TYPES),
@@ -400,17 +461,23 @@ def main() -> int:
         link = publish_reel(url, caption)
     except Exception as e:
         print(f"[IG] Posting failed: {e}")
+        refused = REEL_REFUSED in str(e)  # Meta refuses reels from the API (since Nov 27 2026); by hand works
         posted.append({"key": key, "file": video.name, "at": datetime.now(IST).isoformat(timespec="minutes"),
-                       "ok": False, "error": str(e)[:300]})
+                       "ok": False, "error": str(e)[:300], **({"by_hand": "needed", "video": url} if refused else {})})
         POSTED_FILE.write_text(json.dumps(posted, ensure_ascii=False, indent=1), encoding="utf-8")
-        dest.unlink(missing_ok=True)  # the next try makes a fresh copy; don't leave unused videos on the site
+        if refused:
+            hand_over(key, url, caption)
+        else:
+            dest.unlink(missing_ok=True)  # the next try makes a fresh copy; don't leave unused videos on the site
         commit_and_push(f"Instagram: posting {key} failed", [str(POSTED_FILE), "docs"])
         # the reel stays in the inbox for the next run; meanwhile the day still gets a post
         if any(p["ok"] and p.get("link") and p["at"].startswith(today) for p in posted):
             return 1  # something already went out today: no extra carousel
         print("[IG] Posting a carousel instead, so today isn't empty")
         r = post_carousel(posted)
-        return 1 if r is None else r
+        if r is None:
+            print("[IG] No outfit looks left for a carousel (make this week's look images from the kit)")
+        return (0 if refused else 1) if r is None else r
 
     print(f"[IG] Posted: {link}")
     posted.append({"key": key, "file": video.name, "at": datetime.now(IST).isoformat(timespec="minutes"),
@@ -453,6 +520,8 @@ def queue_video_pin(key: str, video: Path, found, look):
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
+    if "--posted" in sys.argv:
+        sys.exit(mark_posted_by_hand(sys.argv[sys.argv.index("--posted") + 1].strip()))
     if "--check" in sys.argv:
         refresh_token()
         sys.exit(check())

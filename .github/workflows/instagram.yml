@@ -14,6 +14,10 @@ on:
         description: "Post even if a reel already went out today"
         type: boolean
         default: false
+      posted_link:
+        description: "Posted the waiting reel by hand? Paste its Instagram link to mark it as posted"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -45,9 +49,11 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           WEBSITE_DEPLOY_TOKEN: ${{ secrets.WEBSITE_DEPLOY_TOKEN }}
           FORCE: ${{ inputs.force && '1' || '0' }}
+          POSTED_LINK: ${{ inputs.posted_link }}
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          if [ -n "$POSTED_LINK" ]; then python -m trends.instagram --posted "$POSTED_LINK"; exit; fi
           python -m trends.instagram --check   # fails here if the token or account ID is wrong
           python -m trends.instagram
 
