@@ -238,5 +238,12 @@
   "at": "2026-11-30T19:06+05:30",
   "ok": false,
   "error": "publish: Fatal (type OAuthException, code -1, error_subcode 2207085): Generic Internal Error - An internal server error occurred. Please try again later. [fbtrace_id AAKDiqtSFKaTSeosZ1J1q8_]"
+ },
+ {
+  "key": "reel-2026-11-23-women-puffer-jacket-joggers",
+  "file": "gemini_generated_video_82d077ee.mp4",
+  "at": "2026-11-30T19:36+05:30",
+  "ok": false,
+  "error": "publish: Fatal (type OAuthException, code -1, error_subcode 2207085): Generic Internal Error - An internal server error occurred. Please try again later. [fbtrace_id A1CD2xtFzEkTtzhqAgydd-z]"
  }
 ]
