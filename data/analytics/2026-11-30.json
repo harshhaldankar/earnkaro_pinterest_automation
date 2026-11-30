@@ -1,6 +1,6 @@
 {
  "summary": {
-  "impressions": 1028.0,
+  "impressions": 1029.0,
   "engagements": 66.0,
   "outbound_clicks": 21.0,
   "saves": 1.0,
@@ -195,7 +195,7 @@
   },
   {
    "date": "2026-11-30",
-   "impressions": 0.0,
+   "impressions": 1.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -203,7 +203,7 @@
  "boards": [
   {
    "name": "Men's Outfit Ideas",
-   "pins": 33,
+   "pins": 34,
    "url": "/getyourdeal45/mens-outfit-ideas/",
    "impressions": 221.0,
    "engagements": 7.0,
@@ -235,7 +235,7 @@
    "name": "Pins by you",
    "pins": 1,
    "url": "/getyourdeal45/_quick_creates/",
-   "impressions": 131.0,
+   "impressions": 132.0,
    "engagements": 10.0,
    "pin_clicks": 9.0,
    "outbound_clicks": 1.0,
@@ -297,7 +297,7 @@
    "id": "1096837684289151787",
    "title": "Korean Pant for Men is trending in India right now 🔥 Under ₹699 today 🛍️",
    "link": "",
-   "impressions": 131.0,
+   "impressions": 132.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -505,5 +505,5 @@
   "total": 211.0,
   "engaged": 10.0
  },
- "fetched_at": "2026-11-30T07:02+05:30"
+ "fetched_at": "2026-11-30T09:33+05:30"
 }

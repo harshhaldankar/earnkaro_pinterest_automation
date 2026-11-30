@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T22:02+05:30",
+ "fetched_at": "2026-11-30T09:33+05:30",
  "username": "getyurdeal",
  "followers": 7,
  "media_count": 29,
@@ -8,12 +8,12 @@
    "date": "2026-11-29",
    "kind": "reel",
    "link": "https://www.instagram.com/reel/DgVQY9WI9TW/",
-   "key": "",
-   "title": "Racing jacket with oversized t-shirt ",
-   "likes": 1,
+   "key": "reel-2026-11-23-men-racing-jacket-street-look",
+   "title": "Racing Jacket Street Look 🔥",
+   "likes": 2,
    "comments": 2,
    "reach": 0,
-   "views": 2,
+   "views": 192,
    "saves": 0,
    "shares": 0,
    "interactions": 0,
@@ -25,10 +25,10 @@
    "link": "https://www.instagram.com/p/DgVOZs_DY4j/",
    "key": "carousel:2026-11-23-women-kurta-set-haldi-look,2026-11-23-women-lehenga-reception-look,2026-11-23-women-puffer-jacket-joggers,2026-11-23-women-saree-sangeet-look",
    "title": "4 outfit ideas trending right now 😍",
-   "likes": 1,
+   "likes": 3,
    "comments": 0,
    "reach": 0,
-   "views": 1,
+   "views": 14,
    "saves": 0,
    "shares": 0,
    "interactions": 0,
@@ -73,7 +73,7 @@
    "likes": 4,
    "comments": 1,
    "reach": 0,
-   "views": 98,
+   "views": 99,
    "saves": 0,
    "shares": 0,
    "interactions": 0,
@@ -382,6 +382,8 @@
  ],
  "account": {},
  "errors": [
-  "(#10) Application does not have permission for this action (type OAuthException, code 10)"
+  "(#10) Application does not have permission for this action (type OAuthException, code 10):  [fbtrace_id AV12MfLy-z9UuRkKzUf8EAV]",
+  "(#10) Application does not have permission for this action (type OAuthException, code 10):  [fbtrace_id A6kaG8TVJUJh5At6nJjw9nl]",
+  "(#10) Application does not have permission for this action (type OAuthException, code 10):  [fbtrace_id AakkvIVswzbMf9YeMIauzsD]"
  ]
 }
