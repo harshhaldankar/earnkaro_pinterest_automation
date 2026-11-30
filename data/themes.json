@@ -1,5 +1,1135 @@
 [
  {
+  "key": "perfume:women",
+  "type": "perfume",
+  "gender": "women",
+  "phrase": "perfumes for women",
+  "title": "Perfumes for Women",
+  "slug": "perfumes-for-women",
+  "related": [
+   "perfume layering tips",
+   "perfumes",
+   "perfume collection",
+   "perfume aesthetic",
+   "perfume bottle",
+   "perfume organization",
+   "perfume lover",
+   "perfume design"
+  ],
+  "score": 4.3,
+  "board": "Makeup & Beauty Picks",
+  "products": [
+   {
+    "id": "PPS16-12446722",
+    "name": "Ajmal Set of 4 Deodorant",
+    "brand": "Ajmal",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/11/de1513d7-5e06-4ac8-86ca-191d26fbb3641599775886467-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/11/de1513d7-5e06-4ac8-86ca-191d26fbb3641599775886467-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/11/d49461c8-8e14-40af-957e-f230d86c06c41599775886522-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/11/f022c9bb-bc84-4a26-8aeb-89e3f5f406551599775886562-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/11/8729c48f-6aad-420a-9a17-66cc679d8e161599775886605-4.jpg"
+    ],
+    "price": 538.0,
+    "mrp": 1196.0,
+    "discount": 55,
+    "commission": 43.04,
+    "link": "https://myntr.it/8ppMUTD",
+    "category": "beauty/fragrance",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-12446722?id=5382823",
+    "search": "Ajmal Set of 4 Deodorant"
+   },
+   {
+    "id": "PPS16-12468662",
+    "name": "Ajmal Unisex Ascend Eau De Parfum 100 ml",
+    "brand": "Ajmal",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/15/c0f5b3f4-84a6-474e-939d-0aa7a8127ff91600122109490-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/15/c0f5b3f4-84a6-474e-939d-0aa7a8127ff91600122109490-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/15/aef89541-6c0e-4d85-80f0-ea7368a824481600122109545-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/15/a759ff3d-23f3-4fc2-85be-47fd86aeaf541600122109596-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/15/0802e8ed-3e0c-436c-a038-083e3a34ef691600122109648-4.jpg"
+    ],
+    "price": 735.0,
+    "mrp": 1500.0,
+    "discount": 51,
+    "commission": 58.8,
+    "link": "https://myntr.it/CiF5Gkh",
+    "category": "beauty/fragrance",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-12468662?id=5382823",
+    "search": "Ajmal Unisex Ascend Eau De Parfum 100 ml"
+   },
+   {
+    "id": "PPS16-6925126",
+    "name": "Secret Temptation Women Passion Deodorant 150 ml",
+    "brand": "Secret Temptation",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/6925126/2018/8/16/2a8bd531-72ac-467d-b064-799c80f9aff11534416013317-Secret-Temptation-Passion-Deodorant-150-ml-3281534416013304-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/6925126/2018/8/16/2a8bd531-72ac-467d-b064-799c80f9aff11534416013317-Secret-Temptation-Passion-Deodorant-150-ml-3281534416013304-1.jpg"
+    ],
+    "price": 139.0,
+    "mrp": 199.0,
+    "discount": 30,
+    "commission": 11.12,
+    "link": "https://myntr.it/NuuB7xH",
+    "category": "beauty/fragrance",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-6925126?id=5382823",
+    "search": "Secret Temptation Women Passion Deodorant 150 ml"
+   },
+   {
+    "id": "PPS16-2273983",
+    "name": "Nivea Women Fresh Natural Anti-Perspirant Roll-On Deodorant 50 ml",
+    "brand": "Nivea",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2273983/2020/6/18/108be4bf-f916-4107-8766-4273904cf7551592460621074NiveaWomenFreshNaturalAnti-PerspirantRoll-OnDeodorant50ml1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2273983/2020/6/18/108be4bf-f916-4107-8766-4273904cf7551592460621074NiveaWomenFreshNaturalAnti-PerspirantRoll-OnDeodorant50ml1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2273983/2020/6/18/582a1d3a-2e15-4b7e-82a2-54ff521cf0a01592460621125NiveaWomenFreshNaturalAnti-PerspirantRoll-OnDeodorant50ml2.jpg"
+    ],
+    "price": 149.0,
+    "mrp": 199.0,
+    "discount": 25,
+    "commission": 11.92,
+    "link": "https://myntr.it/a7Styvd",
+    "category": "beauty/fragrance",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-2273983?id=5382823",
+    "search": "Nivea Women Fresh Natural Anti-Perspirant Roll-On Deodorant 50 ml"
+   },
+   {
+    "id": "PPS16-2316557",
+    "name": "SKINN by Titan Women Sheer Eau De Parfum 20 ml",
+    "brand": "SKINN",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2316557/2018/2/17/11518849550206-SKINN-by-Titan-Women-Sheer-Eau-De-Parfum-9061518849550104-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2316557/2018/2/17/11518849550206-SKINN-by-Titan-Women-Sheer-Eau-De-Parfum-9061518849550104-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2316557/2018/2/17/11518849550187-SKINN-by-Titan-Women-Sheer-Eau-De-Parfum-9061518849550104-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2316557/2018/2/17/11518849550160-SKINN-by-Titan-Women-Sheer-Eau-De-Parfum-9061518849550104-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2316557/2018/12/27/4abe0331-1e10-4a53-85e6-426398105afb1545886100157-SKINN-by-Titan-Women-Sheer-Eau-De-Parfum-20-ml-4681545886099-7.jpg"
+    ],
+    "price": 548.0,
+    "mrp": 645.0,
+    "discount": 15,
+    "commission": 43.84,
+    "link": "https://myntr.it/8qFKX18",
+    "category": "beauty/fragrance",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-2316557?id=5382823",
+    "search": "SKINN by Titan Women Sheer Eau De Parfum 20"
+   }
+  ],
+  "shop_links": [
+   [
+    "See all on Myntra",
+    "https://myntr.it/mEw45cS"
+   ],
+   [
+    "See all on AJIO",
+    "https://ajiio.in/joHyB7C"
+   ],
+   [
+    "Search on Amazon",
+    "https://www.amazon.in/s?k=perfumes+for+women&tag=getyourdeal00-21"
+   ]
+  ],
+  "week": "2026-11-30",
+  "built_at": "2026-11-30T07:01:34.825992+05:30"
+ },
+ {
+  "key": "tshirt:men",
+  "type": "tshirt",
+  "gender": "men",
+  "phrase": "t shirt outfit men 2026",
+  "title": "T-shirt Outfit Men 2026",
+  "slug": "t-shirt-outfit-men-2026",
+  "related": [
+   "t shirt outfit men casual",
+   "t shirt outfit men aesthetic",
+   "t-shirt outfit men",
+   "t shirt outfit men full sleeve",
+   "t shirt outfit men streetwear",
+   "t shirt outfit men summer",
+   "t shirt outfit men formal"
+  ],
+  "score": 4.7,
+  "board": "Men's Outfit Ideas",
+  "products": [
+   {
+    "id": "PPS16-8325349",
+    "name": "Mast & Harbour Men Blue Printed Polo Collar T-shirt",
+    "brand": "Mast & Harbour",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8325349/2019/3/28/ba846dc2-c742-44b7-8962-bba267b4c1911553775563181-Mast--Harbour-Men-Blue-Printed-Polo-Collar-T-shirt-164155377-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8325349/2019/3/28/ba846dc2-c742-44b7-8962-bba267b4c1911553775563181-Mast--Harbour-Men-Blue-Printed-Polo-Collar-T-shirt-164155377-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8325349/2019/3/28/4866d1c4-e454-4349-a08d-603dcb8328a11553775563146-Mast--Harbour-Men-Blue-Printed-Polo-Collar-T-shirt-164155377-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8325349/2019/3/28/6b5efbab-dffd-46f1-a416-a661329176c41553775563102-Mast--Harbour-Men-Blue-Printed-Polo-Collar-T-shirt-164155377-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8325349/2019/3/28/673557a9-7871-4dc8-8be5-f99140a66a081553775563058-Mast--Harbour-Men-Blue-Printed-Polo-Collar-T-shirt-164155377-4.jpg"
+    ],
+    "price": 419.0,
+    "mrp": 1399.0,
+    "discount": 70,
+    "commission": 33.52,
+    "link": "https://myntr.it/dbX2LcR",
+    "category": "men-fashion/men-tshirt",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-8325349?id=5382823",
+    "search": "Mast Harbour Men Blue Printed Polo Collar T-shirt"
+   },
+   {
+    "id": "PPS16-2303538",
+    "name": "Roadster Men Brown & Black Striped Polo Collar T-shirt",
+    "brand": "Roadster",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2303538/2018/3/12/11520858616978-Roadster-Men-Brown-Striped-Polo-Collar-T-shirt-9451520858616785-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2303538/2018/3/12/11520858616978-Roadster-Men-Brown-Striped-Polo-Collar-T-shirt-9451520858616785-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2303538/2018/3/12/11520858616954-Roadster-Men-Brown-Striped-Polo-Collar-T-shirt-9451520858616785-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2303538/2018/3/12/11520858616918-Roadster-Men-Brown-Striped-Polo-Collar-T-shirt-9451520858616785-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2303538/2018/3/12/11520858616895-Roadster-Men-Brown-Striped-Polo-Collar-T-shirt-9451520858616785-4.jpg"
+    ],
+    "price": 439.0,
+    "mrp": 1099.0,
+    "discount": 60,
+    "commission": 35.12,
+    "link": "https://myntr.it/yqMa5xb",
+    "category": "men-fashion/men-tshirt",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-2303538?id=5382823",
+    "search": "Roadster Men Brown Black Striped Polo Collar T-shirt"
+   },
+   {
+    "id": "PPS16-10943392",
+    "name": "Roadster Men Navy Blue Embossed Printed Round Neck T-shirt",
+    "brand": "Roadster",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10943392/2020/2/13/347ce3e2-c3d0-4de7-b244-9fe678a3f50a1581569766726-Roadster-Men-Navy-Blue-Embossed-Printed-Round-Neck-T-shirt-5-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10943392/2020/2/13/347ce3e2-c3d0-4de7-b244-9fe678a3f50a1581569766726-Roadster-Men-Navy-Blue-Embossed-Printed-Round-Neck-T-shirt-5-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10943392/2020/2/13/e3c3dd9c-efc0-426e-9985-a783876bdaff1581569766684-Roadster-Men-Navy-Blue-Embossed-Printed-Round-Neck-T-shirt-5-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10943392/2020/2/13/da9000da-f113-4291-acac-b15b667af29c1581569766642-Roadster-Men-Navy-Blue-Embossed-Printed-Round-Neck-T-shirt-5-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10943392/2020/2/13/f8d9917a-a497-4ac8-b42f-04753f1f09901581569766602-Roadster-Men-Navy-Blue-Embossed-Printed-Round-Neck-T-shirt-5-4.jpg"
+    ],
+    "price": 319.0,
+    "mrp": 799.0,
+    "discount": 60,
+    "commission": 25.52,
+    "link": "https://myntr.it/yqT34Q1",
+    "category": "men-fashion/men-tshirt",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-10943392?id=5382823",
+    "search": "Roadster Men Navy Blue Embossed Printed Round Neck T-shirt"
+   },
+   {
+    "id": "PPS16-1801074",
+    "name": "Jack & Jones Men Blue Solid Henley Neck T-shirt",
+    "brand": "Jack & Jones",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1801074/2017/5/9/11494312107320-Jack--Jones-Men-Tshirts-1481494312107029-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1801074/2017/5/9/11494312107320-Jack--Jones-Men-Tshirts-1481494312107029-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1801074/2017/5/9/11494312107299-Jack--Jones-Men-Tshirts-1481494312107029-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1801074/2017/5/9/11494312107282-Jack--Jones-Men-Tshirts-1481494312107029-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1801074/2017/5/9/11494312107259-Jack--Jones-Men-Tshirts-1481494312107029-4.jpg"
+    ],
+    "price": 584.0,
+    "mrp": 1299.0,
+    "discount": 55,
+    "commission": 46.72,
+    "link": "https://myntr.it/len9pmB",
+    "category": "men-fashion/men-tshirt",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-1801074?id=5382823",
+    "search": "Jack Jones Men Blue Solid Henley Neck T-shirt"
+   },
+   {
+    "id": "PPS17-460441890-multicolour",
+    "name": "Slim Fit Striped Polo T-shirt",
+    "brand": "U.S. Polo Assn.",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/h17/h28/13813945204766/-473Wx593H-460441890-multicolour-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/h17/h28/13813945204766/-473Wx593H-460441890-multicolour-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h6d/h55/13813942845470/-473Wx593H-460441890-multicolour-MODEL3.jpg"
+    ],
+    "price": 1899.0,
+    "mrp": 1899.0,
+    "discount": 0,
+    "commission": 237.38,
+    "link": "https://ajiio.in/FATRovn",
+    "category": "men-fashion/men-tshirt",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460441890-multicolour?id=5382823",
+    "search": "Slim Fit Striped Polo T-shirt"
+   },
+   {
+    "id": "PPS17-460441865-red",
+    "name": "Slim Fit Colourblock Polo T-shirt",
+    "brand": "U.S. Polo Assn.",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/h01/h2d/13817717194782/-473Wx593H-460441865-red-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/h01/h2d/13817717194782/-473Wx593H-460441865-red-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/hdc/h3e/13817730564126/-473Wx593H-460441865-red-MODEL2.jpg"
+    ],
+    "price": 1899.0,
+    "mrp": 1899.0,
+    "discount": 0,
+    "commission": 237.38,
+    "link": "https://ajiio.in/5VPc9Vb",
+    "category": "men-fashion/men-tshirt",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460441865-red?id=5382823",
+    "search": "Slim Fit Colourblock Polo T-shirt"
+   },
+   {
+    "id": "PPS17-460314158-black",
+    "name": "Speckled Polo T-shirt with Vented Hemline",
+    "brand": "UNITED COLORS OF BENETTON",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f109ecef997dd433b4f11e6/-473Wx593H-460314158-black-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f109ecef997dd433b4f11e6/-473Wx593H-460314158-black-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f10a37e7cdb8c721b7eac3d/-473Wx593H-460314158-black-MODEL3.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f10a19a7cdb8c721b7ea1d7/-473Wx593H-460314158-black-MODEL2.jpg"
+    ],
+    "price": 1799.0,
+    "mrp": 1799.0,
+    "discount": 0,
+    "commission": 224.88,
+    "link": "https://ajiio.in/4w6eg61",
+    "category": "men-fashion/men-tshirt",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460314158-black?id=5382823",
+    "search": "Speckled Polo T-shirt with Vented Hemline"
+   },
+   {
+    "id": "PPS17-460258697-grey",
+    "name": "Textured Crew-Neck T-shirt with Applique",
+    "brand": "ED HARDY",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/h69/h23/11839339888670/-473Wx593H-460258697-grey-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/h69/h23/11839339888670/-473Wx593H-460258697-grey-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/hc5/h1c/11839342247966/-473Wx593H-460258697-grey-MODEL6.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/hbb/hd9/11839341985822/-473Wx593H-460258697-grey-MODEL4.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/hfe/h84/11839341461534/-473Wx593H-460258697-grey-MODEL5.jpg"
+    ],
+    "price": 1699.0,
+    "mrp": 1699.0,
+    "discount": 0,
+    "commission": 212.38,
+    "link": "https://ajiio.in/YpjmYd4",
+    "category": "men-fashion/men-tshirt",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460258697-grey?id=5382823",
+    "search": "Textured Crew-Neck T-shirt with Applique"
+   }
+  ],
+  "shop_links": [
+   [
+    "See all on Myntra",
+    "https://myntr.it/cmVwJDb"
+   ],
+   [
+    "See all on AJIO",
+    "https://ajiio.in/S14n5wi"
+   ],
+   [
+    "Search on Amazon",
+    "https://www.amazon.in/s?k=t+shirt+outfit+men+2026&tag=getyourdeal00-21"
+   ]
+  ],
+  "week": "2026-11-30",
+  "built_at": "2026-11-30T07:01:34.825992+05:30"
+ },
+ {
+  "key": "kurta:women",
+  "type": "kurta",
+  "gender": "women",
+  "phrase": "kurti designs latest",
+  "title": "Kurti Designs Latest",
+  "slug": "kurti-designs-latest",
+  "related": [
+   "kurta designs women",
+   "kurti designs",
+   "kurta designs",
+   "kurti outfit",
+   "kurta sets for women",
+   "kurti set",
+   "kurta set",
+   "kurta pajama"
+  ],
+  "score": 5.18,
+  "board": "Indian Ethnic Wear & Wedding Guest Outfits",
+  "products": [
+   {
+    "id": "PPS16-10206819",
+    "name": "W Women Mustard Yellow Yoke Design Straight Kurta",
+    "brand": "W",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206819/2019/9/19/597aabb6-2131-45e3-b2df-07c86fac452c1568871186486-W-Women-Kurtas-9381568871184338-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206819/2019/9/19/597aabb6-2131-45e3-b2df-07c86fac452c1568871186486-W-Women-Kurtas-9381568871184338-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206819/2019/9/19/515077d3-9aa1-4261-9a4b-5b813dc85f271568871186454-W-Women-Kurtas-9381568871184338-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206819/2019/9/19/3c0bc3ff-c4bd-43d6-981f-5c620a5fd6fd1568871186423-W-Women-Kurtas-9381568871184338-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206819/2019/9/19/c44a0559-32f1-41f0-ad99-3678522bcfda1568882659594-W-Women-Kurtas-7131568882659312-4.jpg"
+    ],
+    "price": 599.0,
+    "mrp": 1999.0,
+    "discount": 70,
+    "commission": 47.92,
+    "link": "https://myntr.it/jFWtycf",
+    "category": "women-fashion/kurta-kurti",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-10206819?id=5382823",
+    "search": "W Women Mustard Yellow Yoke Design Straight Kurta"
+   },
+   {
+    "id": "PPS16-10206885",
+    "name": "W Women Green & Silver Yoke-Design Straight Kurta",
+    "brand": "W",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206885/2019/10/16/bc587566-a715-4105-b6cc-d58ef117a7ab1571211634141-W-Women-Kurtas-4381571211632652-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206885/2019/10/16/bc587566-a715-4105-b6cc-d58ef117a7ab1571211634141-W-Women-Kurtas-4381571211632652-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206885/2019/10/16/c7df7645-d421-48c6-ac17-07785af628581571211634098-W-Women-Kurtas-4381571211632652-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206885/2019/10/16/60b1768c-b51b-4fca-b777-cc41c18e76581571211634058-W-Women-Kurtas-4381571211632652-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206885/2019/10/16/3453e7e4-d0f0-492d-a28d-bc8390d6603d1571211634019-W-Women-Kurtas-4381571211632652-4.jpg"
+    ],
+    "price": 599.0,
+    "mrp": 1999.0,
+    "discount": 70,
+    "commission": 47.92,
+    "link": "https://myntr.it/NsVxi7g",
+    "category": "women-fashion/kurta-kurti",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-10206885?id=5382823",
+    "search": "W Women Green Silver Yoke-Design Straight Kurta"
+   },
+   {
+    "id": "PPS17-461110350-blue",
+    "name": "Floral Print Straight Kurta",
+    "brand": "MYSHKA",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/hb9/hea/15579759542302/-473Wx593H-461110350-blue-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/hb9/hea/15579759542302/-473Wx593H-461110350-blue-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/hc3/hf0/15579765768222/-473Wx593H-461110350-blue-MODEL4.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/haf/hfc/15579769569310/-473Wx593H-461110350-blue-MODEL2.jpg"
+    ],
+    "price": 399.0,
+    "mrp": 1299.0,
+    "discount": 69,
+    "commission": 49.88,
+    "link": "https://ajiio.in/3KEo8cD",
+    "category": "women-fashion/kurta-kurti",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-461110350-blue?id=5382823",
+    "search": "Floral Print Straight Kurta"
+   },
+   {
+    "id": "PPS16-2323151",
+    "name": "Anouk Women Red & Green Printed A-Line Kurta",
+    "brand": "Anouk",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2323151/2018/6/11/f7062559-f84f-4a5c-8286-15f6dad7ad641528712818540-Anouk-Women-Red--Green-Printed-A-Line-Kurta-6661528712817385-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2323151/2018/6/11/f7062559-f84f-4a5c-8286-15f6dad7ad641528712818540-Anouk-Women-Red--Green-Printed-A-Line-Kurta-6661528712817385-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2323151/2018/6/11/8c026b3a-ddd1-49b8-a988-053ca897d4501528712818509-Anouk-Women-Red--Green-Printed-A-Line-Kurta-6661528712817385-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2323151/2018/6/11/2a2ba2b7-9d77-4cfd-a261-b623d3c54cc11528712818485-Anouk-Women-Red--Green-Printed-A-Line-Kurta-6661528712817385-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2323151/2018/6/11/f61bf909-3645-4c5f-8695-31bbcab52b671528712818457-Anouk-Women-Red--Green-Printed-A-Line-Kurta-6661528712817385-4.jpg"
+    ],
+    "price": 594.0,
+    "mrp": 1699.0,
+    "discount": 65,
+    "commission": 47.52,
+    "link": "https://myntr.it/adY9mAR",
+    "category": "women-fashion/kurta-kurti",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-2323151?id=5382823",
+    "search": "Anouk Women Red Green Printed A-Line Kurta"
+   },
+   {
+    "id": "PPS16-10959710",
+    "name": "Anouk Women Pink & Mustard Yellow Printed Straight Kurta",
+    "brand": "Anouk",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10959710/2020/6/12/4a304bf4-e760-4541-8397-30b5a4e2090b1591954912936-Anouk-Women-Kurtas-2871591954910211-3.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10959710/2020/6/12/4a304bf4-e760-4541-8397-30b5a4e2090b1591954912936-Anouk-Women-Kurtas-2871591954910211-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10959710/2020/6/12/aca930e6-5d98-48e7-90a9-69634a3057e51591954912996-Anouk-Women-Kurtas-2871591954910211-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10959710/2020/6/12/66a58426-8a22-452c-8c02-acb79dd0b8b41591954913053-Anouk-Women-Kurtas-2871591954910211-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10959710/2020/6/12/76da5630-a3c0-4775-9f1f-1c5be4cd87001591954912894-Anouk-Women-Kurtas-2871591954910211-4.jpg"
+    ],
+    "price": 559.0,
+    "mrp": 1599.0,
+    "discount": 65,
+    "commission": 44.72,
+    "link": "https://myntr.it/Ek02Uh2",
+    "category": "women-fashion/kurta-kurti",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-10959710?id=5382823",
+    "search": "Anouk Women Pink Mustard Yellow Printed Straight Kurta"
+   },
+   {
+    "id": "PPS17-460313926-maroon",
+    "name": "High-Neck Kurta with Bell Sleeves",
+    "brand": "Idalia",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/h78/h39/13300257292318/-473Wx593H-460313926-maroon-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/h78/h39/13300257292318/-473Wx593H-460313926-maroon-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/hed/h52/13300259192862/-473Wx593H-460313926-maroon-MODEL5.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h32/h9f/13300258930718/-473Wx593H-460313926-maroon-MODEL2.jpg"
+    ],
+    "price": 684.0,
+    "mrp": 1799.0,
+    "discount": 62,
+    "commission": 85.5,
+    "link": "https://ajiio.in/a4j4072",
+    "category": "women-fashion/kurta-kurti",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460313926-maroon?id=5382823",
+    "search": "High-Neck Kurta with Bell Sleeves"
+   },
+   {
+    "id": "PPS17-461110794-blue",
+    "name": "Textured Straight Kurta",
+    "brand": "MYSHKA",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/hd6/h6a/15579146387486/-473Wx593H-461110794-blue-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/hd6/h6a/15579146387486/-473Wx593H-461110794-blue-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h71/hd9/15579143569438/-473Wx593H-461110794-blue-MODEL4.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h92/hb8/15579156217886/-473Wx593H-461110794-blue-MODEL5.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/hcb/h77/15579153530910/-473Wx593H-461110794-blue-MODEL2.jpg"
+    ],
+    "price": 456.0,
+    "mrp": 1199.0,
+    "discount": 62,
+    "commission": 57.0,
+    "link": "https://ajiio.in/fhv1oXE",
+    "category": "women-fashion/kurta-kurti",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-461110794-blue?id=5382823",
+    "search": "Textured Straight Kurta"
+   },
+   {
+    "id": "PPS17-460313987-darkgreen",
+    "name": "Floral Print Anarkali Kurta with Gota Panels",
+    "brand": "Idalia",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/h91/hd9/13299653836830/-473Wx593H-460313987-darkgreen-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/h91/hd9/13299653836830/-473Wx593H-460313987-darkgreen-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h6d/h11/13299655737374/-473Wx593H-460313987-darkgreen-MODEL2.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h6f/he2/13299655475230/-473Wx593H-460313987-darkgreen-MODEL3.jpg"
+    ],
+    "price": 1462.0,
+    "mrp": 3399.0,
+    "discount": 57,
+    "commission": 182.75,
+    "link": "https://ajiio.in/lxTkjvE",
+    "category": "women-fashion/kurta-kurti",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460313987-darkgreen?id=5382823",
+    "search": "Floral Print Anarkali Kurta with Gota Panels"
+   }
+  ],
+  "shop_links": [
+   [
+    "See all on Myntra",
+    "https://myntr.it/mkibV2Q"
+   ],
+   [
+    "See all on AJIO",
+    "https://ajiio.in/j6FSLRj"
+   ],
+   [
+    "Search on Amazon",
+    "https://www.amazon.in/s?k=kurti+designs+latest&tag=getyourdeal00-21"
+   ]
+  ],
+  "week": "2026-11-30",
+  "built_at": "2026-11-30T07:01:34.825992+05:30"
+ },
+ {
+  "key": "top:women",
+  "type": "top",
+  "gender": "women",
+  "phrase": "tops for women winter",
+  "title": "Tops for Women Winter",
+  "slug": "tops-for-women-winter",
+  "related": [
+   "tops for women stylish",
+   "tops for women outfit",
+   "tops for women aesthetic",
+   "tops for women design",
+   "tops for women casual",
+   "tops for women full sleeves",
+   "tops for women meesho",
+   "tops for women traditional"
+  ],
+  "score": 5.29,
+  "board": "Outfit Ideas for Women",
+  "products": [
+   {
+    "id": "PPS17-461188044-black",
+    "name": "Floral Print Tunic with Tie-Up Detail",
+    "brand": "KIPEK",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/h3e/h07/16799944933406/-473Wx593H-461188044-black-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/h3e/h07/16799944933406/-473Wx593H-461188044-black-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h4e/h38/16799943196702/-473Wx593H-461188044-black-MODEL3.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h59/h75/16799954141214/-473Wx593H-461188044-black-MODEL2.jpg"
+    ],
+    "price": 360.0,
+    "mrp": 1499.0,
+    "discount": 76,
+    "commission": 45.0,
+    "link": "https://ajiio.in/K1Ey33i",
+    "category": "women-fashion/tops-tunics",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-461188044-black?id=5382823",
+    "search": "Floral Print Tunic with Tie-Up Detail"
+   },
+   {
+    "id": "PPS17-441016995-white",
+    "name": "Striped Shirt with Mandarin Collar",
+    "brand": "DNMX",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/h07/hfa/14565431836702/-473Wx593H-441016995-white-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/h07/hfa/14565431836702/-473Wx593H-441016995-white-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h92/h98/14565442650142/-473Wx593H-441016995-white-MODEL2.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/hf6/hc1/14565425741854/-473Wx593H-441016995-white-MODEL3.jpg"
+    ],
+    "price": 270.0,
+    "mrp": 899.0,
+    "discount": 70,
+    "commission": 33.75,
+    "link": "https://ajiio.in/goUZpo1",
+    "category": "women-fashion/shirts",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-441016995-white?id=5382823",
+    "search": "Striped Shirt with Mandarin Collar"
+   },
+   {
+    "id": "PPS17-461138814-black",
+    "name": "Slim Fit Top with Sheer Sleeves",
+    "brand": "BUYNEWTREND",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/hd5/h97/16092660400158/-473Wx593H-461138814-black-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/hd5/h97/16092660400158/-473Wx593H-461138814-black-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h79/h54/16092672393246/-473Wx593H-461138814-black-MODEL5.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h24/hc6/16092677373982/-473Wx593H-461138814-black-MODEL2.jpg"
+    ],
+    "price": 336.0,
+    "mrp": 1399.0,
+    "discount": 76,
+    "commission": 42.0,
+    "link": "https://ajiio.in/IeubuAW",
+    "category": "women-fashion/tops-tunics",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-461138814-black?id=5382823",
+    "search": "Slim Fit Top with Sheer Sleeves"
+   },
+   {
+    "id": "PPS16-6793351",
+    "name": "Vero Moda Women Black Regular Fit Printed Casual Shirt",
+    "brand": "Vero Moda",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/6793351/2018/7/31/29252d0d-efaa-4a51-b922-6f258a8e54b81533028107218-Vero-Moda-Women-Black-Regular-Fit-Printed-Casual-Shirt-65153-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/6793351/2018/7/31/29252d0d-efaa-4a51-b922-6f258a8e54b81533028107218-Vero-Moda-Women-Black-Regular-Fit-Printed-Casual-Shirt-65153-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/6793351/2018/7/31/957d09af-3835-49ab-bef1-20f70be228281533028107197-Vero-Moda-Women-Black-Regular-Fit-Printed-Casual-Shirt-65153-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/6793351/2018/7/31/42168995-5ee5-460d-8ac9-cb6cea1779851533028107169-Vero-Moda-Women-Black-Regular-Fit-Printed-Casual-Shirt-65153-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/6793351/2018/7/31/072d22b7-c7cf-4cc4-bdea-93e8ea12a5cb1533028107141-Vero-Moda-Women-Black-Regular-Fit-Printed-Casual-Shirt-65153-4.jpg"
+    ],
+    "price": 629.0,
+    "mrp": 1799.0,
+    "discount": 65,
+    "commission": 50.32,
+    "link": "https://myntr.it/B5z7uht",
+    "category": "women-fashion/shirts",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-6793351?id=5382823",
+    "search": "Vero Moda Women Black Regular Fit Printed Casual Shirt"
+   },
+   {
+    "id": "PPS16-10193941",
+    "name": "Global Desi Women Teal Green & Red Printed High-Low Tunic",
+    "brand": "Global Desi",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10193941/2019/7/19/e20e0de3-4848-403e-88db-120708e877351563525576862-Global-Desi-Women-Teal-Green--Red-Printed-High-Low-Tunic-687-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10193941/2019/7/19/e20e0de3-4848-403e-88db-120708e877351563525576862-Global-Desi-Women-Teal-Green--Red-Printed-High-Low-Tunic-687-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10193941/2019/7/19/5729076d-c636-494d-a416-24e82a4391f51563525576838-Global-Desi-Women-Teal-Green--Red-Printed-High-Low-Tunic-687-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10193941/2019/7/19/99215cdc-bff0-4895-bcda-67468db04eda1563525576815-Global-Desi-Women-Teal-Green--Red-Printed-High-Low-Tunic-687-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10193941/2019/7/19/6447a62b-e58f-4399-8351-4e1a11b4e7611563525576801-Global-Desi-Women-Teal-Green--Red-Printed-High-Low-Tunic-687-4.jpg"
+    ],
+    "price": 399.0,
+    "mrp": 1599.0,
+    "discount": 75,
+    "commission": 31.92,
+    "link": "https://myntr.it/5fO47d1",
+    "category": "women-fashion/tops-tunics",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-10193941?id=5382823",
+    "search": "Global Desi Women Teal Green Red Printed High-Low Tunic"
+   },
+   {
+    "id": "PPS16-6555035",
+    "name": "Vero Moda Women White Regular Fit Self Design Casual Shirt",
+    "brand": "Vero Moda",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/6555035/2018/6/8/eb00056a-d05b-49c8-8b64-654188d4ae331528449218599-Vero-Moda-Women-White-Regular-Fit-Self-Design-Casual-Shirt-2-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/6555035/2018/6/8/eb00056a-d05b-49c8-8b64-654188d4ae331528449218599-Vero-Moda-Women-White-Regular-Fit-Self-Design-Casual-Shirt-2-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/6555035/2018/6/8/850b001c-8194-48f3-aa27-d5e69caab4bf1528449218576-Vero-Moda-Women-White-Regular-Fit-Self-Design-Casual-Shirt-2-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/6555035/2018/6/8/2a5e395a-30e6-41a5-b6d5-cf24d491f3c31528449218552-Vero-Moda-Women-White-Regular-Fit-Self-Design-Casual-Shirt-2-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/6555035/2018/6/8/62aed90c-09d1-4e28-89c1-bb4e5126f8e61528449218528-Vero-Moda-Women-White-Regular-Fit-Self-Design-Casual-Shirt-2-4.jpg"
+    ],
+    "price": 1954.0,
+    "mrp": 2299.0,
+    "discount": 15,
+    "commission": 156.32,
+    "link": "https://myntr.it/mtzA8Ua",
+    "category": "women-fashion/shirts",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-6555035?id=5382823",
+    "search": "Vero Moda Women White Regular Fit Self Design Casual"
+   },
+   {
+    "id": "PPS16-10877244",
+    "name": "DILLINGER Women Mustard Yellow Printed Round Neck T-shirt",
+    "brand": "DILLINGER",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10877244/2019/11/15/601dccc7-8d3c-4171-a767-44b6896d647b1573808756626-DILLINGER-Women-Tshirts-4411573808755300-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10877244/2019/11/15/601dccc7-8d3c-4171-a767-44b6896d647b1573808756626-DILLINGER-Women-Tshirts-4411573808755300-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10877244/2019/11/15/806261d4-852f-4cf2-ac90-d199c48160b11573808756577-DILLINGER-Women-Tshirts-4411573808755300-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10877244/2019/11/15/bb7aa645-758a-4362-a609-ceb80e5e8b0b1573808756520-DILLINGER-Women-Tshirts-4411573808755300-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10877244/2019/11/15/c2680328-20b4-4d5c-b1fa-c34fffae46781573808756478-DILLINGER-Women-Tshirts-4411573808755300-4.jpg"
+    ],
+    "price": 323.0,
+    "mrp": 1199.0,
+    "discount": 73,
+    "commission": 25.84,
+    "link": "https://myntr.it/bABAbMU",
+    "category": "women-fashion/tops-tunics",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-10877244?id=5382823",
+    "search": "DILLINGER Women Mustard Yellow Printed Round Neck T-shirt"
+   },
+   {
+    "id": "PPS17-441016999-rust",
+    "name": "Checked Long Shirt with Buttoned Flap Pockets",
+    "brand": "DNMX",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/ha1/ha7/14739766902814/-473Wx593H-441016999-rust-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/ha1/ha7/14739766902814/-473Wx593H-441016999-rust-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/hf3/h97/14739778207774/-473Wx593H-441016999-rust-MODEL4.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h11/h88/14739780665374/-473Wx593H-441016999-rust-MODEL3.jpg"
+    ],
+    "price": 999.0,
+    "mrp": 999.0,
+    "discount": 0,
+    "commission": 124.88,
+    "link": "https://ajiio.in/VkSreWC",
+    "category": "women-fashion/shirts",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-441016999-rust?id=5382823",
+    "search": "Checked Long Shirt with Buttoned Flap Pockets"
+   }
+  ],
+  "shop_links": [
+   [
+    "See all on Myntra",
+    "https://myntr.it/W59aNsm"
+   ],
+   [
+    "See all on AJIO",
+    "https://ajiio.in/PXWinAO"
+   ],
+   [
+    "Search on Amazon",
+    "https://www.amazon.in/s?k=tops+for+women+winter&tag=getyourdeal00-21"
+   ]
+  ],
+  "week": "2026-11-30",
+  "built_at": "2026-11-30T07:01:34.825992+05:30"
+ },
+ {
+  "key": "shirt:men",
+  "type": "shirt",
+  "gender": "men",
+  "phrase": "shirt outfit men winter",
+  "title": "Shirt Outfit Men Winter",
+  "slug": "shirt-outfit-men-winter",
+  "related": [
+   "shirt outfit men casual",
+   "shirt outfit men aesthetic",
+   "shirt outfit men formal",
+   "shirt outfit men design",
+   "shirt outfit mens",
+   "shirt outfit men function",
+   "shirt outfit men summer",
+   "shirt outfit men old money"
+  ],
+  "score": 5.85,
+  "board": "Men's Outfit Ideas",
+  "products": [
+   {
+    "id": "PPS16-11875182",
+    "name": "HIGHLANDER Men Black & Maroon Slim Fit Checked Casual Shirt",
+    "brand": "HIGHLANDER",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/11875182/2020/5/21/07706f3b-c4de-4761-9914-1f411a52252d1590052947703HIGHLANDERMenBrownMaroonSlimFitCheckedCasualShirt1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/11875182/2020/5/21/07706f3b-c4de-4761-9914-1f411a52252d1590052947703HIGHLANDERMenBrownMaroonSlimFitCheckedCasualShirt1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/11875182/2020/5/21/9d62bbbb-b3a4-4214-950b-0ae948bf29331590052947811HIGHLANDERMenBrownMaroonSlimFitCheckedCasualShirt2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/11875182/2020/5/21/9d112fb5-0df2-4730-9641-eb894df9cbf11590052947891HIGHLANDERMenBrownMaroonSlimFitCheckedCasualShirt3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/11875182/2020/5/21/d995bc12-ff4f-4bc0-bffe-dca2e2fee3061590052947956HIGHLANDERMenBrownMaroonSlimFitCheckedCasualShirt4.jpg"
+    ],
+    "price": 587.0,
+    "mrp": 2349.0,
+    "discount": 75,
+    "commission": 46.96,
+    "link": "https://myntr.it/oW25YJY",
+    "category": "men-fashion/men-shirts",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-11875182?id=5382823",
+    "search": "HIGHLANDER Men Black Maroon Slim Fit Checked Casual Shirt"
+   },
+   {
+    "id": "PPS16-9532865",
+    "name": "U.S. Polo Assn. Men Blue Tailored Fit Printed Casual Shirt",
+    "brand": "U.S. Polo Assn.",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/9532865/2020/9/9/38a3f97f-0400-4ce9-a51a-7832e5be51081599626753595-US-Polo-Assn-Men-Blue-Tailored-Fit-Printed-Casual-Shirt-9201-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/9532865/2020/9/9/38a3f97f-0400-4ce9-a51a-7832e5be51081599626753595-US-Polo-Assn-Men-Blue-Tailored-Fit-Printed-Casual-Shirt-9201-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/9532865/2020/9/9/6174c683-8e12-4867-836c-fb2d946b855a1599626753546-US-Polo-Assn-Men-Blue-Tailored-Fit-Printed-Casual-Shirt-9201-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/9532865/2020/9/9/cd36d4b5-327f-41c5-b91e-832d56fb41c61599626753491-US-Polo-Assn-Men-Blue-Tailored-Fit-Printed-Casual-Shirt-9201-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/9532865/2020/9/9/ac7a8aa2-0693-4056-8645-ea8ed04e4c421599626753449-US-Polo-Assn-Men-Blue-Tailored-Fit-Printed-Casual-Shirt-9201-4.jpg"
+    ],
+    "price": 1374.0,
+    "mrp": 2499.0,
+    "discount": 45,
+    "commission": 109.92,
+    "link": "https://myntr.it/LNEs4z5",
+    "category": "men-fashion/men-shirts",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-9532865?id=5382823",
+    "search": "U.S. Polo Assn. Men Blue Tailored Fit Printed Casual"
+   },
+   {
+    "id": "PPS16-9532851",
+    "name": "U.S. Polo Assn. Men Blue Tailored Fit Solid Formal Shirt",
+    "brand": "U.S. Polo Assn.",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/9532851/2019/6/10/a377c60a-41d2-42b5-9baf-9a1c50ef05f21560148857910-US-Polo-Assn-Men-Blue-Tailored-Fit-Solid-Casual-Shirt-445156-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/9532851/2019/6/10/a377c60a-41d2-42b5-9baf-9a1c50ef05f21560148857910-US-Polo-Assn-Men-Blue-Tailored-Fit-Solid-Casual-Shirt-445156-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/9532851/2019/6/10/024a0b37-2502-4949-aecc-5e618caf5dd41560148857894-US-Polo-Assn-Men-Blue-Tailored-Fit-Solid-Casual-Shirt-445156-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/9532851/2019/6/10/2aad36cd-2045-4a6e-8728-44b2a600cf781560148857874-US-Polo-Assn-Men-Blue-Tailored-Fit-Solid-Casual-Shirt-445156-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/9532851/2019/6/10/d1d43825-0615-4be9-ad78-e7a02b324c241560148857851-US-Polo-Assn-Men-Blue-Tailored-Fit-Solid-Casual-Shirt-445156-4.jpg"
+    ],
+    "price": 1499.0,
+    "mrp": 2499.0,
+    "discount": 40,
+    "commission": 119.92,
+    "link": "https://myntr.it/xboybWg",
+    "category": "men-fashion/men-shirts",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-9532851?id=5382823",
+    "search": "U.S. Polo Assn. Men Blue Tailored Fit Solid Formal"
+   },
+   {
+    "id": "PPS17-460493180-blue",
+    "name": "Slim Fit Chambray Shirt",
+    "brand": "ARROW",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/h7e/h1f/14259299188766/-473Wx593H-460493180-blue-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/h7e/h1f/14259299188766/-473Wx593H-460493180-blue-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h12/h2f/14259293126686/-473Wx593H-460493180-blue-MODEL2.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h23/h18/14259296469022/-473Wx593H-460493180-blue-MODEL3.jpg"
+    ],
+    "price": 2199.0,
+    "mrp": 2199.0,
+    "discount": 0,
+    "commission": 274.88,
+    "link": "https://ajiio.in/1scag4k",
+    "category": "men-fashion/men-shirts",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460493180-blue?id=5382823",
+    "search": "Slim Fit Chambray Shirt"
+   },
+   {
+    "id": "PPS17-460323474-turquoise",
+    "name": "Checked Slim Fit Shirt with Flap Pockets",
+    "brand": "MUFTI",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/ha8/h64/12683912937502/-473Wx593H-460323474-turquoise-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/ha8/h64/12683912937502/-473Wx593H-460323474-turquoise-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h65/hb9/12683912413214/-473Wx593H-460323474-turquoise-MODEL5.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h5e/h22/12683912675358/-473Wx593H-460323474-turquoise-MODEL4.jpg"
+    ],
+    "price": 2099.0,
+    "mrp": 2099.0,
+    "discount": 0,
+    "commission": 262.38,
+    "link": "https://ajiio.in/4QziES2",
+    "category": "men-fashion/men-shirts",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460323474-turquoise?id=5382823",
+    "search": "Checked Slim Fit Shirt with Flap Pockets"
+   },
+   {
+    "id": "PPS17-460323514-sky",
+    "name": "Slim Fit Shirt with Patch Pocket",
+    "brand": "MUFTI",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/hca/h5c/14808129306654/-473Wx593H-460323514-sky-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/hca/h5c/14808129306654/-473Wx593H-460323514-sky-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h9a/h86/14808127799326/-473Wx593H-460323514-sky-MODEL2.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h81/h6a/14808135991326/-473Wx593H-460323514-sky-MODEL3.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/h91/he2/14808123441182/-473Wx593H-460323514-sky-MODEL4.jpg"
+    ],
+    "price": 1999.0,
+    "mrp": 1999.0,
+    "discount": 0,
+    "commission": 249.88,
+    "link": "https://ajiio.in/f8p7X5L",
+    "category": "men-fashion/men-shirts",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460323514-sky?id=5382823",
+    "search": "Slim Fit Shirt with Patch Pocket"
+   },
+   {
+    "id": "PPS17-460368918-blue",
+    "name": "Ditsy Print Slim Fit Shirt with Patch Pocket",
+    "brand": "ARROW",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/h98/h3c/14078531665950/-473Wx593H-460368918-blue-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/h98/h3c/14078531665950/-473Wx593H-460368918-blue-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/hfa/h47/14078545526814/-473Wx593H-460368918-blue-MODEL3.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/ha5/h33/14078542675998/-473Wx593H-460368918-blue-MODEL2.jpg"
+    ],
+    "price": 1499.0,
+    "mrp": 1499.0,
+    "discount": 0,
+    "commission": 187.38,
+    "link": "https://ajiio.in/jF9Kzgs",
+    "category": "men-fashion/men-shirts",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460368918-blue?id=5382823",
+    "search": "Ditsy Print Slim Fit Shirt with Patch Pocket"
+   }
+  ],
+  "shop_links": [
+   [
+    "See all on Myntra",
+    "https://myntr.it/mREB52d"
+   ],
+   [
+    "See all on AJIO",
+    "https://ajiio.in/aOjEj8w"
+   ],
+   [
+    "Search on Amazon",
+    "https://www.amazon.in/s?k=shirt+outfit+men+winter&tag=getyourdeal00-21"
+   ]
+  ],
+  "week": "2026-11-30",
+  "built_at": "2026-11-30T07:01:34.825992+05:30"
+ },
+ {
+  "key": "handbag:women",
+  "type": "handbag",
+  "gender": "women",
+  "phrase": "handbags 2026",
+  "title": "Handbags 2026",
+  "slug": "handbags-2026",
+  "related": [
+   "handbags 2026 trends",
+   "handbags for women",
+   "handbags for school",
+   "handbags aesthetic",
+   "handbags for ladies",
+   "handbags and purses",
+   "handbags luxury",
+   "handbags design"
+  ],
+  "score": 6.2,
+  "board": "Jewellery & Accessories Ideas",
+  "products": [
+   {
+    "id": "PPS16-8096085",
+    "name": "Lino Perros Black Solid Sling Bag",
+    "brand": "Lino Perros",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8096085/2020/2/5/d64c0f8e-95b6-468d-9032-859d925f84c51580884714875-Lino-Perros-Black-Solid-Sling-Bag-5701580884713558-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8096085/2020/2/5/d64c0f8e-95b6-468d-9032-859d925f84c51580884714875-Lino-Perros-Black-Solid-Sling-Bag-5701580884713558-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8096085/2020/2/5/90c1cd41-18f5-4a06-8ea7-32aa87923ab01580884714828-Lino-Perros-Black-Solid-Sling-Bag-5701580884713558-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8096085/2020/2/5/f7a161f4-419d-433d-aa16-2426311d32c81580884714781-Lino-Perros-Black-Solid-Sling-Bag-5701580884713558-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8096085/2020/2/5/ec1c41a5-1cda-402b-ac7c-eb10fd43f5d51580884714734-Lino-Perros-Black-Solid-Sling-Bag-5701580884713558-4.jpg"
+    ],
+    "price": 1227.0,
+    "mrp": 2995.0,
+    "discount": 59,
+    "commission": 98.16,
+    "link": "https://myntr.it/VfcZXfs",
+    "category": "accessories/handbags",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-8096085?id=5382823",
+    "search": "Lino Perros Black Solid Sling Bag"
+   },
+   {
+    "id": "PPS16-8376747",
+    "name": "Lino Perros Black Quilted Solid Handheld Bag",
+    "brand": "Lino Perros",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8376747/2019/1/16/2399380d-a51a-45ab-b145-d92bcc32b05b1547624978613-Lino-Perros-Black-Quilted-Solid-Handheld-Bag-855154762497735-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8376747/2019/1/16/2399380d-a51a-45ab-b145-d92bcc32b05b1547624978613-Lino-Perros-Black-Quilted-Solid-Handheld-Bag-855154762497735-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8376747/2019/1/16/e4fb5bd0-b672-4076-a873-04949e5410221547624978603-Lino-Perros-Black-Quilted-Solid-Handheld-Bag-855154762497735-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8376747/2019/1/16/e4efa864-99bd-45d5-aabc-886a9ea91fef1547624978589-Lino-Perros-Black-Quilted-Solid-Handheld-Bag-855154762497735-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8376747/2019/1/16/7480b379-d5e7-4dd1-90a2-6a71fba623151547624978574-Lino-Perros-Black-Quilted-Solid-Handheld-Bag-855154762497735-4.jpg"
+    ],
+    "price": 1932.0,
+    "mrp": 4495.0,
+    "discount": 57,
+    "commission": 154.56,
+    "link": "https://myntr.it/sIy25zc",
+    "category": "accessories/handbags",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-8376747?id=5382823",
+    "search": "Lino Perros Black Quilted Solid Handheld Bag"
+   },
+   {
+    "id": "PPS16-1629743",
+    "name": "Mast & Harbour Green Sling Bag",
+    "brand": "Mast & Harbour",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629743/2017/1/18/11484729049334-Mast--Harbour-Green-Sling-Bag-5151484729049125-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629743/2017/1/18/11484729049334-Mast--Harbour-Green-Sling-Bag-5151484729049125-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629743/2017/1/18/11484729049310-Mast--Harbour-Green-Sling-Bag-5151484729049125-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629743/2017/1/18/11484729049284-Mast--Harbour-Green-Sling-Bag-5151484729049125-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629743/2017/1/18/11484729049255-Mast--Harbour-Green-Sling-Bag-5151484729049125-4.jpg"
+    ],
+    "price": 1199.0,
+    "mrp": 2399.0,
+    "discount": 50,
+    "commission": 95.92,
+    "link": "https://myntr.it/qJ7cK82",
+    "category": "accessories/handbags",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-1629743?id=5382823",
+    "search": "Mast Harbour Green Sling Bag"
+   },
+   {
+    "id": "PPS16-1629741",
+    "name": "Mast & Harbour Navy Shoulder Bag",
+    "brand": "Mast & Harbour",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629741/2017/1/18/11484729042389-Mast--Harbour-Navy-Textured-Shoulder-Bag-8051484729042179-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629741/2017/1/18/11484729042389-Mast--Harbour-Navy-Textured-Shoulder-Bag-8051484729042179-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629741/2017/1/18/11484729042364-Mast--Harbour-Navy-Textured-Shoulder-Bag-8051484729042179-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629741/2017/1/18/11484729042298-Mast--Harbour-Navy-Textured-Shoulder-Bag-8051484729042179-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629741/2017/1/18/11484729042275-Mast--Harbour-Navy-Textured-Shoulder-Bag-8051484729042179-4.jpg"
+    ],
+    "price": 1682.0,
+    "mrp": 3299.0,
+    "discount": 49,
+    "commission": 134.56,
+    "link": "https://myntr.it/5hqm4j8",
+    "category": "accessories/handbags",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-1629741?id=5382823",
+    "search": "Mast Harbour Navy Shoulder Bag"
+   },
+   {
+    "id": "PPS16-1642157",
+    "name": "DressBerry Red Textured Bucket Bag",
+    "brand": "DressBerry",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1642157/2019/1/2/98bfded3-4fb7-4321-ae52-09db5150cfb11546428837295-DressBerry-Red-Textured-Bucket-Bag-5641546428835338-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1642157/2019/1/2/98bfded3-4fb7-4321-ae52-09db5150cfb11546428837295-DressBerry-Red-Textured-Bucket-Bag-5641546428835338-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1642157/2019/1/2/306f120a-3d9d-4287-9e86-da183a19bed61546428837268-DressBerry-Red-Textured-Bucket-Bag-5641546428835338-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1642157/2019/1/2/2d8087c7-7174-416c-a682-1fcb8af2bd8e1546428837251-DressBerry-Red-Textured-Bucket-Bag-5641546428835338-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1642157/2019/1/2/a92e0c07-5a7f-4e10-b58c-464fc5f8600d1546428837235-DressBerry-Red-Textured-Bucket-Bag-5641546428835338-4.jpg"
+    ],
+    "price": 1351.0,
+    "mrp": 2599.0,
+    "discount": 48,
+    "commission": 108.08,
+    "link": "https://myntr.it/sOdwh09",
+    "category": "accessories/handbags",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-1642157?id=5382823",
+    "search": "DressBerry Red Textured Bucket Bag"
+   },
+   {
+    "id": "PPS16-2034455",
+    "name": "DressBerry Maroon Solid Shoulder Bag",
+    "brand": "DressBerry",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2034455/2017/9/16/11505543200138-DressBerry-Maroon-Solid-Shoulder-Bag-3671505543199876-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2034455/2017/9/16/11505543200138-DressBerry-Maroon-Solid-Shoulder-Bag-3671505543199876-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2034455/2017/9/16/11505543200106-DressBerry-Maroon-Solid-Shoulder-Bag-3671505543199876-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2034455/2017/9/16/11505543200060-DressBerry-Maroon-Solid-Shoulder-Bag-3671505543199876-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2034455/2017/9/16/11505543200035-DressBerry-Maroon-Solid-Shoulder-Bag-3671505543199876-4.jpg"
+    ],
+    "price": 2015.0,
+    "mrp": 3599.0,
+    "discount": 44,
+    "commission": 161.2,
+    "link": "https://myntr.it/3kJiMbU",
+    "category": "accessories/handbags",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-2034455?id=5382823",
+    "search": "DressBerry Maroon Solid Shoulder Bag"
+   },
+   {
+    "id": "PPS16-11405412",
+    "name": "Accessorize Gold-Toned Embellished & Embroidered Box Clutch",
+    "brand": "Accessorize",
+    "store": "Myntra",
+    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/11405412/2020/2/6/dc905a5e-398b-409d-84a4-a03bf3d158db1580972531253-Accessorize-Zebra-Beaded-Hardcase-Clutch-6111580972529418-1.jpg",
+    "images": [
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/11405412/2020/2/6/dc905a5e-398b-409d-84a4-a03bf3d158db1580972531253-Accessorize-Zebra-Beaded-Hardcase-Clutch-6111580972529418-1.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/11405412/2020/2/6/9e12ba8e-b721-42db-82ef-89a08f47c0b91580972531192-Accessorize-Zebra-Beaded-Hardcase-Clutch-6111580972529418-2.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/11405412/2020/2/6/ad0a4c17-4261-4324-ba6a-56920aea148a1580972531148-Accessorize-Zebra-Beaded-Hardcase-Clutch-6111580972529418-3.jpg",
+     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/11405412/2020/2/6/08c8ad89-b754-4a1c-b0d6-58cacc39fa7a1580972531107-Accessorize-Zebra-Beaded-Hardcase-Clutch-6111580972529418-4.jpg"
+    ],
+    "price": 5521.0,
+    "mrp": 8495.0,
+    "discount": 35,
+    "commission": 441.68,
+    "link": "https://myntr.it/FkGrxrI",
+    "category": "accessories/handbags",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-11405412?id=5382823",
+    "search": "Accessorize Gold-Toned Embellished Embroidered Box Clutch"
+   },
+   {
+    "id": "PPS17-461225200-purple",
+    "name": "Textured Handbag with Sling Bag",
+    "brand": "Mark &amp; Keith",
+    "store": "AJIO",
+    "image": "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f10bb197cdb8c721b7ed418/-473Wx593H-461225200-purple-MODEL.jpg",
+    "images": [
+     "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f10bb197cdb8c721b7ed418/-473Wx593H-461225200-purple-MODEL.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f10bb197cdb8c721b7ed3f4/-473Wx593H-461225200-purple-MODEL6.jpg",
+     "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f10bb197cdb8c721b7ed3ef/-473Wx593H-461225200-purple-MODEL4.jpg"
+    ],
+    "price": 3999.0,
+    "mrp": 3999.0,
+    "discount": 0,
+    "commission": 499.88,
+    "link": "https://ajiio.in/b3eFpi3",
+    "category": "accessories/handbags",
+    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-461225200-purple?id=5382823",
+    "search": "Textured Handbag with Sling Bag"
+   }
+  ],
+  "shop_links": [
+   [
+    "See all on Myntra",
+    "https://myntr.it/8ThPZd9"
+   ],
+   [
+    "See all on AJIO",
+    "https://ajiio.in/AsKYgrB"
+   ],
+   [
+    "Search on Amazon",
+    "https://www.amazon.in/s?k=handbags+2026&tag=getyourdeal00-21"
+   ]
+  ],
+  "week": "2026-11-30",
+  "built_at": "2026-11-30T07:01:34.825992+05:30"
+ },
+ {
   "key": "makeup:women",
   "type": "makeup",
   "gender": "women",
@@ -1975,144 +3105,6 @@
   "built_at": "2026-11-16T07:01:25.905892+05:30"
  },
  {
-  "key": "perfume:women",
-  "type": "perfume",
-  "gender": "women",
-  "phrase": "perfumes for women",
-  "title": "Perfumes for Women",
-  "slug": "perfumes-for-women",
-  "related": [
-   "perfume layering tips",
-   "perfumes",
-   "perfume collection",
-   "perfume aesthetic",
-   "perfume bottle",
-   "perfume organization",
-   "perfume design",
-   "perfume lover"
-  ],
-  "score": 5.67,
-  "board": "Makeup & Beauty Picks",
-  "products": [
-   {
-    "id": "PPS16-12446722",
-    "name": "Ajmal Set of 4 Deodorant",
-    "brand": "Ajmal",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/11/de1513d7-5e06-4ac8-86ca-191d26fbb3641599775886467-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/11/de1513d7-5e06-4ac8-86ca-191d26fbb3641599775886467-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/11/d49461c8-8e14-40af-957e-f230d86c06c41599775886522-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/11/f022c9bb-bc84-4a26-8aeb-89e3f5f406551599775886562-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/11/8729c48f-6aad-420a-9a17-66cc679d8e161599775886605-4.jpg"
-    ],
-    "price": 538.0,
-    "mrp": 1196.0,
-    "discount": 55,
-    "commission": 43.04,
-    "link": "https://myntr.it/qj2SplS",
-    "category": "beauty/fragrance",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-12446722?id=5382823",
-    "search": "Ajmal Set of 4 Deodorant"
-   },
-   {
-    "id": "PPS16-12468662",
-    "name": "Ajmal Unisex Ascend Eau De Parfum 100 ml",
-    "brand": "Ajmal",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/15/c0f5b3f4-84a6-474e-939d-0aa7a8127ff91600122109490-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/15/c0f5b3f4-84a6-474e-939d-0aa7a8127ff91600122109490-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/15/aef89541-6c0e-4d85-80f0-ea7368a824481600122109545-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/15/a759ff3d-23f3-4fc2-85be-47fd86aeaf541600122109596-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/productimage/2020/9/15/0802e8ed-3e0c-436c-a038-083e3a34ef691600122109648-4.jpg"
-    ],
-    "price": 735.0,
-    "mrp": 1500.0,
-    "discount": 51,
-    "commission": 58.8,
-    "link": "https://myntr.it/PmfSqZP",
-    "category": "beauty/fragrance",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-12468662?id=5382823",
-    "search": "Ajmal Unisex Ascend Eau De Parfum 100 ml"
-   },
-   {
-    "id": "PPS16-6925126",
-    "name": "Secret Temptation Women Passion Deodorant 150 ml",
-    "brand": "Secret Temptation",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/6925126/2018/8/16/2a8bd531-72ac-467d-b064-799c80f9aff11534416013317-Secret-Temptation-Passion-Deodorant-150-ml-3281534416013304-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/6925126/2018/8/16/2a8bd531-72ac-467d-b064-799c80f9aff11534416013317-Secret-Temptation-Passion-Deodorant-150-ml-3281534416013304-1.jpg"
-    ],
-    "price": 139.0,
-    "mrp": 199.0,
-    "discount": 30,
-    "commission": 11.12,
-    "link": "https://myntr.it/0Dx72EN",
-    "category": "beauty/fragrance",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-6925126?id=5382823",
-    "search": "Secret Temptation Women Passion Deodorant 150 ml"
-   },
-   {
-    "id": "PPS16-2273983",
-    "name": "Nivea Women Fresh Natural Anti-Perspirant Roll-On Deodorant 50 ml",
-    "brand": "Nivea",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2273983/2020/6/18/108be4bf-f916-4107-8766-4273904cf7551592460621074NiveaWomenFreshNaturalAnti-PerspirantRoll-OnDeodorant50ml1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2273983/2020/6/18/108be4bf-f916-4107-8766-4273904cf7551592460621074NiveaWomenFreshNaturalAnti-PerspirantRoll-OnDeodorant50ml1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2273983/2020/6/18/582a1d3a-2e15-4b7e-82a2-54ff521cf0a01592460621125NiveaWomenFreshNaturalAnti-PerspirantRoll-OnDeodorant50ml2.jpg"
-    ],
-    "price": 149.0,
-    "mrp": 199.0,
-    "discount": 25,
-    "commission": 11.92,
-    "link": "https://myntr.it/2nGjfAr",
-    "category": "beauty/fragrance",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-2273983?id=5382823",
-    "search": "Nivea Women Fresh Natural Anti-Perspirant Roll-On Deodorant 50 ml"
-   },
-   {
-    "id": "PPS16-2316557",
-    "name": "SKINN by Titan Women Sheer Eau De Parfum 20 ml",
-    "brand": "SKINN",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2316557/2018/2/17/11518849550206-SKINN-by-Titan-Women-Sheer-Eau-De-Parfum-9061518849550104-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2316557/2018/2/17/11518849550206-SKINN-by-Titan-Women-Sheer-Eau-De-Parfum-9061518849550104-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2316557/2018/2/17/11518849550187-SKINN-by-Titan-Women-Sheer-Eau-De-Parfum-9061518849550104-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2316557/2018/2/17/11518849550160-SKINN-by-Titan-Women-Sheer-Eau-De-Parfum-9061518849550104-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2316557/2018/12/27/4abe0331-1e10-4a53-85e6-426398105afb1545886100157-SKINN-by-Titan-Women-Sheer-Eau-De-Parfum-20-ml-4681545886099-7.jpg"
-    ],
-    "price": 548.0,
-    "mrp": 645.0,
-    "discount": 15,
-    "commission": 43.84,
-    "link": "https://myntr.it/ntqyOil",
-    "category": "beauty/fragrance",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-2316557?id=5382823",
-    "search": "SKINN by Titan Women Sheer Eau De Parfum 20"
-   }
-  ],
-  "shop_links": [
-   [
-    "See all on Myntra",
-    "https://myntr.it/U41nab4"
-   ],
-   [
-    "See all on AJIO",
-    "https://ajiio.in/rsb2k55"
-   ],
-   [
-    "Search on Amazon",
-    "https://www.amazon.in/s?k=perfumes+for+women&tag=getyourdeal00-21"
-   ]
-  ],
-  "week": "2026-11-16",
-  "built_at": "2026-11-16T07:01:25.905892+05:30"
- },
- {
   "key": "top:women",
   "type": "top",
   "gender": "women",
@@ -2313,206 +3305,6 @@
   ],
   "week": "2026-11-16",
   "built_at": "2026-11-16T07:01:25.905892+05:30"
- },
- {
-  "key": "tshirt:men",
-  "type": "tshirt",
-  "gender": "men",
-  "phrase": "t shirt outfit men 2026",
-  "title": "T-shirt Outfit Men 2026",
-  "slug": "t-shirt-outfit-men-2026",
-  "related": [
-   "t shirt outfit men casual",
-   "t shirt outfit men aesthetic",
-   "t-shirt outfit men",
-   "t shirt outfit men streetwear",
-   "t shirt outfit men summer",
-   "t shirt outfit men full sleeve",
-   "t shirt outfit men formal"
-  ],
-  "score": 4.95,
-  "board": "Men's Outfit Ideas",
-  "products": [
-   {
-    "id": "PPS16-8325349",
-    "name": "Mast & Harbour Men Blue Printed Polo Collar T-shirt",
-    "brand": "Mast & Harbour",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8325349/2019/3/28/ba846dc2-c742-44b7-8962-bba267b4c1911553775563181-Mast--Harbour-Men-Blue-Printed-Polo-Collar-T-shirt-164155377-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8325349/2019/3/28/ba846dc2-c742-44b7-8962-bba267b4c1911553775563181-Mast--Harbour-Men-Blue-Printed-Polo-Collar-T-shirt-164155377-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8325349/2019/3/28/4866d1c4-e454-4349-a08d-603dcb8328a11553775563146-Mast--Harbour-Men-Blue-Printed-Polo-Collar-T-shirt-164155377-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8325349/2019/3/28/6b5efbab-dffd-46f1-a416-a661329176c41553775563102-Mast--Harbour-Men-Blue-Printed-Polo-Collar-T-shirt-164155377-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8325349/2019/3/28/673557a9-7871-4dc8-8be5-f99140a66a081553775563058-Mast--Harbour-Men-Blue-Printed-Polo-Collar-T-shirt-164155377-4.jpg"
-    ],
-    "price": 419.0,
-    "mrp": 1399.0,
-    "discount": 70,
-    "commission": 33.52,
-    "link": "https://myntr.it/0CRoF99",
-    "category": "men-fashion/men-tshirt",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-8325349?id=5382823",
-    "search": "Mast Harbour Men Blue Printed Polo Collar T-shirt"
-   },
-   {
-    "id": "PPS16-2303538",
-    "name": "Roadster Men Brown & Black Striped Polo Collar T-shirt",
-    "brand": "Roadster",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2303538/2018/3/12/11520858616978-Roadster-Men-Brown-Striped-Polo-Collar-T-shirt-9451520858616785-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2303538/2018/3/12/11520858616978-Roadster-Men-Brown-Striped-Polo-Collar-T-shirt-9451520858616785-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2303538/2018/3/12/11520858616954-Roadster-Men-Brown-Striped-Polo-Collar-T-shirt-9451520858616785-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2303538/2018/3/12/11520858616918-Roadster-Men-Brown-Striped-Polo-Collar-T-shirt-9451520858616785-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2303538/2018/3/12/11520858616895-Roadster-Men-Brown-Striped-Polo-Collar-T-shirt-9451520858616785-4.jpg"
-    ],
-    "price": 439.0,
-    "mrp": 1099.0,
-    "discount": 60,
-    "commission": 35.12,
-    "link": "https://myntr.it/dt4l8iv",
-    "category": "men-fashion/men-tshirt",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-2303538?id=5382823",
-    "search": "Roadster Men Brown Black Striped Polo Collar T-shirt"
-   },
-   {
-    "id": "PPS16-10943392",
-    "name": "Roadster Men Navy Blue Embossed Printed Round Neck T-shirt",
-    "brand": "Roadster",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10943392/2020/2/13/347ce3e2-c3d0-4de7-b244-9fe678a3f50a1581569766726-Roadster-Men-Navy-Blue-Embossed-Printed-Round-Neck-T-shirt-5-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10943392/2020/2/13/347ce3e2-c3d0-4de7-b244-9fe678a3f50a1581569766726-Roadster-Men-Navy-Blue-Embossed-Printed-Round-Neck-T-shirt-5-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10943392/2020/2/13/e3c3dd9c-efc0-426e-9985-a783876bdaff1581569766684-Roadster-Men-Navy-Blue-Embossed-Printed-Round-Neck-T-shirt-5-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10943392/2020/2/13/da9000da-f113-4291-acac-b15b667af29c1581569766642-Roadster-Men-Navy-Blue-Embossed-Printed-Round-Neck-T-shirt-5-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10943392/2020/2/13/f8d9917a-a497-4ac8-b42f-04753f1f09901581569766602-Roadster-Men-Navy-Blue-Embossed-Printed-Round-Neck-T-shirt-5-4.jpg"
-    ],
-    "price": 319.0,
-    "mrp": 799.0,
-    "discount": 60,
-    "commission": 25.52,
-    "link": "https://myntr.it/HKtmkUr",
-    "category": "men-fashion/men-tshirt",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-10943392?id=5382823",
-    "search": "Roadster Men Navy Blue Embossed Printed Round Neck T-shirt"
-   },
-   {
-    "id": "PPS16-1801074",
-    "name": "Jack & Jones Men Blue Solid Henley Neck T-shirt",
-    "brand": "Jack & Jones",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1801074/2017/5/9/11494312107320-Jack--Jones-Men-Tshirts-1481494312107029-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1801074/2017/5/9/11494312107320-Jack--Jones-Men-Tshirts-1481494312107029-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1801074/2017/5/9/11494312107299-Jack--Jones-Men-Tshirts-1481494312107029-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1801074/2017/5/9/11494312107282-Jack--Jones-Men-Tshirts-1481494312107029-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1801074/2017/5/9/11494312107259-Jack--Jones-Men-Tshirts-1481494312107029-4.jpg"
-    ],
-    "price": 584.0,
-    "mrp": 1299.0,
-    "discount": 55,
-    "commission": 46.72,
-    "link": "https://myntr.it/E7n23qx",
-    "category": "men-fashion/men-tshirt",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-1801074?id=5382823",
-    "search": "Jack Jones Men Blue Solid Henley Neck T-shirt"
-   },
-   {
-    "id": "PPS17-460441890-multicolour",
-    "name": "Slim Fit Striped Polo T-shirt",
-    "brand": "U.S. Polo Assn.",
-    "store": "AJIO",
-    "image": "https://assets.ajio.com/medias/sys_master/root/h17/h28/13813945204766/-473Wx593H-460441890-multicolour-MODEL.jpg",
-    "images": [
-     "https://assets.ajio.com/medias/sys_master/root/h17/h28/13813945204766/-473Wx593H-460441890-multicolour-MODEL.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/h6d/h55/13813942845470/-473Wx593H-460441890-multicolour-MODEL3.jpg"
-    ],
-    "price": 1899.0,
-    "mrp": 1899.0,
-    "discount": 0,
-    "commission": 189.9,
-    "link": "https://ajiio.in/B76gnFt",
-    "category": "men-fashion/men-tshirt",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460441890-multicolour?id=5382823",
-    "search": "Slim Fit Striped Polo T-shirt"
-   },
-   {
-    "id": "PPS17-460441865-red",
-    "name": "Slim Fit Colourblock Polo T-shirt",
-    "brand": "U.S. Polo Assn.",
-    "store": "AJIO",
-    "image": "https://assets.ajio.com/medias/sys_master/root/h01/h2d/13817717194782/-473Wx593H-460441865-red-MODEL.jpg",
-    "images": [
-     "https://assets.ajio.com/medias/sys_master/root/h01/h2d/13817717194782/-473Wx593H-460441865-red-MODEL.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/hdc/h3e/13817730564126/-473Wx593H-460441865-red-MODEL2.jpg"
-    ],
-    "price": 1899.0,
-    "mrp": 1899.0,
-    "discount": 0,
-    "commission": 189.9,
-    "link": "https://ajiio.in/379wRz3",
-    "category": "men-fashion/men-tshirt",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460441865-red?id=5382823",
-    "search": "Slim Fit Colourblock Polo T-shirt"
-   },
-   {
-    "id": "PPS17-460314158-black",
-    "name": "Speckled Polo T-shirt with Vented Hemline",
-    "brand": "UNITED COLORS OF BENETTON",
-    "store": "AJIO",
-    "image": "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f109ecef997dd433b4f11e6/-473Wx593H-460314158-black-MODEL.jpg",
-    "images": [
-     "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f109ecef997dd433b4f11e6/-473Wx593H-460314158-black-MODEL.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f10a37e7cdb8c721b7eac3d/-473Wx593H-460314158-black-MODEL3.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f10a19a7cdb8c721b7ea1d7/-473Wx593H-460314158-black-MODEL2.jpg"
-    ],
-    "price": 1799.0,
-    "mrp": 1799.0,
-    "discount": 0,
-    "commission": 179.9,
-    "link": "https://ajiio.in/wuaA0k3",
-    "category": "men-fashion/men-tshirt",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460314158-black?id=5382823",
-    "search": "Speckled Polo T-shirt with Vented Hemline"
-   },
-   {
-    "id": "PPS17-460258697-grey",
-    "name": "Textured Crew-Neck T-shirt with Applique",
-    "brand": "ED HARDY",
-    "store": "AJIO",
-    "image": "https://assets.ajio.com/medias/sys_master/root/h69/h23/11839339888670/-473Wx593H-460258697-grey-MODEL.jpg",
-    "images": [
-     "https://assets.ajio.com/medias/sys_master/root/h69/h23/11839339888670/-473Wx593H-460258697-grey-MODEL.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/hc5/h1c/11839342247966/-473Wx593H-460258697-grey-MODEL6.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/hbb/hd9/11839341985822/-473Wx593H-460258697-grey-MODEL4.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/hfe/h84/11839341461534/-473Wx593H-460258697-grey-MODEL5.jpg"
-    ],
-    "price": 1699.0,
-    "mrp": 1699.0,
-    "discount": 0,
-    "commission": 169.9,
-    "link": "https://ajiio.in/bI1hktN",
-    "category": "men-fashion/men-tshirt",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460258697-grey?id=5382823",
-    "search": "Textured Crew-Neck T-shirt with Applique"
-   }
-  ],
-  "shop_links": [
-   [
-    "See all on Myntra",
-    "https://myntr.it/50dkURK"
-   ],
-   [
-    "See all on AJIO",
-    "https://ajiio.in/SWYwIEy"
-   ],
-   [
-    "Search on Amazon",
-    "https://www.amazon.in/s?k=t+shirt+outfit+men+2026&tag=getyourdeal00-21"
-   ]
-  ],
-  "week": "2026-11-09",
-  "built_at": "2026-11-09T13:41:47.124885+05:30"
  },
  {
   "key": "heels:women",
@@ -3098,414 +3890,6 @@
    [
     "Search on Amazon",
     "https://www.amazon.in/s?k=shirt+outfit+men+casual&tag=getyourdeal00-21"
-   ]
-  ],
-  "week": "2026-11-09",
-  "built_at": "2026-11-09T13:41:47.124885+05:30"
- },
- {
-  "key": "handbag:women",
-  "type": "handbag",
-  "gender": "women",
-  "phrase": "handbags 2026",
-  "title": "Handbags 2026",
-  "slug": "handbags-2026",
-  "related": [
-   "handbags 2026 trends",
-   "handbags for women",
-   "handbags for school",
-   "handbags aesthetic",
-   "handbags and purses",
-   "handbags luxury",
-   "handbags for ladies",
-   "handbags for college"
-  ],
-  "score": 7.38,
-  "board": "Jewellery & Accessories Ideas",
-  "products": [
-   {
-    "id": "PPS16-8096085",
-    "name": "Lino Perros Black Solid Sling Bag",
-    "brand": "Lino Perros",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8096085/2020/2/5/d64c0f8e-95b6-468d-9032-859d925f84c51580884714875-Lino-Perros-Black-Solid-Sling-Bag-5701580884713558-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8096085/2020/2/5/d64c0f8e-95b6-468d-9032-859d925f84c51580884714875-Lino-Perros-Black-Solid-Sling-Bag-5701580884713558-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8096085/2020/2/5/90c1cd41-18f5-4a06-8ea7-32aa87923ab01580884714828-Lino-Perros-Black-Solid-Sling-Bag-5701580884713558-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8096085/2020/2/5/f7a161f4-419d-433d-aa16-2426311d32c81580884714781-Lino-Perros-Black-Solid-Sling-Bag-5701580884713558-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8096085/2020/2/5/ec1c41a5-1cda-402b-ac7c-eb10fd43f5d51580884714734-Lino-Perros-Black-Solid-Sling-Bag-5701580884713558-4.jpg"
-    ],
-    "price": 1227.0,
-    "mrp": 2995.0,
-    "discount": 59,
-    "commission": 98.16,
-    "link": "https://myntr.it/Wj3Oe2n",
-    "category": "accessories/handbags",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-8096085?id=5382823",
-    "search": "Lino Perros Black Solid Sling Bag"
-   },
-   {
-    "id": "PPS16-8376747",
-    "name": "Lino Perros Black Quilted Solid Handheld Bag",
-    "brand": "Lino Perros",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8376747/2019/1/16/2399380d-a51a-45ab-b145-d92bcc32b05b1547624978613-Lino-Perros-Black-Quilted-Solid-Handheld-Bag-855154762497735-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8376747/2019/1/16/2399380d-a51a-45ab-b145-d92bcc32b05b1547624978613-Lino-Perros-Black-Quilted-Solid-Handheld-Bag-855154762497735-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8376747/2019/1/16/e4fb5bd0-b672-4076-a873-04949e5410221547624978603-Lino-Perros-Black-Quilted-Solid-Handheld-Bag-855154762497735-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8376747/2019/1/16/e4efa864-99bd-45d5-aabc-886a9ea91fef1547624978589-Lino-Perros-Black-Quilted-Solid-Handheld-Bag-855154762497735-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/8376747/2019/1/16/7480b379-d5e7-4dd1-90a2-6a71fba623151547624978574-Lino-Perros-Black-Quilted-Solid-Handheld-Bag-855154762497735-4.jpg"
-    ],
-    "price": 1932.0,
-    "mrp": 4495.0,
-    "discount": 57,
-    "commission": 154.56,
-    "link": "https://myntr.it/Fjwe2uw",
-    "category": "accessories/handbags",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-8376747?id=5382823",
-    "search": "Lino Perros Black Quilted Solid Handheld Bag"
-   },
-   {
-    "id": "PPS16-1629743",
-    "name": "Mast & Harbour Green Sling Bag",
-    "brand": "Mast & Harbour",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629743/2017/1/18/11484729049334-Mast--Harbour-Green-Sling-Bag-5151484729049125-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629743/2017/1/18/11484729049334-Mast--Harbour-Green-Sling-Bag-5151484729049125-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629743/2017/1/18/11484729049310-Mast--Harbour-Green-Sling-Bag-5151484729049125-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629743/2017/1/18/11484729049284-Mast--Harbour-Green-Sling-Bag-5151484729049125-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629743/2017/1/18/11484729049255-Mast--Harbour-Green-Sling-Bag-5151484729049125-4.jpg"
-    ],
-    "price": 1199.0,
-    "mrp": 2399.0,
-    "discount": 50,
-    "commission": 95.92,
-    "link": "https://myntr.it/TYJbHl2",
-    "category": "accessories/handbags",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-1629743?id=5382823",
-    "search": "Mast Harbour Green Sling Bag"
-   },
-   {
-    "id": "PPS16-1629741",
-    "name": "Mast & Harbour Navy Shoulder Bag",
-    "brand": "Mast & Harbour",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629741/2017/1/18/11484729042389-Mast--Harbour-Navy-Textured-Shoulder-Bag-8051484729042179-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629741/2017/1/18/11484729042389-Mast--Harbour-Navy-Textured-Shoulder-Bag-8051484729042179-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629741/2017/1/18/11484729042364-Mast--Harbour-Navy-Textured-Shoulder-Bag-8051484729042179-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629741/2017/1/18/11484729042298-Mast--Harbour-Navy-Textured-Shoulder-Bag-8051484729042179-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1629741/2017/1/18/11484729042275-Mast--Harbour-Navy-Textured-Shoulder-Bag-8051484729042179-4.jpg"
-    ],
-    "price": 1682.0,
-    "mrp": 3299.0,
-    "discount": 49,
-    "commission": 134.56,
-    "link": "https://myntr.it/oe5K064",
-    "category": "accessories/handbags",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-1629741?id=5382823",
-    "search": "Mast Harbour Navy Shoulder Bag"
-   },
-   {
-    "id": "PPS16-1642157",
-    "name": "DressBerry Red Textured Bucket Bag",
-    "brand": "DressBerry",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1642157/2019/1/2/98bfded3-4fb7-4321-ae52-09db5150cfb11546428837295-DressBerry-Red-Textured-Bucket-Bag-5641546428835338-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1642157/2019/1/2/98bfded3-4fb7-4321-ae52-09db5150cfb11546428837295-DressBerry-Red-Textured-Bucket-Bag-5641546428835338-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1642157/2019/1/2/306f120a-3d9d-4287-9e86-da183a19bed61546428837268-DressBerry-Red-Textured-Bucket-Bag-5641546428835338-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1642157/2019/1/2/2d8087c7-7174-416c-a682-1fcb8af2bd8e1546428837251-DressBerry-Red-Textured-Bucket-Bag-5641546428835338-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/1642157/2019/1/2/a92e0c07-5a7f-4e10-b58c-464fc5f8600d1546428837235-DressBerry-Red-Textured-Bucket-Bag-5641546428835338-4.jpg"
-    ],
-    "price": 1351.0,
-    "mrp": 2599.0,
-    "discount": 48,
-    "commission": 108.08,
-    "link": "https://myntr.it/bfiiWmc",
-    "category": "accessories/handbags",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-1642157?id=5382823",
-    "search": "DressBerry Red Textured Bucket Bag"
-   },
-   {
-    "id": "PPS16-2034455",
-    "name": "DressBerry Maroon Solid Shoulder Bag",
-    "brand": "DressBerry",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2034455/2017/9/16/11505543200138-DressBerry-Maroon-Solid-Shoulder-Bag-3671505543199876-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2034455/2017/9/16/11505543200138-DressBerry-Maroon-Solid-Shoulder-Bag-3671505543199876-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2034455/2017/9/16/11505543200106-DressBerry-Maroon-Solid-Shoulder-Bag-3671505543199876-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2034455/2017/9/16/11505543200060-DressBerry-Maroon-Solid-Shoulder-Bag-3671505543199876-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2034455/2017/9/16/11505543200035-DressBerry-Maroon-Solid-Shoulder-Bag-3671505543199876-4.jpg"
-    ],
-    "price": 2015.0,
-    "mrp": 3599.0,
-    "discount": 44,
-    "commission": 161.2,
-    "link": "https://myntr.it/8zwEdVr",
-    "category": "accessories/handbags",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-2034455?id=5382823",
-    "search": "DressBerry Maroon Solid Shoulder Bag"
-   },
-   {
-    "id": "PPS16-11405412",
-    "name": "Accessorize Gold-Toned Embellished & Embroidered Box Clutch",
-    "brand": "Accessorize",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/11405412/2020/2/6/dc905a5e-398b-409d-84a4-a03bf3d158db1580972531253-Accessorize-Zebra-Beaded-Hardcase-Clutch-6111580972529418-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/11405412/2020/2/6/dc905a5e-398b-409d-84a4-a03bf3d158db1580972531253-Accessorize-Zebra-Beaded-Hardcase-Clutch-6111580972529418-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/11405412/2020/2/6/9e12ba8e-b721-42db-82ef-89a08f47c0b91580972531192-Accessorize-Zebra-Beaded-Hardcase-Clutch-6111580972529418-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/11405412/2020/2/6/ad0a4c17-4261-4324-ba6a-56920aea148a1580972531148-Accessorize-Zebra-Beaded-Hardcase-Clutch-6111580972529418-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/11405412/2020/2/6/08c8ad89-b754-4a1c-b0d6-58cacc39fa7a1580972531107-Accessorize-Zebra-Beaded-Hardcase-Clutch-6111580972529418-4.jpg"
-    ],
-    "price": 5521.0,
-    "mrp": 8495.0,
-    "discount": 35,
-    "commission": 441.68,
-    "link": "https://myntr.it/GLvAC6j",
-    "category": "accessories/handbags",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-11405412?id=5382823",
-    "search": "Accessorize Gold-Toned Embellished Embroidered Box Clutch"
-   },
-   {
-    "id": "PPS17-461225200-purple",
-    "name": "Textured Handbag with Sling Bag",
-    "brand": "Mark &amp; Keith",
-    "store": "AJIO",
-    "image": "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f10bb197cdb8c721b7ed418/-473Wx593H-461225200-purple-MODEL.jpg",
-    "images": [
-     "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f10bb197cdb8c721b7ed418/-473Wx593H-461225200-purple-MODEL.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f10bb197cdb8c721b7ed3f4/-473Wx593H-461225200-purple-MODEL6.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/ajio/catalog/5f10bb197cdb8c721b7ed3ef/-473Wx593H-461225200-purple-MODEL4.jpg"
-    ],
-    "price": 3999.0,
-    "mrp": 3999.0,
-    "discount": 0,
-    "commission": 399.9,
-    "link": "https://ajiio.in/zu1y0eW",
-    "category": "accessories/handbags",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-461225200-purple?id=5382823",
-    "search": "Textured Handbag with Sling Bag"
-   }
-  ],
-  "shop_links": [
-   [
-    "See all on Myntra",
-    "https://myntr.it/2RqoxZ0"
-   ],
-   [
-    "See all on AJIO",
-    "https://ajiio.in/1PuB5Kn"
-   ],
-   [
-    "Search on Amazon",
-    "https://www.amazon.in/s?k=handbags+2026&tag=getyourdeal00-21"
-   ]
-  ],
-  "week": "2026-11-09",
-  "built_at": "2026-11-09T13:41:47.124885+05:30"
- },
- {
-  "key": "kurta:women",
-  "type": "kurta",
-  "gender": "women",
-  "phrase": "kurti designs latest",
-  "title": "Kurti Designs Latest",
-  "slug": "kurti-designs-latest",
-  "related": [
-   "kurta designs women",
-   "kurti designs",
-   "kurta designs",
-   "kurti outfit",
-   "kurta sets for women",
-   "kurti set",
-   "kurta set",
-   "kurta outfits women"
-  ],
-  "score": 9.39,
-  "board": "Indian Ethnic Wear & Wedding Guest Outfits",
-  "products": [
-   {
-    "id": "PPS16-10206819",
-    "name": "W Women Mustard Yellow Yoke Design Straight Kurta",
-    "brand": "W",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206819/2019/9/19/597aabb6-2131-45e3-b2df-07c86fac452c1568871186486-W-Women-Kurtas-9381568871184338-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206819/2019/9/19/597aabb6-2131-45e3-b2df-07c86fac452c1568871186486-W-Women-Kurtas-9381568871184338-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206819/2019/9/19/515077d3-9aa1-4261-9a4b-5b813dc85f271568871186454-W-Women-Kurtas-9381568871184338-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206819/2019/9/19/3c0bc3ff-c4bd-43d6-981f-5c620a5fd6fd1568871186423-W-Women-Kurtas-9381568871184338-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206819/2019/9/19/c44a0559-32f1-41f0-ad99-3678522bcfda1568882659594-W-Women-Kurtas-7131568882659312-4.jpg"
-    ],
-    "price": 599.0,
-    "mrp": 1999.0,
-    "discount": 70,
-    "commission": 47.92,
-    "link": "https://myntr.it/o7BA4Ym",
-    "category": "women-fashion/kurta-kurti",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-10206819?id=5382823",
-    "search": "W Women Mustard Yellow Yoke Design Straight Kurta"
-   },
-   {
-    "id": "PPS16-10206885",
-    "name": "W Women Green & Silver Yoke-Design Straight Kurta",
-    "brand": "W",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206885/2019/10/16/bc587566-a715-4105-b6cc-d58ef117a7ab1571211634141-W-Women-Kurtas-4381571211632652-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206885/2019/10/16/bc587566-a715-4105-b6cc-d58ef117a7ab1571211634141-W-Women-Kurtas-4381571211632652-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206885/2019/10/16/c7df7645-d421-48c6-ac17-07785af628581571211634098-W-Women-Kurtas-4381571211632652-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206885/2019/10/16/60b1768c-b51b-4fca-b777-cc41c18e76581571211634058-W-Women-Kurtas-4381571211632652-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10206885/2019/10/16/3453e7e4-d0f0-492d-a28d-bc8390d6603d1571211634019-W-Women-Kurtas-4381571211632652-4.jpg"
-    ],
-    "price": 599.0,
-    "mrp": 1999.0,
-    "discount": 70,
-    "commission": 47.92,
-    "link": "https://myntr.it/leoXI8I",
-    "category": "women-fashion/kurta-kurti",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-10206885?id=5382823",
-    "search": "W Women Green Silver Yoke-Design Straight Kurta"
-   },
-   {
-    "id": "PPS17-461110350-blue",
-    "name": "Floral Print Straight Kurta",
-    "brand": "MYSHKA",
-    "store": "AJIO",
-    "image": "https://assets.ajio.com/medias/sys_master/root/hb9/hea/15579759542302/-473Wx593H-461110350-blue-MODEL.jpg",
-    "images": [
-     "https://assets.ajio.com/medias/sys_master/root/hb9/hea/15579759542302/-473Wx593H-461110350-blue-MODEL.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/hc3/hf0/15579765768222/-473Wx593H-461110350-blue-MODEL4.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/haf/hfc/15579769569310/-473Wx593H-461110350-blue-MODEL2.jpg"
-    ],
-    "price": 399.0,
-    "mrp": 1299.0,
-    "discount": 69,
-    "commission": 39.9,
-    "link": "https://ajiio.in/Fyp0Bj6",
-    "category": "women-fashion/kurta-kurti",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-461110350-blue?id=5382823",
-    "search": "Floral Print Straight Kurta"
-   },
-   {
-    "id": "PPS16-2323151",
-    "name": "Anouk Women Red & Green Printed A-Line Kurta",
-    "brand": "Anouk",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2323151/2018/6/11/f7062559-f84f-4a5c-8286-15f6dad7ad641528712818540-Anouk-Women-Red--Green-Printed-A-Line-Kurta-6661528712817385-1.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2323151/2018/6/11/f7062559-f84f-4a5c-8286-15f6dad7ad641528712818540-Anouk-Women-Red--Green-Printed-A-Line-Kurta-6661528712817385-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2323151/2018/6/11/8c026b3a-ddd1-49b8-a988-053ca897d4501528712818509-Anouk-Women-Red--Green-Printed-A-Line-Kurta-6661528712817385-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2323151/2018/6/11/2a2ba2b7-9d77-4cfd-a261-b623d3c54cc11528712818485-Anouk-Women-Red--Green-Printed-A-Line-Kurta-6661528712817385-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/2323151/2018/6/11/f61bf909-3645-4c5f-8695-31bbcab52b671528712818457-Anouk-Women-Red--Green-Printed-A-Line-Kurta-6661528712817385-4.jpg"
-    ],
-    "price": 594.0,
-    "mrp": 1699.0,
-    "discount": 65,
-    "commission": 47.52,
-    "link": "https://myntr.it/cy1wBbw",
-    "category": "women-fashion/kurta-kurti",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-2323151?id=5382823",
-    "search": "Anouk Women Red Green Printed A-Line Kurta"
-   },
-   {
-    "id": "PPS16-10959710",
-    "name": "Anouk Women Pink & Mustard Yellow Printed Straight Kurta",
-    "brand": "Anouk",
-    "store": "Myntra",
-    "image": "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10959710/2020/6/12/4a304bf4-e760-4541-8397-30b5a4e2090b1591954912936-Anouk-Women-Kurtas-2871591954910211-3.jpg",
-    "images": [
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10959710/2020/6/12/4a304bf4-e760-4541-8397-30b5a4e2090b1591954912936-Anouk-Women-Kurtas-2871591954910211-3.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10959710/2020/6/12/aca930e6-5d98-48e7-90a9-69634a3057e51591954912996-Anouk-Women-Kurtas-2871591954910211-2.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10959710/2020/6/12/66a58426-8a22-452c-8c02-acb79dd0b8b41591954913053-Anouk-Women-Kurtas-2871591954910211-1.jpg",
-     "https://assets.Myntassets.com/h_720,q_90,w_540/v1/assets/images/10959710/2020/6/12/76da5630-a3c0-4775-9f1f-1c5be4cd87001591954912894-Anouk-Women-Kurtas-2871591954910211-4.jpg"
-    ],
-    "price": 559.0,
-    "mrp": 1599.0,
-    "discount": 65,
-    "commission": 44.72,
-    "link": "https://myntr.it/8eNN3tQ",
-    "category": "women-fashion/kurta-kurti",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/2468/PPS16-10959710?id=5382823",
-    "search": "Anouk Women Pink Mustard Yellow Printed Straight Kurta"
-   },
-   {
-    "id": "PPS17-460313926-maroon",
-    "name": "High-Neck Kurta with Bell Sleeves",
-    "brand": "Idalia",
-    "store": "AJIO",
-    "image": "https://assets.ajio.com/medias/sys_master/root/h78/h39/13300257292318/-473Wx593H-460313926-maroon-MODEL.jpg",
-    "images": [
-     "https://assets.ajio.com/medias/sys_master/root/h78/h39/13300257292318/-473Wx593H-460313926-maroon-MODEL.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/hed/h52/13300259192862/-473Wx593H-460313926-maroon-MODEL5.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/h32/h9f/13300258930718/-473Wx593H-460313926-maroon-MODEL2.jpg"
-    ],
-    "price": 684.0,
-    "mrp": 1799.0,
-    "discount": 62,
-    "commission": 68.4,
-    "link": "https://ajiio.in/4u9lhsY",
-    "category": "women-fashion/kurta-kurti",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460313926-maroon?id=5382823",
-    "search": "High-Neck Kurta with Bell Sleeves"
-   },
-   {
-    "id": "PPS17-461110794-blue",
-    "name": "Textured Straight Kurta",
-    "brand": "MYSHKA",
-    "store": "AJIO",
-    "image": "https://assets.ajio.com/medias/sys_master/root/hd6/h6a/15579146387486/-473Wx593H-461110794-blue-MODEL.jpg",
-    "images": [
-     "https://assets.ajio.com/medias/sys_master/root/hd6/h6a/15579146387486/-473Wx593H-461110794-blue-MODEL.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/h71/hd9/15579143569438/-473Wx593H-461110794-blue-MODEL4.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/h92/hb8/15579156217886/-473Wx593H-461110794-blue-MODEL5.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/hcb/h77/15579153530910/-473Wx593H-461110794-blue-MODEL2.jpg"
-    ],
-    "price": 456.0,
-    "mrp": 1199.0,
-    "discount": 62,
-    "commission": 45.6,
-    "link": "https://ajiio.in/pVOV0p8",
-    "category": "women-fashion/kurta-kurti",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-461110794-blue?id=5382823",
-    "search": "Textured Straight Kurta"
-   },
-   {
-    "id": "PPS17-460313987-darkgreen",
-    "name": "Floral Print Anarkali Kurta with Gota Panels",
-    "brand": "Idalia",
-    "store": "AJIO",
-    "image": "https://assets.ajio.com/medias/sys_master/root/h91/hd9/13299653836830/-473Wx593H-460313987-darkgreen-MODEL.jpg",
-    "images": [
-     "https://assets.ajio.com/medias/sys_master/root/h91/hd9/13299653836830/-473Wx593H-460313987-darkgreen-MODEL.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/h6d/h11/13299655737374/-473Wx593H-460313987-darkgreen-MODEL2.jpg",
-     "https://assets.ajio.com/medias/sys_master/root/h6f/he2/13299655475230/-473Wx593H-460313987-darkgreen-MODEL3.jpg"
-    ],
-    "price": 1462.0,
-    "mrp": 3399.0,
-    "discount": 57,
-    "commission": 146.2,
-    "link": "https://ajiio.in/3kns9QH",
-    "category": "women-fashion/kurta-kurti",
-    "item_link": "https://trackingv3.linkredirect.in/visitproduct/3178/PPS17-460313987-darkgreen?id=5382823",
-    "search": "Floral Print Anarkali Kurta with Gota Panels"
-   }
-  ],
-  "shop_links": [
-   [
-    "See all on Myntra",
-    "https://myntr.it/iUjJsPq"
-   ],
-   [
-    "See all on AJIO",
-    "https://ajiio.in/rxR7b4E"
-   ],
-   [
-    "Search on Amazon",
-    "https://www.amazon.in/s?k=kurti+designs+latest&tag=getyourdeal00-21"
    ]
   ],
   "week": "2026-11-09",
