@@ -136,5 +136,11 @@
   "transactions": 0.0,
   "profit": 0.0,
   "date": "2026-11-30"
+ },
+ {
+  "clicks": 28.0,
+  "transactions": 0.0,
+  "profit": 0.0,
+  "date": "2026-12-01"
  }
 ]
