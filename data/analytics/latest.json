@@ -1,24 +1,18 @@
 {
  "summary": {
-  "impressions": 1036.0,
+  "impressions": 1043.0,
   "engagements": 66.0,
   "outbound_clicks": 21.0,
   "saves": 1.0,
   "days": 30
  },
  "deltas": {
-  "impression": -0.5229,
-  "engagement": -0.2,
-  "outboundClick": 0.3125,
+  "impression": -0.5122,
+  "engagement": -0.1081,
+  "outboundClick": 0.4,
   "save": null
  },
  "daily": [
-  {
-   "date": "2026-11-01",
-   "impressions": 44.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
   {
    "date": "2026-11-02",
    "impressions": 17.0,
@@ -195,7 +189,13 @@
   },
   {
    "date": "2026-12-01",
-   "impressions": 48.0,
+   "impressions": 59.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "impressions": 40.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,7 +205,7 @@
    "name": "Indian Ethnic Wear & Wedding Guest Outfits",
    "pins": 36,
    "url": "/getyourdeal45/indian-ethnic-wear-wedding-guest-outfits/",
-   "impressions": 208.0,
+   "impressions": 201.0,
    "engagements": 11.0,
    "pin_clicks": 6.0,
    "outbound_clicks": 5.0,
@@ -215,7 +215,7 @@
    "name": "Men's Outfit Ideas",
    "pins": 37,
    "url": "/getyourdeal45/mens-outfit-ideas/",
-   "impressions": 200.0,
+   "impressions": 186.0,
    "engagements": 6.0,
    "pin_clicks": 4.0,
    "outbound_clicks": 2.0,
@@ -235,57 +235,57 @@
    "name": "Shoes & Sneaker Outfits",
    "pins": 14,
    "url": "/getyourdeal45/shoes-sneaker-outfits/",
-   "impressions": 148.0,
+   "impressions": 146.0,
    "engagements": 0.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
   {
-   "name": "Outfit Ideas for Women",
-   "pins": 18,
-   "url": "/getyourdeal45/outfit-ideas-for-women/",
-   "impressions": 89.0,
-   "engagements": 11.0,
-   "pin_clicks": 7.0,
-   "outbound_clicks": 3.0,
-   "saves": 1.0
-  },
-  {
    "name": "Social",
    "pins": 6,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 64.0,
+   "impressions": 113.0,
    "engagements": 6.0,
    "pin_clicks": 5.0,
    "outbound_clicks": 1.0,
    "saves": 0.0
   },
   {
-   "name": "Jewellery & Accessories Ideas",
-   "pins": 7,
-   "url": "/getyourdeal45/jewellery-accessories-ideas/",
-   "impressions": 56.0,
-   "engagements": 8.0,
-   "pin_clicks": 5.0,
+   "name": "Outfit Ideas for Women",
+   "pins": 19,
+   "url": "/getyourdeal45/outfit-ideas-for-women/",
+   "impressions": 84.0,
+   "engagements": 11.0,
+   "pin_clicks": 7.0,
    "outbound_clicks": 3.0,
-   "saves": 0.0
+   "saves": 1.0
   },
   {
    "name": "Makeup & Beauty Picks",
    "pins": 11,
    "url": "/getyourdeal45/makeup-beauty-picks/",
-   "impressions": 56.0,
+   "impressions": 55.0,
    "engagements": 5.0,
    "pin_clicks": 3.0,
    "outbound_clicks": 2.0,
    "saves": 0.0
   },
   {
+   "name": "Jewellery & Accessories Ideas",
+   "pins": 7,
+   "url": "/getyourdeal45/jewellery-accessories-ideas/",
+   "impressions": 52.0,
+   "engagements": 8.0,
+   "pin_clicks": 5.0,
+   "outbound_clicks": 3.0,
+   "saves": 0.0
+  },
+  {
    "name": "Home Decor Ideas India",
    "pins": 10,
    "url": "/getyourdeal45/home-decor-ideas-india/",
-   "impressions": 52.0,
+   "impressions": 43.0,
    "engagements": 9.0,
    "pin_clicks": 5.0,
    "outbound_clicks": 4.0,
@@ -306,7 +306,7 @@
    "id": "1096837684289837151",
    "title": "",
    "link": "",
-   "impressions": 52.0,
+   "impressions": 103.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -315,7 +315,7 @@
    "id": "1096837684290007288",
    "title": "",
    "link": "",
-   "impressions": 42.0,
+   "impressions": 96.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -420,6 +420,15 @@
    "saves": 0.0
   },
   {
+   "id": "1096837684290264171",
+   "title": "Polo + Straight Jeans | Outfit idea for men",
+   "link": "",
+   "impressions": 7.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
    "id": "1096837684290180971",
    "title": "Oversized Sweatshirt + Cargo Pants | Outfit idea for men",
    "link": "",
@@ -467,15 +476,6 @@
   {
    "id": "1096837684289379571",
    "title": "Handbags 2026: Mast & Harbour Green Sling Bag ₹1,199",
-   "link": "",
-   "impressions": 6.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684290264171",
-   "title": "Polo + Straight Jeans | Outfit idea for men",
    "link": "",
    "impressions": 6.0,
    "pin_clicks": 0.0,
@@ -564,8 +564,26 @@
    "saves": 0.0
   },
   {
+   "id": "1096837684290114941",
+   "title": "Heels for Women: Chumbak Women Brown & White Comfort Sandals ₹1,356",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
    "id": "1096837684289189334",
    "title": "Korean Pant for Men · Under ₹699 today",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684288780764",
+   "title": "Winter Outfits for Men: 8 Picks from ₹395",
    "link": "",
    "impressions": 5.0,
    "pin_clicks": 0.0,
@@ -589,11 +607,29 @@
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
+  },
+  {
+   "id": "1096837684290052099",
+   "title": "Oversized Sweatshirt + Cargo Pants | Outfit idea for men",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290250559",
+   "title": "",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
   }
  ],
  "audience": {
-  "total": 213.0,
+  "total": 197.0,
   "engaged": 10.0
  },
- "fetched_at": "2026-12-02T03:40+05:30"
+ "fetched_at": "2026-12-02T09:33+05:30"
 }

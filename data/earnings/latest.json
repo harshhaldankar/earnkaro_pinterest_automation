@@ -1,16 +1,7 @@
 {
- "taken_at": "2026-12-02T03:38+05:30",
+ "taken_at": "2026-12-02T09:32+05:30",
  "range": "Last 14 Days",
- "orders": [
-  {
-   "store": "Myntra",
-   "commission": 41.7,
-   "status": "Pending",
-   "date": "2026-10-31",
-   "order": "…9003",
-   "share_id": "jFR8n5Z"
-  }
- ],
+ "orders": [],
  "totals": {
   "total_earned": 57.7,
   "total_ordervalue": 2147.0,
