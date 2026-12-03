@@ -1,5 +1,5 @@
 {
- "taken_at": "2026-12-02T09:32+05:30",
+ "taken_at": "2026-12-03T08:52+05:30",
  "range": "Last 14 Days",
  "orders": [],
  "totals": {
@@ -16,13 +16,13 @@
   "traffic_source_status": "Disapproved"
  },
  "yesterday": {
-  "clicks": 28.0,
+  "clicks": 4.0,
   "transactions": 0.0,
   "profit": 0.0,
-  "date": "2026-12-01"
+  "date": "2026-12-02"
  },
  "last14": {
-  "clicks": 98.0,
+  "clicks": 99.0,
   "transactions": 0.0,
   "profit": 0.0
  },
@@ -70,12 +70,23 @@
   {
    "date": "2026-12-01",
    "profit": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "profit": 0.0
   }
  ],
  "brands": [
   {
    "store": "AJIO",
    "clicks": 9,
+   "transactions": 0,
+   "profit": 0.0,
+   "conversion": 0.0
+  },
+  {
+   "store": "Flipkart",
+   "clicks": 1,
    "transactions": 0,
    "profit": 0.0,
    "conversion": 0.0
