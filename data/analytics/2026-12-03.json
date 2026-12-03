@@ -1,6 +1,6 @@
 {
  "summary": {
-  "impressions": 1227.0,
+  "impressions": 1233.0,
   "engagements": 68.0,
   "outbound_clicks": 21.0,
   "saves": 1.0,
@@ -195,7 +195,7 @@
   },
   {
    "date": "2026-12-03",
-   "impressions": 28.0,
+   "impressions": 34.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,7 +205,7 @@
    "name": "Social",
    "pins": 6,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 285.0,
+   "impressions": 291.0,
    "engagements": 8.0,
    "pin_clicks": 7.0,
    "outbound_clicks": 1.0,
@@ -297,7 +297,7 @@
    "id": "1096837684289837151",
    "title": "",
    "link": "",
-   "impressions": 268.0,
+   "impressions": 275.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -306,7 +306,7 @@
    "id": "1096837684290007288",
    "title": "",
    "link": "",
-   "impressions": 252.0,
+   "impressions": 255.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -449,6 +449,15 @@
   {
    "id": "1096837684290344041",
    "title": "Puffer Jacket Winter Fit | Outfit idea for men",
+   "link": "",
+   "impressions": 7.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290586720",
+   "title": "",
    "link": "",
    "impressions": 7.0,
    "pin_clicks": 0.0,
@@ -634,20 +643,11 @@
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
-  },
-  {
-   "id": "1096837684290586720",
-   "title": "",
-   "link": "",
-   "impressions": 5.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
   }
  ],
  "audience": {
   "total": 215.0,
   "engaged": 10.0
  },
- "fetched_at": "2026-12-03T08:54+05:30"
+ "fetched_at": "2026-12-03T09:33+05:30"
 }
