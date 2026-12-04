@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-03T09:33+05:30",
+ "fetched_at": "2026-12-04T09:34+05:30",
  "username": "getyurdeal",
  "followers": 7,
  "media_count": 29,
@@ -28,7 +28,7 @@
    "likes": 3,
    "comments": 0,
    "reach": 0,
-   "views": 14,
+   "views": 16,
    "saves": 0,
    "shares": 0,
    "interactions": 0,
@@ -382,8 +382,8 @@
  ],
  "account": {},
  "errors": [
-  "(#10) Application does not have permission for this action (type OAuthException, code 10):  [fbtrace_id AAlNEBSttAdJql-hHgYuMcC]",
-  "(#10) Application does not have permission for this action (type OAuthException, code 10):  [fbtrace_id ABOrllSeF4X4heUEFDBcIM_]",
-  "(#10) Application does not have permission for this action (type OAuthException, code 10):  [fbtrace_id AEPlt4HPRvmyTiVehSIF9dE]"
+  "(#10) Application does not have permission for this action (type OAuthException, code 10):  [fbtrace_id AerWrEuizw8NqCeiEdiVxwS]",
+  "(#10) Application does not have permission for this action (type OAuthException, code 10):  [fbtrace_id AiQJgUBGfHYG1ea1756FzlI]",
+  "(#10) Application does not have permission for this action (type OAuthException, code 10):  [fbtrace_id AbYPFFsAIsO_dNUgFiHZbn3]"
  ]
 }
