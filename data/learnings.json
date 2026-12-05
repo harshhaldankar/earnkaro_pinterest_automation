@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:33+05:30",
+ "updated": "2026-12-05T18:22+05:30",
  "posts": {
   "pinterest": 37,
   "instagram": 20
@@ -83,7 +83,7 @@
    "office": {
     "weight": 0.89,
     "posts": 2,
-    "avg": 0.62
+    "avg": 0.63
    }
   },
   "style": {
@@ -374,10 +374,10 @@
    "shirt": {
     "weight": 1.23,
     "posts": 11,
-    "avg": 1.34
+    "avg": 1.33
    },
    "dress": {
-    "weight": 0.71,
+    "weight": 0.72,
     "posts": 7,
     "avg": 0.51
    },
@@ -442,7 +442,7 @@
     "avg": 0.82
    },
    "pyjama": {
-    "weight": 0.98,
+    "weight": 0.99,
     "posts": 2,
     "avg": 0.95
    },
@@ -651,13 +651,6 @@
   },
   {
    "kind": "weak",
-   "dim": "words",
-   "value": "dress",
-   "weight": 0.71,
-   "text": "\"dress\": 0.5x the average over 7 posts (shown less next week)"
-  },
-  {
-   "kind": "weak",
    "dim": "kind",
    "value": "bag",
    "weight": 0.72,
@@ -669,6 +662,13 @@
    "value": "everyday",
    "weight": 0.72,
    "text": "Everyday looks: 0.7x the average over 20 posts (shown less next week)"
+  },
+  {
+   "kind": "weak",
+   "dim": "words",
+   "value": "dress",
+   "weight": 0.72,
+   "text": "\"dress\": 0.5x the average over 7 posts (shown less next week)"
   },
   {
    "kind": "change",
