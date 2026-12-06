@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:33+05:30",
+ "updated": "2026-12-06T18:20+05:30",
  "posts": {
   "pinterest": 39,
   "instagram": 20
@@ -12,7 +12,7 @@
     "avg": 1.25
    },
    "outfit pin": {
-    "weight": 0.68,
+    "weight": 0.67,
     "posts": 14,
     "avg": 0.56
    },
@@ -36,7 +36,7 @@
    "beauty": {
     "weight": 0.87,
     "posts": 3,
-    "avg": 0.65
+    "avg": 0.64
    },
    "footwear": {
     "weight": 0.81,
@@ -100,7 +100,7 @@
   },
   "gender": {
    "men": {
-    "weight": 1.44,
+    "weight": 1.45,
     "posts": 23,
     "avg": 1.54
    },
@@ -124,17 +124,17 @@
    "right": {
     "weight": 1.8,
     "posts": 2,
-    "avg": 8.81
+    "avg": 8.79
    },
    "now": {
     "weight": 1.8,
     "posts": 2,
-    "avg": 8.81
+    "avg": 8.79
    },
    "makeup": {
     "weight": 0.87,
     "posts": 3,
-    "avg": 0.65
+    "avg": 0.64
    },
    "winter": {
     "weight": 0.76,
@@ -239,17 +239,17 @@
    "kurti": {
     "weight": 0.89,
     "posts": 2,
-    "avg": 0.62
+    "avg": 0.61
    },
    "designs": {
     "weight": 0.89,
     "posts": 2,
-    "avg": 0.62
+    "avg": 0.61
    },
    "anouk": {
     "weight": 0.89,
     "posts": 2,
-    "avg": 0.62
+    "avg": 0.61
    },
    "red": {
     "weight": 0.82,
@@ -264,22 +264,22 @@
    "printed": {
     "weight": 0.94,
     "posts": 1,
-    "avg": 0.62
+    "avg": 0.61
    },
    "pink": {
     "weight": 0.94,
     "posts": 1,
-    "avg": 0.62
+    "avg": 0.61
    },
    "mustard": {
     "weight": 0.94,
     "posts": 1,
-    "avg": 0.62
+    "avg": 0.61
    },
    "yellow": {
     "weight": 0.94,
     "posts": 1,
-    "avg": 0.62
+    "avg": 0.61
    },
    "long": {
     "weight": 0.92,
@@ -352,12 +352,12 @@
     "avg": 0.36
    },
    "mast": {
-    "weight": 0.87,
+    "weight": 0.86,
     "posts": 2,
     "avg": 0.53
    },
    "harbour": {
-    "weight": 0.87,
+    "weight": 0.86,
     "posts": 2,
     "avg": 0.53
    },
@@ -676,7 +676,7 @@
    "kind": "works",
    "dim": "gender",
    "value": "men",
-   "weight": 1.44,
+   "weight": 1.45,
    "text": "Men's content: 1.5x the average over 23 posts"
   },
   {
@@ -688,17 +688,17 @@
   },
   {
    "kind": "weak",
+   "dim": "format",
+   "value": "outfit pin",
+   "weight": 0.67,
+   "text": "Outfit pins: 0.6x the average over 14 posts (shown less next week)"
+  },
+  {
+   "kind": "weak",
    "dim": "style",
    "value": "ethnic",
    "weight": 0.67,
    "text": "Ethnic wear: 0.6x the average over 16 posts (shown less next week)"
-  },
-  {
-   "kind": "weak",
-   "dim": "format",
-   "value": "outfit pin",
-   "weight": 0.68,
-   "text": "Outfit pins: 0.6x the average over 14 posts (shown less next week)"
   },
   {
    "kind": "weak",
