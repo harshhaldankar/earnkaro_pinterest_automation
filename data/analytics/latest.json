@@ -1,24 +1,18 @@
 {
  "summary": {
-  "impressions": 1692.0,
-  "engagements": 60.0,
+  "impressions": 1877.0,
+  "engagements": 65.0,
   "outbound_clicks": 14.0,
   "saves": 1.0,
   "days": 30
  },
  "deltas": {
-  "impression": -0.1969,
-  "engagement": -0.2771,
+  "impression": -0.0892,
+  "engagement": -0.2169,
   "outboundClick": -0.3,
   "save": null
  },
  "daily": [
-  {
-   "date": "2026-11-05",
-   "impressions": 8.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
   {
    "date": "2026-11-06",
    "impressions": 33.0,
@@ -183,19 +177,25 @@
   },
   {
    "date": "2026-12-03",
-   "impressions": 180.0,
+   "impressions": 218.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
   {
    "date": "2026-12-04",
-   "impressions": 320.0,
+   "impressions": 353.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
   {
    "date": "2026-12-05",
-   "impressions": 65.0,
+   "impressions": 148.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-06",
+   "impressions": 39.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,9 +205,9 @@
    "name": "Social",
    "pins": 6,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 834.0,
-   "engagements": 15.0,
-   "pin_clicks": 14.0,
+   "impressions": 1007.0,
+   "engagements": 18.0,
+   "pin_clicks": 17.0,
    "outbound_clicks": 1.0,
    "saves": 0.0
   },
@@ -215,7 +215,7 @@
    "name": "Pins by you",
    "pins": 1,
    "url": "/getyourdeal45/_quick_creates/",
-   "impressions": 182.0,
+   "impressions": 185.0,
    "engagements": 10.0,
    "pin_clicks": 9.0,
    "outbound_clicks": 1.0,
@@ -225,7 +225,7 @@
    "name": "Indian Ethnic Wear & Wedding Guest Outfits",
    "pins": 39,
    "url": "/getyourdeal45/indian-ethnic-wear-wedding-guest-outfits/",
-   "impressions": 174.0,
+   "impressions": 178.0,
    "engagements": 9.0,
    "pin_clicks": 5.0,
    "outbound_clicks": 4.0,
@@ -235,9 +235,9 @@
    "name": "Men's Outfit Ideas",
    "pins": 38,
    "url": "/getyourdeal45/mens-outfit-ideas/",
-   "impressions": 168.0,
-   "engagements": 6.0,
-   "pin_clicks": 4.0,
+   "impressions": 175.0,
+   "engagements": 7.0,
+   "pin_clicks": 5.0,
    "outbound_clicks": 2.0,
    "saves": 0.0
   },
@@ -255,7 +255,7 @@
    "name": "Outfit Ideas for Women",
    "pins": 21,
    "url": "/getyourdeal45/outfit-ideas-for-women/",
-   "impressions": 74.0,
+   "impressions": 76.0,
    "engagements": 9.0,
    "pin_clicks": 6.0,
    "outbound_clicks": 2.0,
@@ -265,7 +265,7 @@
    "name": "Makeup & Beauty Picks",
    "pins": 12,
    "url": "/getyourdeal45/makeup-beauty-picks/",
-   "impressions": 42.0,
+   "impressions": 40.0,
    "engagements": 1.0,
    "pin_clicks": 1.0,
    "outbound_clicks": 0.0,
@@ -276,8 +276,8 @@
    "pins": 10,
    "url": "/getyourdeal45/jewellery-accessories-ideas/",
    "impressions": 38.0,
-   "engagements": 1.0,
-   "pin_clicks": 1.0,
+   "engagements": 2.0,
+   "pin_clicks": 2.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
@@ -285,7 +285,7 @@
    "name": "Home Decor Ideas India",
    "pins": 10,
    "url": "/getyourdeal45/home-decor-ideas-india/",
-   "impressions": 37.0,
+   "impressions": 35.0,
    "engagements": 9.0,
    "pin_clicks": 5.0,
    "outbound_clicks": 4.0,
@@ -294,28 +294,10 @@
  ],
  "pins": [
   {
-   "id": "1096837684289837151",
-   "title": "",
-   "link": "",
-   "impressions": 567.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
    "id": "1096837684290007288",
    "title": "",
    "link": "",
-   "impressions": 530.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684289151787",
-   "title": "Korean Pant for Men is trending in India right now 🔥 Under ₹699 today 🛍️",
-   "link": "",
-   "impressions": 182.0,
+   "impressions": 753.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -324,7 +306,16 @@
    "id": "1096837684290586720",
    "title": "",
    "link": "",
-   "impressions": 174.0,
+   "impressions": 265.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289151787",
+   "title": "Korean Pant for Men is trending in India right now 🔥 Under ₹699 today 🛍️",
+   "link": "",
+   "impressions": 185.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -333,7 +324,7 @@
    "id": "1096837684290411350",
    "title": "",
    "link": "",
-   "impressions": 89.0,
+   "impressions": 130.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -369,7 +360,7 @@
    "id": "1096837684290250559",
    "title": "",
    "link": "",
-   "impressions": 25.0,
+   "impressions": 30.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -378,7 +369,16 @@
    "id": "1096837684289186530",
    "title": "Korean Pant for Men · Under ₹699 today",
    "link": "",
-   "impressions": 17.0,
+   "impressions": 18.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289837151",
+   "title": "",
+   "link": "",
+   "impressions": 14.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -413,6 +413,15 @@
   {
    "id": "1096837684288774252",
    "title": "Makeup Looks: 8 Picks from ₹191",
+   "link": "",
+   "impressions": 8.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290423389",
+   "title": "Varsity Sweater + Beige Trousers | Outfit idea for men",
    "link": "",
    "impressions": 8.0,
    "pin_clicks": 0.0,
@@ -460,15 +469,6 @@
    "title": "Saree Look: 8 Picks from ₹153",
    "link": "",
    "impressions": 8.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684290423389",
-   "title": "Varsity Sweater + Beige Trousers | Outfit idea for men",
-   "link": "",
-   "impressions": 7.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -636,8 +636,35 @@
    "saves": 0.0
   },
   {
+   "id": "1096837684290429254",
+   "title": "Wide-Leg Jeans + Cropped Cardigan | Outfit idea for women",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290354902",
+   "title": "Handbags 2026: DressBerry Red Textured Bucket Bag ₹1,351",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
    "id": "1096837684289116374",
    "title": "Makeup Looks: M.A.C Powder Kiss Liquid Lipcolour - 997 Over The Taupe 5 ml ₹2,700",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290192615",
+   "title": "T-shirt Outfit Men 2026: Jack & Jones Men Blue Solid Henley Neck T-shirt ₹584",
    "link": "",
    "impressions": 5.0,
    "pin_clicks": 0.0,
@@ -654,44 +681,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290186876",
-   "title": "Maxi Dress + Denim Jacket | Outfit idea for women",
-   "link": "",
-   "impressions": 5.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684288702169",
-   "title": "Diwali Wall Decor: 8 Picks from ₹450",
-   "link": "",
-   "impressions": 5.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684288711772",
-   "title": "Wedding Guest Dress: 8 Picks from ₹218",
-   "link": "",
-   "impressions": 5.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684289121587",
-   "title": "Wedding Guest Dress: W omen Mustard Yellow Yoke Design Straight Kurta ₹599",
-   "link": "",
-   "impressions": 5.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684289145878",
-   "title": "Wedding Guest Dress: SHEZONE Embellished Criss Cross Wedges ₹750",
+   "id": "1096837684289124388",
+   "title": "Wedding Guest Dress: VASTRAD Black & Gold-Toned Silk Blend Woven Design Banarasi Saree ₹827",
    "link": "",
    "impressions": 5.0,
    "pin_clicks": 0.0,
@@ -706,11 +697,29 @@
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
+  },
+  {
+   "id": "1096837684290052099",
+   "title": "Oversized Sweatshirt + Cargo Pants | Outfit idea for men",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289118726",
+   "title": "Wedding Guest Dress: 8 Picks from ₹399",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
   }
  ],
  "audience": {
-  "total": 424.0,
-  "engaged": 13.0
+  "total": 924.0,
+  "engaged": 22.0
  },
- "fetched_at": "2026-12-05T18:21+05:30"
+ "fetched_at": "2026-12-06T09:33+05:30"
 }

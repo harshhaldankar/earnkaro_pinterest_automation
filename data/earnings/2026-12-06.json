@@ -1,0 +1,106 @@
+{
+ "taken_at": "2026-12-06T09:31+05:30",
+ "range": "Last 14 Days",
+ "orders": [],
+ "totals": {
+  "total_earned": 57.7,
+  "total_ordervalue": 2147.0,
+  "pending_cashback": 41.7,
+  "confirmed_cashback": 16.0,
+  "paid_cashback": 0.0,
+  "requested_cashback": 0.0,
+  "cancelled_cashback": 0.0,
+  "total_rewards_earned": 0.0,
+  "total_referral_earned": 0.0,
+  "payment_threshold": 10.0,
+  "traffic_source_status": "Disapproved"
+ },
+ "yesterday": {
+  "clicks": 147.0,
+  "transactions": 0.0,
+  "profit": 0.0,
+  "date": "2026-12-05"
+ },
+ "last14": {
+  "clicks": 240.0,
+  "transactions": 0.0,
+  "profit": 0.0
+ },
+ "daily_profit": [
+  {
+   "date": "2026-11-21",
+   "profit": 0.0
+  },
+  {
+   "date": "2026-11-22",
+   "profit": 0.0
+  },
+  {
+   "date": "2026-11-23",
+   "profit": 0.0
+  },
+  {
+   "date": "2026-11-25",
+   "profit": 0.0
+  },
+  {
+   "date": "2026-11-26",
+   "profit": 0.0
+  },
+  {
+   "date": "2026-11-27",
+   "profit": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "profit": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "profit": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "profit": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "profit": 0.0
+  },
+  {
+   "date": "2026-12-04",
+   "profit": 0.0
+  },
+  {
+   "date": "2026-12-05",
+   "profit": 0.0
+  },
+  {
+   "date": "2026-12-06",
+   "profit": 0.0
+  }
+ ],
+ "brands": [
+  {
+   "store": "AJIO",
+   "clicks": 53,
+   "transactions": 0,
+   "profit": 0.0,
+   "conversion": 0.0
+  },
+  {
+   "store": "Flipkart",
+   "clicks": 1,
+   "transactions": 0,
+   "profit": 0.0,
+   "conversion": 0.0
+  },
+  {
+   "store": "Myntra",
+   "clicks": 186,
+   "transactions": 0,
+   "profit": 0.0,
+   "conversion": 0.0
+  }
+ ]
+}
