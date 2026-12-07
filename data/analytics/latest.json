@@ -1,24 +1,18 @@
 {
  "summary": {
-  "impressions": 1976.0,
-  "engagements": 65.0,
-  "outbound_clicks": 14.0,
-  "saves": 1.0,
+  "impressions": 2143.0,
+  "engagements": 64.0,
+  "outbound_clicks": 10.0,
+  "saves": 2.0,
   "days": 30
  },
  "deltas": {
-  "impression": -0.0892,
-  "engagement": -0.2169,
-  "outboundClick": -0.3,
+  "impression": 0.0537,
+  "engagement": -0.2967,
+  "outboundClick": -0.5833,
   "save": null
  },
  "daily": [
-  {
-   "date": "2026-11-06",
-   "impressions": 33.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
   {
    "date": "2026-11-07",
    "impressions": 47.0,
@@ -195,7 +189,13 @@
   },
   {
    "date": "2026-12-06",
-   "impressions": 138.0,
+   "impressions": 332.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-07",
+   "impressions": 6.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,11 +205,11 @@
    "name": "Social",
    "pins": 6,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 1103.0,
-   "engagements": 18.0,
-   "pin_clicks": 17.0,
+   "impressions": 1303.0,
+   "engagements": 25.0,
+   "pin_clicks": 23.0,
    "outbound_clicks": 1.0,
-   "saves": 0.0
+   "saves": 1.0
   },
   {
    "name": "Pins by you",
@@ -219,16 +219,6 @@
    "engagements": 10.0,
    "pin_clicks": 9.0,
    "outbound_clicks": 1.0,
-   "saves": 0.0
-  },
-  {
-   "name": "Indian Ethnic Wear & Wedding Guest Outfits",
-   "pins": 39,
-   "url": "/getyourdeal45/indian-ethnic-wear-wedding-guest-outfits/",
-   "impressions": 179.0,
-   "engagements": 9.0,
-   "pin_clicks": 5.0,
-   "outbound_clicks": 4.0,
    "saves": 0.0
   },
   {
@@ -242,10 +232,20 @@
    "saves": 0.0
   },
   {
+   "name": "Indian Ethnic Wear & Wedding Guest Outfits",
+   "pins": 39,
+   "url": "/getyourdeal45/indian-ethnic-wear-wedding-guest-outfits/",
+   "impressions": 174.0,
+   "engagements": 9.0,
+   "pin_clicks": 5.0,
+   "outbound_clicks": 4.0,
+   "saves": 0.0
+  },
+  {
    "name": "Shoes & Sneaker Outfits",
    "pins": 14,
    "url": "/getyourdeal45/shoes-sneaker-outfits/",
-   "impressions": 143.0,
+   "impressions": 141.0,
    "engagements": 0.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
@@ -255,7 +255,7 @@
    "name": "Outfit Ideas for Women",
    "pins": 21,
    "url": "/getyourdeal45/outfit-ideas-for-women/",
-   "impressions": 76.0,
+   "impressions": 71.0,
    "engagements": 9.0,
    "pin_clicks": 6.0,
    "outbound_clicks": 2.0,
@@ -265,7 +265,7 @@
    "name": "Makeup & Beauty Picks",
    "pins": 12,
    "url": "/getyourdeal45/makeup-beauty-picks/",
-   "impressions": 40.0,
+   "impressions": 33.0,
    "engagements": 1.0,
    "pin_clicks": 1.0,
    "outbound_clicks": 0.0,
@@ -275,7 +275,7 @@
    "name": "Jewellery & Accessories Ideas",
    "pins": 10,
    "url": "/getyourdeal45/jewellery-accessories-ideas/",
-   "impressions": 38.0,
+   "impressions": 32.0,
    "engagements": 2.0,
    "pin_clicks": 2.0,
    "outbound_clicks": 0.0,
@@ -285,10 +285,10 @@
    "name": "Home Decor Ideas India",
    "pins": 10,
    "url": "/getyourdeal45/home-decor-ideas-india/",
-   "impressions": 35.0,
-   "engagements": 9.0,
-   "pin_clicks": 5.0,
-   "outbound_clicks": 4.0,
+   "impressions": 27.0,
+   "engagements": 1.0,
+   "pin_clicks": 1.0,
+   "outbound_clicks": 0.0,
    "saves": 0.0
   }
  ],
@@ -297,7 +297,7 @@
    "id": "1096837684290007288",
    "title": "",
    "link": "",
-   "impressions": 860.0,
+   "impressions": 1070.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -306,7 +306,16 @@
    "id": "1096837684290586720",
    "title": "",
    "link": "",
-   "impressions": 329.0,
+   "impressions": 472.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290411350",
+   "title": "",
+   "link": "",
+   "impressions": 196.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -316,15 +325,6 @@
    "title": "Korean Pant for Men is trending in India right now 🔥 Under ₹699 today 🛍️",
    "link": "",
    "impressions": 185.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684290411350",
-   "title": "",
-   "link": "",
-   "impressions": 151.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -351,7 +351,7 @@
    "id": "1096837684290250559",
    "title": "",
    "link": "",
-   "impressions": 32.0,
+   "impressions": 34.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -718,8 +718,8 @@
   }
  ],
  "audience": {
-  "total": 924.0,
+  "total": 921.0,
   "engaged": 22.0
  },
- "fetched_at": "2026-12-06T18:20+05:30"
+ "fetched_at": "2026-12-07T07:02+05:30"
 }
