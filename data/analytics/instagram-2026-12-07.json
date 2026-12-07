@@ -1,9 +1,24 @@
 {
- "fetched_at": "2026-12-07T09:34+05:30",
+ "fetched_at": "2026-12-07T20:03+05:30",
  "username": "getyurdeal",
  "followers": 7,
- "media_count": 29,
+ "media_count": 30,
  "posts": [
+  {
+   "date": "2026-12-07",
+   "kind": "reel",
+   "link": "https://www.instagram.com/reel/Dgpfhfahuvf/",
+   "key": "reel-2026-11-23-women-puffer-jacket-joggers",
+   "title": "Trending in India this week ✨",
+   "likes": 3,
+   "comments": 0,
+   "reach": 13,
+   "views": 22,
+   "saves": 0,
+   "shares": 0,
+   "interactions": 3,
+   "watch_s": 5.5
+  },
   {
    "date": "2026-11-29",
    "kind": "reel",
@@ -363,21 +378,6 @@
    "shares": 0,
    "interactions": 1,
    "watch_s": 10.3
-  },
-  {
-   "date": "2026-10-26",
-   "kind": "reel",
-   "link": "https://www.instagram.com/reel/De9fhF6FJ-p/",
-   "key": "",
-   "title": "French Connection Women Rose Gold-Toned Analogue Watch FCN0001F",
-   "likes": 1,
-   "comments": 0,
-   "reach": 8,
-   "views": 11,
-   "saves": 0,
-   "shares": 0,
-   "interactions": 1,
-   "watch_s": 6.8
   }
  ],
  "account": {

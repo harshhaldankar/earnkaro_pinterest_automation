@@ -1,15 +1,15 @@
 {
  "summary": {
-  "impressions": 2149.0,
-  "engagements": 64.0,
-  "outbound_clicks": 10.0,
+  "impressions": 2205.0,
+  "engagements": 69.0,
+  "outbound_clicks": 12.0,
   "saves": 2.0,
   "days": 30
  },
  "deltas": {
-  "impression": 0.0537,
-  "engagement": -0.2967,
-  "outboundClick": -0.5833,
+  "impression": 0.0764,
+  "engagement": -0.2527,
+  "outboundClick": -0.5,
   "save": null
  },
  "daily": [
@@ -183,7 +183,7 @@
   },
   {
    "date": "2026-12-05",
-   "impressions": 148.0,
+   "impressions": 194.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
@@ -195,7 +195,7 @@
   },
   {
    "date": "2026-12-07",
-   "impressions": 12.0,
+   "impressions": 22.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,11 +205,21 @@
    "name": "Social",
    "pins": 6,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 1307.0,
-   "engagements": 25.0,
-   "pin_clicks": 23.0,
+   "impressions": 1332.0,
+   "engagements": 26.0,
+   "pin_clicks": 24.0,
    "outbound_clicks": 1.0,
    "saves": 1.0
+  },
+  {
+   "name": "Men's Outfit Ideas",
+   "pins": 38,
+   "url": "/getyourdeal45/mens-outfit-ideas/",
+   "impressions": 210.0,
+   "engagements": 11.0,
+   "pin_clicks": 7.0,
+   "outbound_clicks": 4.0,
+   "saves": 0.0
   },
   {
    "name": "Pins by you",
@@ -219,16 +229,6 @@
    "engagements": 10.0,
    "pin_clicks": 9.0,
    "outbound_clicks": 1.0,
-   "saves": 0.0
-  },
-  {
-   "name": "Men's Outfit Ideas",
-   "pins": 38,
-   "url": "/getyourdeal45/mens-outfit-ideas/",
-   "impressions": 179.0,
-   "engagements": 7.0,
-   "pin_clicks": 5.0,
-   "outbound_clicks": 2.0,
    "saves": 0.0
   },
   {
@@ -263,7 +263,7 @@
   },
   {
    "name": "Makeup & Beauty Picks",
-   "pins": 12,
+   "pins": 13,
    "url": "/getyourdeal45/makeup-beauty-picks/",
    "impressions": 33.0,
    "engagements": 1.0,
@@ -297,7 +297,7 @@
    "id": "1096837684290007288",
    "title": "",
    "link": "",
-   "impressions": 1076.0,
+   "impressions": 938.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -306,7 +306,7 @@
    "id": "1096837684290586720",
    "title": "",
    "link": "",
-   "impressions": 474.0,
+   "impressions": 490.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -315,7 +315,7 @@
    "id": "1096837684290411350",
    "title": "",
    "link": "",
-   "impressions": 198.0,
+   "impressions": 206.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -360,7 +360,7 @@
    "id": "1096837684289398675",
    "title": "T-shirt Outfit Men 2026: Roadster Men Navy Blue Embossed Printed Round Neck T-shirt ₹319",
    "link": "",
-   "impressions": 30.0,
+   "impressions": 31.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -393,6 +393,33 @@
    "saves": 0.0
   },
   {
+   "id": "1096837684290423389",
+   "title": "Varsity Sweater + Beige Trousers | Outfit idea for men",
+   "link": "",
+   "impressions": 9.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290264171",
+   "title": "Polo + Straight Jeans | Outfit idea for men",
+   "link": "",
+   "impressions": 9.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290180971",
+   "title": "Oversized Sweatshirt + Cargo Pants | Outfit idea for men",
+   "link": "",
+   "impressions": 9.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
    "id": "1096837684288789051",
    "title": "Makeup Looks: 8 Picks from ₹191",
    "link": "",
@@ -420,15 +447,6 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290423389",
-   "title": "Varsity Sweater + Beige Trousers | Outfit idea for men",
-   "link": "",
-   "impressions": 8.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
    "id": "1096837684288720759",
    "title": "Saree Look: 8 Picks from ₹153",
    "link": "",
@@ -438,17 +456,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290264171",
-   "title": "Polo + Straight Jeans | Outfit idea for men",
-   "link": "",
-   "impressions": 8.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684290180971",
-   "title": "Oversized Sweatshirt + Cargo Pants | Outfit idea for men",
+   "id": "1096837684290344041",
+   "title": "Puffer Jacket Winter Fit | Outfit idea for men",
    "link": "",
    "impressions": 8.0,
    "pin_clicks": 0.0,
@@ -474,8 +483,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290344041",
-   "title": "Puffer Jacket Winter Fit | Outfit idea for men",
+   "id": "1096837684290685661",
+   "title": "Maroon Henley + Baggy Jeans | Outfit idea for men",
    "link": "",
    "impressions": 7.0,
    "pin_clicks": 0.0,
@@ -485,6 +494,15 @@
   {
    "id": "1096837684289703619",
    "title": "Kurti Designs Latest: Anouk Women Red & Green Printed A-Line Kurta ₹594",
+   "link": "",
+   "impressions": 7.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290018760",
+   "title": "Grey Sweatshirt + Black Baggy Jeans | Outfit idea for men",
    "link": "",
    "impressions": 7.0,
    "pin_clicks": 0.0,
@@ -573,6 +591,15 @@
    "saves": 0.0
   },
   {
+   "id": "1096837684290192615",
+   "title": "T-shirt Outfit Men 2026: Jack & Jones Men Blue Solid Henley Neck T-shirt ₹584",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
    "id": "1096837684289145551",
    "title": "Wedding Guest Dress: Mitera Magenta Silk Blend Woven Design Kanjeevaram Saree ₹1,319",
    "link": "",
@@ -582,8 +609,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290018760",
-   "title": "Grey Sweatshirt + Black Baggy Jeans | Outfit idea for men",
+   "id": "1096837684289372732",
+   "title": "T-shirt Outfit Men 2026: Roadster Men Brown & Black Striped Polo Collar T-shirt ₹439",
    "link": "",
    "impressions": 6.0,
    "pin_clicks": 0.0,
@@ -636,10 +663,19 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290429254",
-   "title": "Wide-Leg Jeans + Cropped Cardigan | Outfit idea for women",
+   "id": "1096837684290435360",
+   "title": "Shirt Outfit Men Casual: MUFTI Slim Fit Shirt with Patch Pocket ₹1,999",
    "link": "",
-   "impressions": 5.0,
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290052099",
+   "title": "Oversized Sweatshirt + Cargo Pants | Outfit idea for men",
+   "link": "",
+   "impressions": 6.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -647,24 +683,6 @@
   {
    "id": "1096837684290354902",
    "title": "Handbags 2026: DressBerry Red Textured Bucket Bag ₹1,351",
-   "link": "",
-   "impressions": 5.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684289116374",
-   "title": "Makeup Looks: M.A.C Powder Kiss Liquid Lipcolour - 997 Over The Taupe 5 ml ₹2,700",
-   "link": "",
-   "impressions": 5.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684290192615",
-   "title": "T-shirt Outfit Men 2026: Jack & Jones Men Blue Solid Henley Neck T-shirt ₹584",
    "link": "",
    "impressions": 5.0,
    "pin_clicks": 0.0,
@@ -681,8 +699,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289124388",
-   "title": "Wedding Guest Dress: VASTRAD Black & Gold-Toned Silk Blend Woven Design Banarasi Saree ₹827",
+   "id": "1096837684289121587",
+   "title": "Wedding Guest Dress: W omen Mustard Yellow Yoke Design Straight Kurta ₹599",
    "link": "",
    "impressions": 5.0,
    "pin_clicks": 0.0,
@@ -690,26 +708,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289192459",
-   "title": "Korean Pant for Men · Under ₹699 today",
-   "link": "",
-   "impressions": 5.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684290052099",
-   "title": "Oversized Sweatshirt + Cargo Pants | Outfit idea for men",
-   "link": "",
-   "impressions": 5.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684289118726",
-   "title": "Wedding Guest Dress: 8 Picks from ₹399",
+   "id": "1096837684289376168",
+   "title": "Kurti Designs Latest: MYSHKA Floral Print Straight Kurta ₹399",
    "link": "",
    "impressions": 5.0,
    "pin_clicks": 0.0,
@@ -718,8 +718,8 @@
   }
  ],
  "audience": {
-  "total": 921.0,
-  "engaged": 22.0
+  "total": 1082.0,
+  "engaged": 24.0
  },
- "fetched_at": "2026-12-07T09:33+05:30"
+ "fetched_at": "2026-12-07T20:03+05:30"
 }
