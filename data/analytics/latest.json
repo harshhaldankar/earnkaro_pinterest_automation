@@ -1,6 +1,6 @@
 {
  "summary": {
-  "impressions": 2143.0,
+  "impressions": 2149.0,
   "engagements": 64.0,
   "outbound_clicks": 10.0,
   "saves": 2.0,
@@ -195,7 +195,7 @@
   },
   {
    "date": "2026-12-07",
-   "impressions": 6.0,
+   "impressions": 12.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,7 +205,7 @@
    "name": "Social",
    "pins": 6,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 1303.0,
+   "impressions": 1307.0,
    "engagements": 25.0,
    "pin_clicks": 23.0,
    "outbound_clicks": 1.0,
@@ -225,7 +225,7 @@
    "name": "Men's Outfit Ideas",
    "pins": 38,
    "url": "/getyourdeal45/mens-outfit-ideas/",
-   "impressions": 177.0,
+   "impressions": 179.0,
    "engagements": 7.0,
    "pin_clicks": 5.0,
    "outbound_clicks": 2.0,
@@ -253,7 +253,7 @@
   },
   {
    "name": "Outfit Ideas for Women",
-   "pins": 21,
+   "pins": 22,
    "url": "/getyourdeal45/outfit-ideas-for-women/",
    "impressions": 71.0,
    "engagements": 9.0,
@@ -297,7 +297,7 @@
    "id": "1096837684290007288",
    "title": "",
    "link": "",
-   "impressions": 1070.0,
+   "impressions": 1076.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -306,7 +306,7 @@
    "id": "1096837684290586720",
    "title": "",
    "link": "",
-   "impressions": 472.0,
+   "impressions": 474.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -315,7 +315,7 @@
    "id": "1096837684290411350",
    "title": "",
    "link": "",
-   "impressions": 196.0,
+   "impressions": 198.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -721,5 +721,5 @@
   "total": 921.0,
   "engaged": 22.0
  },
- "fetched_at": "2026-12-07T07:02+05:30"
+ "fetched_at": "2026-12-07T09:33+05:30"
 }

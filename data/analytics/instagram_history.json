@@ -52,5 +52,15 @@
   "followers": 7,
   "posts": 29,
   "day": "2026-12-05"
+ },
+ {
+  "date": "2026-12-07",
+  "followers": 7,
+  "posts": 29,
+  "day": "2026-12-06",
+  "reach": 1,
+  "profile_views": 1,
+  "website_clicks": 0,
+  "accounts_engaged": 0
  }
 ]
