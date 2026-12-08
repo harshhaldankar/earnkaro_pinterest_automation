@@ -1,5 +1,5 @@
 {
- "taken_at": "2026-12-08T09:31+05:30",
+ "taken_at": "2026-12-08T20:35+05:30",
  "range": "Last 14 Days",
  "orders": [],
  "totals": {
@@ -22,7 +22,7 @@
   "date": "2026-12-07"
  },
  "last14": {
-  "clicks": 277.0,
+  "clicks": 278.0,
   "transactions": 0.0,
   "profit": 0.0
  },
@@ -97,7 +97,7 @@
   },
   {
    "store": "Myntra",
-   "clicks": 217,
+   "clicks": 218,
    "transactions": 0,
    "profit": 0.0,
    "conversion": 0.0
