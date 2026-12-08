@@ -1,0 +1,725 @@
+{
+ "summary": {
+  "impressions": 2160.0,
+  "engagements": 63.0,
+  "outbound_clicks": 10.0,
+  "saves": 2.0,
+  "days": 30
+ },
+ "deltas": {
+  "impression": 0.0521,
+  "engagement": -0.3505,
+  "outboundClick": -0.6154,
+  "save": null
+ },
+ "daily": [
+  {
+   "date": "2026-11-08",
+   "impressions": 9.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-09",
+   "impressions": 15.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-10",
+   "impressions": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-11",
+   "impressions": 51.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-12",
+   "impressions": 19.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-13",
+   "impressions": 40.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-14",
+   "impressions": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-15",
+   "impressions": 48.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-16",
+   "impressions": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-17",
+   "impressions": 1.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-18",
+   "impressions": 193.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-19",
+   "impressions": 16.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-20",
+   "impressions": 32.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-21",
+   "impressions": 8.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-22",
+   "impressions": 28.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-23",
+   "impressions": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-24",
+   "impressions": 1.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-25",
+   "impressions": 31.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-26",
+   "impressions": 74.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-27",
+   "impressions": 101.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-28",
+   "impressions": 5.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-29",
+   "impressions": 43.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-11-30",
+   "impressions": 61.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-01",
+   "impressions": 62.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-02",
+   "impressions": 201.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-03",
+   "impressions": 218.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-04",
+   "impressions": 353.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-05",
+   "impressions": 194.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-06",
+   "impressions": 332.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-07",
+   "impressions": 24.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-08",
+   "impressions": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  }
+ ],
+ "boards": [
+  {
+   "name": "Social",
+   "pins": 6,
+   "url": "/getyourdeal45/_tpd_social/",
+   "impressions": 1332.0,
+   "engagements": 26.0,
+   "pin_clicks": 24.0,
+   "outbound_clicks": 1.0,
+   "saves": 1.0
+  },
+  {
+   "name": "Men's Outfit Ideas",
+   "pins": 38,
+   "url": "/getyourdeal45/mens-outfit-ideas/",
+   "impressions": 201.0,
+   "engagements": 11.0,
+   "pin_clicks": 7.0,
+   "outbound_clicks": 4.0,
+   "saves": 0.0
+  },
+  {
+   "name": "Pins by you",
+   "pins": 1,
+   "url": "/getyourdeal45/_quick_creates/",
+   "impressions": 185.0,
+   "engagements": 10.0,
+   "pin_clicks": 9.0,
+   "outbound_clicks": 1.0,
+   "saves": 0.0
+  },
+  {
+   "name": "Indian Ethnic Wear & Wedding Guest Outfits",
+   "pins": 39,
+   "url": "/getyourdeal45/indian-ethnic-wear-wedding-guest-outfits/",
+   "impressions": 160.0,
+   "engagements": 9.0,
+   "pin_clicks": 5.0,
+   "outbound_clicks": 4.0,
+   "saves": 0.0
+  },
+  {
+   "name": "Shoes & Sneaker Outfits",
+   "pins": 14,
+   "url": "/getyourdeal45/shoes-sneaker-outfits/",
+   "impressions": 141.0,
+   "engagements": 0.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "name": "Outfit Ideas for Women",
+   "pins": 23,
+   "url": "/getyourdeal45/outfit-ideas-for-women/",
+   "impressions": 63.0,
+   "engagements": 5.0,
+   "pin_clicks": 4.0,
+   "outbound_clicks": 0.0,
+   "saves": 1.0
+  },
+  {
+   "name": "Jewellery & Accessories Ideas",
+   "pins": 10,
+   "url": "/getyourdeal45/jewellery-accessories-ideas/",
+   "impressions": 32.0,
+   "engagements": 2.0,
+   "pin_clicks": 2.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "name": "Home Decor Ideas India",
+   "pins": 10,
+   "url": "/getyourdeal45/home-decor-ideas-india/",
+   "impressions": 23.0,
+   "engagements": 0.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "name": "Makeup & Beauty Picks",
+   "pins": 13,
+   "url": "/getyourdeal45/makeup-beauty-picks/",
+   "impressions": 23.0,
+   "engagements": 0.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  }
+ ],
+ "pins": [
+  {
+   "id": "1096837684290007288",
+   "title": "",
+   "link": "",
+   "impressions": 940.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290586720",
+   "title": "",
+   "link": "",
+   "impressions": 490.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290411350",
+   "title": "",
+   "link": "",
+   "impressions": 206.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289151787",
+   "title": "Korean Pant for Men is trending in India right now 🔥 Under ₹699 today 🛍️",
+   "link": "",
+   "impressions": 185.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289387738",
+   "title": "Sneakers for Women: Puma Unisex Black Flex Renew Sneakers ₹2,799",
+   "link": "",
+   "impressions": 40.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289393126",
+   "title": "Heels for Women: SHEZONE Embellished Criss Cross Wedges ₹750",
+   "link": "",
+   "impressions": 39.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290250559",
+   "title": "",
+   "link": "",
+   "impressions": 34.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289398675",
+   "title": "T-shirt Outfit Men 2026: Roadster Men Navy Blue Embossed Printed Round Neck T-shirt ₹319",
+   "link": "",
+   "impressions": 31.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289186530",
+   "title": "Korean Pant for Men · Under ₹699 today",
+   "link": "",
+   "impressions": 19.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289837151",
+   "title": "",
+   "link": "",
+   "impressions": 14.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289183684",
+   "title": "Korean Pant for Men · Under ₹699 today",
+   "link": "",
+   "impressions": 10.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290423389",
+   "title": "Varsity Sweater + Beige Trousers | Outfit idea for men",
+   "link": "",
+   "impressions": 9.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290685661",
+   "title": "Maroon Henley + Baggy Jeans | Outfit idea for men",
+   "link": "",
+   "impressions": 9.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290264171",
+   "title": "Polo + Straight Jeans | Outfit idea for men",
+   "link": "",
+   "impressions": 9.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290180971",
+   "title": "Oversized Sweatshirt + Cargo Pants | Outfit idea for men",
+   "link": "",
+   "impressions": 9.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290344041",
+   "title": "Puffer Jacket Winter Fit | Outfit idea for men",
+   "link": "",
+   "impressions": 8.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289703619",
+   "title": "Kurti Designs Latest: Anouk Women Red & Green Printed A-Line Kurta ₹594",
+   "link": "",
+   "impressions": 7.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290018760",
+   "title": "Grey Sweatshirt + Black Baggy Jeans | Outfit idea for men",
+   "link": "",
+   "impressions": 7.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290276024",
+   "title": "Kurti Designs Latest: Anouk Women Pink & Mustard Yellow Printed Straight Kurta ₹559",
+   "link": "",
+   "impressions": 7.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290104182",
+   "title": "Long Coat Winter Look | Outfit idea for women",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290030064",
+   "title": "Sneakers for Women: Red Tape Women Black Mesh Mid-Top Walking Shoes ₹1,536",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290114941",
+   "title": "Heels for Women: Chumbak Women Brown & White Comfort Sandals ₹1,356",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289379571",
+   "title": "Handbags 2026: Mast & Harbour Green Sling Bag ₹1,199",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290349661",
+   "title": "Shirt Dress Office Look | Outfit idea for women",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289128026",
+   "title": "Wedding Guest Dress: Marc Loire Strappy Wedges with Buckle Closure ₹798",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289703508",
+   "title": "Korean Pants + Oversized Shirt | Outfit idea for women",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290192615",
+   "title": "T-shirt Outfit Men 2026: Jack & Jones Men Blue Solid Henley Neck T-shirt ₹584",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289145551",
+   "title": "Wedding Guest Dress: Mitera Magenta Silk Blend Woven Design Kanjeevaram Saree ₹1,319",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289372732",
+   "title": "T-shirt Outfit Men 2026: Roadster Men Brown & Black Striped Polo Collar T-shirt ₹439",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290134671",
+   "title": "Korean Pants + Oversized Shirt | Outfit idea for women",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290295196",
+   "title": "Kurta Pyjama Wedding Look | Outfit idea for men",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290024365",
+   "title": "Anarkali Wedding Guest Look | Outfit idea for women",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289703724",
+   "title": "Handbags 2026: Mast & Harbour Navy Shoulder Bag ₹1,682",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290270100",
+   "title": "Oversized Sweatshirt + Biker Shorts | Outfit idea for women",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290435360",
+   "title": "Shirt Outfit Men Casual: MUFTI Slim Fit Shirt with Patch Pocket ₹1,999",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290052099",
+   "title": "Oversized Sweatshirt + Cargo Pants | Outfit idea for men",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290429254",
+   "title": "Wide-Leg Jeans + Cropped Cardigan | Outfit idea for women",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289305059",
+   "title": "Handbags 2026: Lino Perros Black Solid Sling Bag ₹1,227",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684288793166",
+   "title": "Winter Outfits for Women 2026: KIPEK Floral Print Tunic with Tie-Up Detail ₹360",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289116374",
+   "title": "Makeup Looks: M.A.C Powder Kiss Liquid Lipcolour - 997 Over The Taupe 5 ml ₹2,700",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289189334",
+   "title": "Korean Pant for Men · Under ₹699 today",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290186876",
+   "title": "Maxi Dress + Denim Jacket | Outfit idea for women",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684288784800",
+   "title": "Saree Look: 8 Picks from ₹153",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289121587",
+   "title": "Wedding Guest Dress: W omen Mustard Yellow Yoke Design Straight Kurta ₹599",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289376168",
+   "title": "Kurti Designs Latest: MYSHKA Floral Print Straight Kurta ₹399",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684288789051",
+   "title": "Makeup Looks: 8 Picks from ₹191",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289145878",
+   "title": "Wedding Guest Dress: SHEZONE Embellished Criss Cross Wedges ₹750",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  }
+ ],
+ "audience": {
+  "total": 1081.0,
+  "engaged": 24.0
+ },
+ "fetched_at": "2026-12-08T09:33+05:30"
+}

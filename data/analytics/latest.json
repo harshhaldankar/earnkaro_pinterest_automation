@@ -1,24 +1,18 @@
 {
  "summary": {
-  "impressions": 2205.0,
-  "engagements": 69.0,
-  "outbound_clicks": 12.0,
+  "impressions": 2160.0,
+  "engagements": 63.0,
+  "outbound_clicks": 10.0,
   "saves": 2.0,
   "days": 30
  },
  "deltas": {
-  "impression": 0.0764,
-  "engagement": -0.2527,
-  "outboundClick": -0.5,
+  "impression": 0.0521,
+  "engagement": -0.3505,
+  "outboundClick": -0.6154,
   "save": null
  },
  "daily": [
-  {
-   "date": "2026-11-07",
-   "impressions": 47.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
   {
    "date": "2026-11-08",
    "impressions": 9.0,
@@ -195,7 +189,13 @@
   },
   {
    "date": "2026-12-07",
-   "impressions": 22.0,
+   "impressions": 24.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-08",
+   "impressions": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -215,7 +215,7 @@
    "name": "Men's Outfit Ideas",
    "pins": 38,
    "url": "/getyourdeal45/mens-outfit-ideas/",
-   "impressions": 210.0,
+   "impressions": 201.0,
    "engagements": 11.0,
    "pin_clicks": 7.0,
    "outbound_clicks": 4.0,
@@ -235,7 +235,7 @@
    "name": "Indian Ethnic Wear & Wedding Guest Outfits",
    "pins": 39,
    "url": "/getyourdeal45/indian-ethnic-wear-wedding-guest-outfits/",
-   "impressions": 174.0,
+   "impressions": 160.0,
    "engagements": 9.0,
    "pin_clicks": 5.0,
    "outbound_clicks": 4.0,
@@ -253,23 +253,13 @@
   },
   {
    "name": "Outfit Ideas for Women",
-   "pins": 22,
+   "pins": 23,
    "url": "/getyourdeal45/outfit-ideas-for-women/",
-   "impressions": 71.0,
-   "engagements": 9.0,
-   "pin_clicks": 6.0,
-   "outbound_clicks": 2.0,
-   "saves": 1.0
-  },
-  {
-   "name": "Makeup & Beauty Picks",
-   "pins": 13,
-   "url": "/getyourdeal45/makeup-beauty-picks/",
-   "impressions": 33.0,
-   "engagements": 1.0,
-   "pin_clicks": 1.0,
+   "impressions": 63.0,
+   "engagements": 5.0,
+   "pin_clicks": 4.0,
    "outbound_clicks": 0.0,
-   "saves": 0.0
+   "saves": 1.0
   },
   {
    "name": "Jewellery & Accessories Ideas",
@@ -285,9 +275,19 @@
    "name": "Home Decor Ideas India",
    "pins": 10,
    "url": "/getyourdeal45/home-decor-ideas-india/",
-   "impressions": 27.0,
-   "engagements": 1.0,
-   "pin_clicks": 1.0,
+   "impressions": 23.0,
+   "engagements": 0.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "name": "Makeup & Beauty Picks",
+   "pins": 13,
+   "url": "/getyourdeal45/makeup-beauty-picks/",
+   "impressions": 23.0,
+   "engagements": 0.0,
+   "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -297,7 +297,7 @@
    "id": "1096837684290007288",
    "title": "",
    "link": "",
-   "impressions": 938.0,
+   "impressions": 940.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -402,6 +402,15 @@
    "saves": 0.0
   },
   {
+   "id": "1096837684290685661",
+   "title": "Maroon Henley + Baggy Jeans | Outfit idea for men",
+   "link": "",
+   "impressions": 9.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
    "id": "1096837684290264171",
    "title": "Polo + Straight Jeans | Outfit idea for men",
    "link": "",
@@ -420,73 +429,10 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684288789051",
-   "title": "Makeup Looks: 8 Picks from ₹191",
-   "link": "",
-   "impressions": 9.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684288716442",
-   "title": "Winter Outfits for Men: 8 Picks from ₹395",
-   "link": "",
-   "impressions": 9.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684288774252",
-   "title": "Makeup Looks: 8 Picks from ₹191",
-   "link": "",
-   "impressions": 8.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684288720759",
-   "title": "Saree Look: 8 Picks from ₹153",
-   "link": "",
-   "impressions": 8.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
    "id": "1096837684290344041",
    "title": "Puffer Jacket Winter Fit | Outfit idea for men",
    "link": "",
    "impressions": 8.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684288793166",
-   "title": "Winter Outfits for Women 2026: KIPEK Floral Print Tunic with Tie-Up Detail ₹360",
-   "link": "",
-   "impressions": 8.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684288784800",
-   "title": "Saree Look: 8 Picks from ₹153",
-   "link": "",
-   "impressions": 8.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684290685661",
-   "title": "Maroon Henley + Baggy Jeans | Outfit idea for men",
-   "link": "",
-   "impressions": 7.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -514,15 +460,6 @@
    "title": "Kurti Designs Latest: Anouk Women Pink & Mustard Yellow Printed Straight Kurta ₹559",
    "link": "",
    "impressions": 7.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684288777059",
-   "title": "Winter Outfits for Women 2026: 8 Picks from ₹336",
-   "link": "",
-   "impressions": 6.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -681,8 +618,35 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290354902",
-   "title": "Handbags 2026: DressBerry Red Textured Bucket Bag ₹1,351",
+   "id": "1096837684290429254",
+   "title": "Wide-Leg Jeans + Cropped Cardigan | Outfit idea for women",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289305059",
+   "title": "Handbags 2026: Lino Perros Black Solid Sling Bag ₹1,227",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684288793166",
+   "title": "Winter Outfits for Women 2026: KIPEK Floral Print Tunic with Tie-Up Detail ₹360",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289116374",
+   "title": "Makeup Looks: M.A.C Powder Kiss Liquid Lipcolour - 997 Over The Taupe 5 ml ₹2,700",
    "link": "",
    "impressions": 5.0,
    "pin_clicks": 0.0,
@@ -692,6 +656,24 @@
   {
    "id": "1096837684289189334",
    "title": "Korean Pant for Men · Under ₹699 today",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290186876",
+   "title": "Maxi Dress + Denim Jacket | Outfit idea for women",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684288784800",
+   "title": "Saree Look: 8 Picks from ₹153",
    "link": "",
    "impressions": 5.0,
    "pin_clicks": 0.0,
@@ -715,11 +697,29 @@
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
+  },
+  {
+   "id": "1096837684288789051",
+   "title": "Makeup Looks: 8 Picks from ₹191",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289145878",
+   "title": "Wedding Guest Dress: SHEZONE Embellished Criss Cross Wedges ₹750",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
   }
  ],
  "audience": {
-  "total": 1082.0,
+  "total": 1081.0,
   "engaged": 24.0
  },
- "fetched_at": "2026-12-07T20:03+05:30"
+ "fetched_at": "2026-12-08T09:33+05:30"
 }

@@ -1,5 +1,5 @@
 {
- "taken_at": "2026-12-07T20:01+05:30",
+ "taken_at": "2026-12-08T09:31+05:30",
  "range": "Last 14 Days",
  "orders": [],
  "totals": {
@@ -16,21 +16,17 @@
   "traffic_source_status": "Disapproved"
  },
  "yesterday": {
-  "clicks": 147.0,
+  "clicks": 39.0,
   "transactions": 0.0,
   "profit": 0.0,
-  "date": "2026-12-06"
+  "date": "2026-12-07"
  },
  "last14": {
-  "clicks": 276.0,
+  "clicks": 277.0,
   "transactions": 0.0,
   "profit": 0.0
  },
  "daily_profit": [
-  {
-   "date": "2026-11-22",
-   "profit": 0.0
-  },
   {
    "date": "2026-11-23",
    "profit": 0.0
@@ -78,6 +74,10 @@
   {
    "date": "2026-12-07",
    "profit": 0.0
+  },
+  {
+   "date": "2026-12-08",
+   "profit": 0.0
   }
  ],
  "brands": [
@@ -97,7 +97,7 @@
   },
   {
    "store": "Myntra",
-   "clicks": 216,
+   "clicks": 217,
    "transactions": 0,
    "profit": 0.0,
    "conversion": 0.0
