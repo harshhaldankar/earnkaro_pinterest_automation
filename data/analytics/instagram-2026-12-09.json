@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T09:34+05:30",
+ "fetched_at": "2026-12-09T23:06+05:30",
  "username": "getyurdeal",
  "followers": 7,
  "media_count": 31,
@@ -12,12 +12,12 @@
    "title": "Trending in India this week ✨",
    "likes": 3,
    "comments": 2,
-   "reach": 103,
-   "views": 124,
+   "reach": 106,
+   "views": 127,
    "saves": 0,
    "shares": 0,
    "interactions": 5,
-   "watch_s": 4.3
+   "watch_s": 4.2
   },
   {
    "date": "2026-12-07",
@@ -381,7 +381,7 @@
   }
  ],
  "account": {
-  "reach": 106,
+  "reach": 109,
   "profile_views": 0,
   "website_clicks": 0,
   "accounts_engaged": 4
