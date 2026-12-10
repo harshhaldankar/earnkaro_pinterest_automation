@@ -189,9 +189,16 @@ def save(snap: dict) -> Path:
 
 if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
-    try:
-        snap = asyncio.run(snapshot())
-    except Exception as e:  # login or page load failed: keep yesterday's file rather than writing a broken one
-        print(f"[Earnings] Snapshot failed: {str(e).splitlines()[0]}")
-        sys.exit(1)
+    for attempt in (1, 2):
+        try:
+            snap = asyncio.run(snapshot())
+            break
+        except Exception as e:  # login or page load failed: keep yesterday's file rather than writing a broken one
+            print(f"[Earnings] Snapshot failed: {str(e).splitlines()[0]}")
+            # the runner couldn't look up earnkaro.com (seen Dec 9-10 2026): no login was tried, so one retry
+            # after a pause is safe; any other failure isn't retried (no repeated logins)
+            if attempt == 2 or "ERR_NAME_NOT_RESOLVED" not in str(e):
+                sys.exit(1)
+            import time
+            time.sleep(60)
     print(save(snap))
