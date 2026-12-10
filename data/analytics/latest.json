@@ -1,7 +1,7 @@
 {
  "summary": {
-  "impressions": 2344.0,
-  "engagements": 63.0,
+  "impressions": 3123.0,
+  "engagements": 70.0,
   "outbound_clicks": 8.0,
   "saves": 2.0,
   "days": 30
@@ -195,7 +195,7 @@
   },
   {
    "date": "2026-12-10",
-   "impressions": 98.0,
+   "impressions": 877.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,9 +205,9 @@
    "name": "Social",
    "pins": 6,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 1539.0,
-   "engagements": 30.0,
-   "pin_clicks": 28.0,
+   "impressions": 2318.0,
+   "engagements": 37.0,
+   "pin_clicks": 35.0,
    "outbound_clicks": 1.0,
    "saves": 1.0
   },
@@ -283,7 +283,7 @@
   },
   {
    "name": "Makeup & Beauty Picks",
-   "pins": 13,
+   "pins": 14,
    "url": "/getyourdeal45/makeup-beauty-picks/",
    "impressions": 17.0,
    "engagements": 0.0,
@@ -293,6 +293,24 @@
   }
  ],
  "pins": [
+  {
+   "id": "1096837684290411350",
+   "title": "",
+   "link": "",
+   "impressions": 1150.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289837151",
+   "title": "",
+   "link": "",
+   "impressions": 941.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
   {
    "id": "1096837684290007288",
    "title": "",
@@ -312,28 +330,10 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290411350",
-   "title": "",
-   "link": "",
-   "impressions": 371.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
    "id": "1096837684289151787",
    "title": "Korean Pant for Men is trending in India right now 🔥 Under ₹699 today 🛍️",
    "link": "",
    "impressions": 185.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684289837151",
-   "title": "",
-   "link": "",
-   "impressions": 161.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -721,5 +721,5 @@
   "total": 1460.0,
   "engaged": 33.0
  },
- "fetched_at": "2026-12-10T09:33+05:30"
+ "fetched_at": "2026-12-11T00:41+05:30"
 }

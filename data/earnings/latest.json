@@ -1,5 +1,5 @@
 {
- "taken_at": "2026-12-09T09:32+05:30",
+ "taken_at": "2026-12-11T00:39+05:30",
  "range": "Last 14 Days",
  "orders": [],
  "totals": {
@@ -16,21 +16,17 @@
   "traffic_source_status": "Disapproved"
  },
  "yesterday": {
-  "clicks": 40.0,
+  "clicks": 2.0,
   "transactions": 0.0,
   "profit": 0.0,
-  "date": "2026-12-08"
+  "date": "2026-12-10"
  },
  "last14": {
-  "clicks": 235.0,
+  "clicks": 231.0,
   "transactions": 0.0,
   "profit": 0.0
  },
  "daily_profit": [
-  {
-   "date": "2026-11-25",
-   "profit": 0.0
-  },
   {
    "date": "2026-11-26",
    "profit": 0.0
@@ -74,12 +70,16 @@
   {
    "date": "2026-12-08",
    "profit": 0.0
+  },
+  {
+   "date": "2026-12-10",
+   "profit": 0.0
   }
  ],
  "brands": [
   {
    "store": "AJIO",
-   "clicks": 53,
+   "clicks": 55,
    "transactions": 0,
    "profit": 0.0,
    "conversion": 0.0
@@ -93,7 +93,7 @@
   },
   {
    "store": "Myntra",
-   "clicks": 181,
+   "clicks": 175,
    "transactions": 0,
    "profit": 0.0,
    "conversion": 0.0
