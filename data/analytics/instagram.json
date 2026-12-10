@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-09T23:06+05:30",
+ "fetched_at": "2026-12-10T09:33+05:30",
  "username": "getyurdeal",
  "followers": 7,
  "media_count": 31,
@@ -381,10 +381,10 @@
   }
  ],
  "account": {
-  "reach": 109,
-  "profile_views": 0,
+  "reach": 0,
+  "profile_views": 1,
   "website_clicks": 0,
-  "accounts_engaged": 4
+  "accounts_engaged": 0
  },
  "errors": []
 }
