@@ -1,9 +1,24 @@
 {
- "fetched_at": "2026-12-11T09:34+05:30",
+ "fetched_at": "2026-12-12T01:53+05:30",
  "username": "getyurdeal",
  "followers": 7,
- "media_count": 31,
+ "media_count": 32,
  "posts": [
+  {
+   "date": "2026-12-11",
+   "kind": "carousel",
+   "link": "https://www.instagram.com/p/Dgzyjt3D6VL/",
+   "key": "carousel:2026-12-07-men-flannel-shirt-layered-look,2026-12-07-men-korean-pants-oversized-shirt,2026-12-07-men-kurta-pyjama-wedding-look,2026-12-07-men-linen-shirt-old-money-look,2026-12-07-men-maroon-henley-baggy-jeans",
+   "title": "5 outfit ideas trending right now 😍",
+   "likes": 2,
+   "comments": 0,
+   "reach": 6,
+   "views": 22,
+   "saves": 0,
+   "shares": 0,
+   "interactions": 2,
+   "watch_s": null
+  },
   {
    "date": "2026-12-08",
    "kind": "reel",
@@ -363,28 +378,13 @@
    "shares": 4,
    "interactions": 5,
    "watch_s": 7.5
-  },
-  {
-   "date": "2026-10-31",
-   "kind": "reel",
-   "link": "https://www.instagram.com/reel/DfKAQ9FEqFv/",
-   "key": "",
-   "title": "Festive Kurtas",
-   "likes": 2,
-   "comments": 0,
-   "reach": 13,
-   "views": 19,
-   "saves": 0,
-   "shares": 0,
-   "interactions": 2,
-   "watch_s": 3.5
   }
  ],
  "account": {
-  "reach": 0,
-  "profile_views": 0,
+  "reach": 6,
+  "profile_views": 1,
   "website_clicks": 0,
-  "accounts_engaged": 0
+  "accounts_engaged": 2
  },
  "errors": []
 }

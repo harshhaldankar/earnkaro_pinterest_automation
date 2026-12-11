@@ -1,13 +1,13 @@
 {
  "summary": {
-  "impressions": 3425.0,
-  "engagements": 71.0,
+  "impressions": 3958.0,
+  "engagements": 77.0,
   "outbound_clicks": 8.0,
   "saves": 2.0,
   "days": 30
  },
  "deltas": {
-  "impression": 0.6292,
+  "impression": 0.6415,
   "engagement": -0.29,
   "outboundClick": -0.7143,
   "save": null
@@ -183,19 +183,19 @@
   },
   {
    "date": "2026-12-09",
-   "impressions": 49.0,
+   "impressions": 71.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
   {
    "date": "2026-12-10",
-   "impressions": 1058.0,
+   "impressions": 1061.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
   {
    "date": "2026-12-11",
-   "impressions": 121.0,
+   "impressions": 629.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,17 +205,17 @@
    "name": "Social",
    "pins": 6,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 2617.0,
-   "engagements": 38.0,
-   "pin_clicks": 36.0,
+   "impressions": 3132.0,
+   "engagements": 44.0,
+   "pin_clicks": 42.0,
    "outbound_clicks": 1.0,
    "saves": 1.0
   },
   {
    "name": "Men's Outfit Ideas",
-   "pins": 40,
+   "pins": 41,
    "url": "/getyourdeal45/mens-outfit-ideas/",
-   "impressions": 200.0,
+   "impressions": 202.0,
    "engagements": 9.0,
    "pin_clicks": 6.0,
    "outbound_clicks": 3.0,
@@ -235,7 +235,7 @@
    "name": "Indian Ethnic Wear & Wedding Guest Outfits",
    "pins": 41,
    "url": "/getyourdeal45/indian-ethnic-wear-wedding-guest-outfits/",
-   "impressions": 153.0,
+   "impressions": 157.0,
    "engagements": 7.0,
    "pin_clicks": 4.0,
    "outbound_clicks": 3.0,
@@ -255,7 +255,7 @@
    "name": "Outfit Ideas for Women",
    "pins": 23,
    "url": "/getyourdeal45/outfit-ideas-for-women/",
-   "impressions": 56.0,
+   "impressions": 62.0,
    "engagements": 5.0,
    "pin_clicks": 4.0,
    "outbound_clicks": 0.0,
@@ -265,7 +265,7 @@
    "name": "Jewellery & Accessories Ideas",
    "pins": 10,
    "url": "/getyourdeal45/jewellery-accessories-ideas/",
-   "impressions": 32.0,
+   "impressions": 35.0,
    "engagements": 2.0,
    "pin_clicks": 2.0,
    "outbound_clicks": 0.0,
@@ -275,7 +275,7 @@
    "name": "Home Decor Ideas India",
    "pins": 11,
    "url": "/getyourdeal45/home-decor-ideas-india/",
-   "impressions": 23.0,
+   "impressions": 24.0,
    "engagements": 0.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
@@ -285,7 +285,7 @@
    "name": "Makeup & Beauty Picks",
    "pins": 14,
    "url": "/getyourdeal45/makeup-beauty-picks/",
-   "impressions": 17.0,
+   "impressions": 19.0,
    "engagements": 0.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
@@ -297,7 +297,7 @@
    "id": "1096837684290411350",
    "title": "",
    "link": "",
-   "impressions": 1449.0,
+   "impressions": 1957.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -306,7 +306,7 @@
    "id": "1096837684289837151",
    "title": "",
    "link": "",
-   "impressions": 1243.0,
+   "impressions": 1711.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -483,6 +483,15 @@
    "saves": 0.0
   },
   {
+   "id": "1096837684290429254",
+   "title": "Wide-Leg Jeans + Cropped Cardigan | Outfit idea for women",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
    "id": "1096837684290114941",
    "title": "Heels for Women: Chumbak Women Brown & White Comfort Sandals ₹1,356",
    "link": "",
@@ -627,26 +636,26 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290429254",
-   "title": "Wide-Leg Jeans + Cropped Cardigan | Outfit idea for women",
-   "link": "",
-   "impressions": 5.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684289949152",
-   "title": "Shirt Outfit Men Casual: MUFTI Checked Slim Fit Shirt with Flap Pockets ₹2,099",
-   "link": "",
-   "impressions": 5.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
    "id": "1096837684289305059",
    "title": "Handbags 2026: Lino Perros Black Solid Sling Bag ₹1,227",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290354902",
+   "title": "Handbags 2026: DressBerry Red Textured Bucket Bag ₹1,351",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289116374",
+   "title": "Makeup Looks: M.A.C Powder Kiss Liquid Lipcolour - 997 Over The Taupe 5 ml ₹2,700",
    "link": "",
    "impressions": 5.0,
    "pin_clicks": 0.0,
@@ -672,8 +681,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289121587",
-   "title": "Wedding Guest Dress: W omen Mustard Yellow Yoke Design Straight Kurta ₹599",
+   "id": "1096837684289376168",
+   "title": "Kurti Designs Latest: MYSHKA Floral Print Straight Kurta ₹399",
    "link": "",
    "impressions": 5.0,
    "pin_clicks": 0.0,
@@ -681,8 +690,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289376168",
-   "title": "Kurti Designs Latest: MYSHKA Floral Print Straight Kurta ₹399",
+   "id": "1096837684289124388",
+   "title": "Wedding Guest Dress: VASTRAD Black & Gold-Toned Silk Blend Woven Design Banarasi Saree ₹827",
    "link": "",
    "impressions": 5.0,
    "pin_clicks": 0.0,
@@ -706,20 +715,11 @@
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
-  },
-  {
-   "id": "1096837684289118726",
-   "title": "Wedding Guest Dress: 8 Picks from ₹399",
-   "link": "",
-   "impressions": 5.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
   }
  ],
  "audience": {
-  "total": 1460.0,
-  "engaged": 33.0
+  "total": 1508.0,
+  "engaged": 35.0
  },
- "fetched_at": "2026-12-11T09:33+05:30"
+ "fetched_at": "2026-12-12T01:53+05:30"
 }
