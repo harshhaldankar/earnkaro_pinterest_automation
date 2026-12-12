@@ -1,14 +1,14 @@
 {
  "summary": {
-  "impressions": 4052.0,
-  "engagements": 78.0,
+  "impressions": 4599.0,
+  "engagements": 84.0,
   "outbound_clicks": 8.0,
   "saves": 2.0,
   "days": 30
  },
  "deltas": {
-  "impression": 0.989,
-  "engagement": -0.0941,
+  "impression": 1.0481,
+  "engagement": -0.0706,
   "outboundClick": -0.7143,
   "save": null
  },
@@ -183,19 +183,19 @@
   },
   {
    "date": "2026-12-10",
-   "impressions": 1061.0,
+   "impressions": 1178.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
   {
    "date": "2026-12-11",
-   "impressions": 692.0,
+   "impressions": 693.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
   {
    "date": "2026-12-12",
-   "impressions": 82.0,
+   "impressions": 511.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,9 +205,9 @@
    "name": "Social",
    "pins": 7,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 3277.0,
-   "engagements": 45.0,
-   "pin_clicks": 43.0,
+   "impressions": 3824.0,
+   "engagements": 51.0,
+   "pin_clicks": 49.0,
    "outbound_clicks": 1.0,
    "saves": 1.0
   },
@@ -297,7 +297,7 @@
    "id": "1096837684290411350",
    "title": "",
    "link": "",
-   "impressions": 2099.0,
+   "impressions": 2643.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -306,7 +306,7 @@
    "id": "1096837684289837151",
    "title": "",
    "link": "",
-   "impressions": 1859.0,
+   "impressions": 1232.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -422,6 +422,15 @@
   {
    "id": "1096837684290180971",
    "title": "Oversized Sweatshirt + Cargo Pants | Outfit idea for men",
+   "link": "",
+   "impressions": 9.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290673314",
+   "title": "",
    "link": "",
    "impressions": 9.0,
    "pin_clicks": 0.0,
@@ -690,15 +699,6 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289357274",
-   "title": "Kurti Designs Latest: W omen Green & Silver Yoke-Design Straight Kurta ₹599",
-   "link": "",
-   "impressions": 4.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
    "id": "1096837684289363281",
    "title": "Shirt Outfit Men Casual: U.S. Polo Assn. Men Blue Tailored Fit Solid Formal Shirt ₹1,499",
    "link": "",
@@ -718,8 +718,8 @@
   }
  ],
  "audience": {
-  "total": 1508.0,
-  "engaged": 35.0
+  "total": 2675.0,
+  "engaged": 46.0
  },
- "fetched_at": "2026-12-12T09:33+05:30"
+ "fetched_at": "2026-12-13T00:43+05:30"
 }
