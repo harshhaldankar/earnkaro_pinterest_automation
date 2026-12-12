@@ -28,5 +28,20 @@
   "ok": true,
   "note": "voice OK: about 4 s of speech, finished at 6.3 s of 10.1 s",
   "at": "2026-11-25T17:06+05:30"
+ },
+ "inbox/reel-2026-12-07-men-kurta-pyjama-wedding-look/gemini_generated_video_f0a44a96.mp4:5608711": {
+  "ok": true,
+  "note": "voice OK: about 4 s of speech, finished at 6.2 s of 10.1 s",
+  "at": "2026-12-12T22:06+05:30"
+ },
+ "inbox/reel-2026-12-07-men-maroon-henley-baggy-jeans/gemini_generated_video_e80a3d95.mp4:4511948": {
+  "ok": true,
+  "note": "voice OK: about 6 s of speech, finished at 6.6 s of 10.1 s",
+  "at": "2026-12-12T22:06+05:30"
+ },
+ "inbox/reel-2026-12-07-women-saree-sangeet-look/gemini_generated_video_17b80c8e.mp4:5458047": {
+  "ok": true,
+  "note": "voice OK: about 5 s of speech, finished at 7.8 s of 10.1 s",
+  "at": "2026-12-12T22:06+05:30"
  }
 }
