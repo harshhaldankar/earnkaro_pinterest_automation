@@ -1713,5 +1713,124 @@
   "page": "https://harshhaldankar.github.io/Getyourdeal/looks/2026-12-07-women-saree-sangeet-look/",
   "at": "2026-12-11T05:33+05:30",
   "pin_day": "2026-12-17"
+ },
+ {
+  "id": "2026-12-14-men-racing-jacket-street-look",
+  "name": "Racing Jacket Street Look",
+  "gender": "men",
+  "board": "Men's Outfit Ideas",
+  "searches": [
+   "racing jacket men",
+   "white oversized t shirt men",
+   "baggy jeans men",
+   "chunky sneakers men"
+  ],
+  "pieces": [
+   {
+    "what": "black and red racing bomber jacket with patches",
+    "search": "racing jacket men",
+    "myntra": "https://myntr.it/FZzKFEz",
+    "amazon": "https://www.amazon.in/s?k=racing+jacket+men&tag=getyourdeal00-21"
+   },
+   {
+    "what": "white oversized t-shirt",
+    "search": "white oversized t shirt men",
+    "myntra": "https://myntr.it/kGNtxOO",
+    "amazon": "https://www.amazon.in/s?k=white+oversized+t+shirt+men&tag=getyourdeal00-21"
+   },
+   {
+    "what": "dark blue baggy jeans",
+    "search": "baggy jeans men",
+    "myntra": "https://myntr.it/4m7ex4d",
+    "amazon": "https://www.amazon.in/s?k=baggy+jeans+men&tag=getyourdeal00-21"
+   },
+   {
+    "what": "white chunky sneakers",
+    "search": "chunky sneakers men",
+    "myntra": "https://myntr.it/MUHKg6u",
+    "amazon": "https://www.amazon.in/s?k=chunky+sneakers+men&tag=getyourdeal00-21"
+   }
+  ],
+  "image": "docs/looks/2026-12-14-men-racing-jacket-street-look/pin.jpg",
+  "page": "https://harshhaldankar.github.io/Getyourdeal/looks/2026-12-14-men-racing-jacket-street-look/",
+  "at": "2026-12-15T00:30+05:30",
+  "pin_day": "2026-12-18"
+ },
+ {
+  "id": "2026-12-14-men-varsity-sweater-beige-trousers",
+  "name": "Varsity Sweater + Beige Trousers",
+  "gender": "men",
+  "board": "Men's Outfit Ideas",
+  "searches": [
+   "varsity sweatshirt men",
+   "beige trousers men",
+   "white sneakers men"
+  ],
+  "pieces": [
+   {
+    "what": "cream varsity v-neck sweatshirt with green stripes",
+    "search": "varsity sweatshirt men",
+    "myntra": "https://myntr.it/Uxpylho",
+    "amazon": "https://www.amazon.in/s?k=varsity+sweatshirt+men&tag=getyourdeal00-21"
+   },
+   {
+    "what": "beige pleated relaxed trousers",
+    "search": "beige trousers men",
+    "myntra": "https://myntr.it/opobuXk",
+    "amazon": "https://www.amazon.in/s?k=beige+trousers+men&tag=getyourdeal00-21"
+   },
+   {
+    "what": "white sneakers",
+    "search": "white sneakers men",
+    "myntra": "https://myntr.it/JcnjBFQ",
+    "amazon": "https://www.amazon.in/s?k=white+sneakers+men&tag=getyourdeal00-21"
+   }
+  ],
+  "image": "docs/looks/2026-12-14-men-varsity-sweater-beige-trousers/pin.jpg",
+  "page": "https://harshhaldankar.github.io/Getyourdeal/looks/2026-12-14-men-varsity-sweater-beige-trousers/",
+  "at": "2026-12-15T00:30+05:30",
+  "pin_day": "2026-12-18"
+ },
+ {
+  "id": "2026-12-14-women-korean-pants-oversized-shirt",
+  "name": "Korean Pants + Oversized Shirt",
+  "gender": "women",
+  "board": "Outfit Ideas for Women",
+  "searches": [
+   "oversized shirt women",
+   "korean pants women",
+   "white sneakers women",
+   "tote bag women"
+  ],
+  "pieces": [
+   {
+    "what": "white oversized shirt",
+    "search": "oversized shirt women",
+    "myntra": "https://myntr.it/MsmkltT",
+    "amazon": "https://www.amazon.in/s?k=oversized+shirt+women&tag=getyourdeal00-21"
+   },
+   {
+    "what": "beige korean wide pants",
+    "search": "korean pants women",
+    "myntra": "https://myntr.it/42Ry6lH",
+    "amazon": "https://www.amazon.in/s?k=korean+pants+women&tag=getyourdeal00-21"
+   },
+   {
+    "what": "white sneakers",
+    "search": "white sneakers women",
+    "myntra": "https://myntr.it/cJretdd",
+    "amazon": "https://www.amazon.in/s?k=white+sneakers+women&tag=getyourdeal00-21"
+   },
+   {
+    "what": "black tote bag",
+    "search": "tote bag women",
+    "myntra": "https://myntr.it/oe2s7z2",
+    "amazon": "https://www.amazon.in/s?k=tote+bag+women&tag=getyourdeal00-21"
+   }
+  ],
+  "image": "docs/looks/2026-12-14-women-korean-pants-oversized-shirt/pin.jpg",
+  "page": "https://harshhaldankar.github.io/Getyourdeal/looks/2026-12-14-women-korean-pants-oversized-shirt/",
+  "at": "2026-12-15T00:30+05:30",
+  "pin_day": "2026-12-19"
  }
 ]
