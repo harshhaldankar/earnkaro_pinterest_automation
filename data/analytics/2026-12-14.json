@@ -1,24 +1,18 @@
 {
  "summary": {
-  "impressions": 4910.0,
-  "engagements": 83.0,
-  "outbound_clicks": 4.0,
+  "impressions": 4886.0,
+  "engagements": 81.0,
+  "outbound_clicks": 3.0,
   "saves": 3.0,
   "days": 30
  },
  "deltas": {
-  "impression": 1.4313,
-  "engagement": -0.1,
-  "outboundClick": -0.875,
+  "impression": 1.4612,
+  "engagement": -0.1196,
+  "outboundClick": -0.9091,
   "save": null
  },
  "daily": [
-  {
-   "date": "2026-11-13",
-   "impressions": 40.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
   {
    "date": "2026-11-14",
    "impressions": 0.0,
@@ -195,7 +189,13 @@
   },
   {
    "date": "2026-12-13",
-   "impressions": 152.0,
+   "impressions": 165.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-14",
+   "impressions": 3.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,7 +205,7 @@
    "name": "Social",
    "pins": 8,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 4153.0,
+   "impressions": 4169.0,
    "engagements": 58.0,
    "pin_clicks": 55.0,
    "outbound_clicks": 1.0,
@@ -215,17 +215,17 @@
    "name": "Men's Outfit Ideas",
    "pins": 41,
    "url": "/getyourdeal45/mens-outfit-ideas/",
-   "impressions": 194.0,
-   "engagements": 9.0,
-   "pin_clicks": 6.0,
-   "outbound_clicks": 3.0,
+   "impressions": 189.0,
+   "engagements": 7.0,
+   "pin_clicks": 5.0,
+   "outbound_clicks": 2.0,
    "saves": 0.0
   },
   {
    "name": "Pins by you",
    "pins": 1,
    "url": "/getyourdeal45/_quick_creates/",
-   "impressions": 183.0,
+   "impressions": 182.0,
    "engagements": 8.0,
    "pin_clicks": 8.0,
    "outbound_clicks": 0.0,
@@ -235,7 +235,7 @@
    "name": "Shoes & Sneaker Outfits",
    "pins": 14,
    "url": "/getyourdeal45/shoes-sneaker-outfits/",
-   "impressions": 142.0,
+   "impressions": 138.0,
    "engagements": 0.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
@@ -245,7 +245,7 @@
    "name": "Indian Ethnic Wear & Wedding Guest Outfits",
    "pins": 41,
    "url": "/getyourdeal45/indian-ethnic-wear-wedding-guest-outfits/",
-   "impressions": 115.0,
+   "impressions": 98.0,
    "engagements": 1.0,
    "pin_clicks": 1.0,
    "outbound_clicks": 0.0,
@@ -255,7 +255,7 @@
    "name": "Outfit Ideas for Women",
    "pins": 23,
    "url": "/getyourdeal45/outfit-ideas-for-women/",
-   "impressions": 56.0,
+   "impressions": 55.0,
    "engagements": 5.0,
    "pin_clicks": 4.0,
    "outbound_clicks": 0.0,
@@ -265,7 +265,7 @@
    "name": "Jewellery & Accessories Ideas",
    "pins": 10,
    "url": "/getyourdeal45/jewellery-accessories-ideas/",
-   "impressions": 35.0,
+   "impressions": 32.0,
    "engagements": 2.0,
    "pin_clicks": 2.0,
    "outbound_clicks": 0.0,
@@ -275,7 +275,7 @@
    "name": "Home Decor Ideas India",
    "pins": 11,
    "url": "/getyourdeal45/home-decor-ideas-india/",
-   "impressions": 24.0,
+   "impressions": 15.0,
    "engagements": 0.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
@@ -297,7 +297,7 @@
    "id": "1096837684290411350",
    "title": "",
    "link": "",
-   "impressions": 2965.0,
+   "impressions": 2981.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -306,7 +306,7 @@
    "id": "1096837684289837151",
    "title": "",
    "link": "",
-   "impressions": 785.0,
+   "impressions": 801.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -333,7 +333,7 @@
    "id": "1096837684289151787",
    "title": "Korean Pant for Men is trending in India right now 🔥 Under ₹699 today 🛍️",
    "link": "",
-   "impressions": 183.0,
+   "impressions": 182.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -378,7 +378,7 @@
    "id": "1096837684289186530",
    "title": "Korean Pant for Men · Under ₹699 today",
    "link": "",
-   "impressions": 18.0,
+   "impressions": 17.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -429,17 +429,17 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289183684",
-   "title": "Korean Pant for Men · Under ₹699 today",
+   "id": "1096837684290344041",
+   "title": "Puffer Jacket Winter Fit | Outfit idea for men",
    "link": "",
-   "impressions": 9.0,
+   "impressions": 8.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
   {
-   "id": "1096837684290344041",
-   "title": "Puffer Jacket Winter Fit | Outfit idea for men",
+   "id": "1096837684289183684",
+   "title": "Korean Pant for Men · Under ₹699 today",
    "link": "",
    "impressions": 8.0,
    "pin_clicks": 0.0,
@@ -645,15 +645,6 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289305059",
-   "title": "Handbags 2026: Lino Perros Black Solid Sling Bag ₹1,227",
-   "link": "",
-   "impressions": 5.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
    "id": "1096837684290354902",
    "title": "Handbags 2026: DressBerry Red Textured Bucket Bag ₹1,351",
    "link": "",
@@ -690,8 +681,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289189334",
-   "title": "Korean Pant for Men · Under ₹699 today",
+   "id": "1096837684289363281",
+   "title": "Shirt Outfit Men Casual: U.S. Polo Assn. Men Blue Tailored Fit Solid Formal Shirt ₹1,499",
    "link": "",
    "impressions": 4.0,
    "pin_clicks": 0.0,
@@ -699,8 +690,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289369361",
-   "title": "Heels for Women: Marc Loire Printed Toe-Ring Sandals ₹698",
+   "id": "1096837684289366226",
+   "title": "Sneakers for Women: Crew STREET Women Charcoal Grey Running Shoes ₹949",
    "link": "",
    "impressions": 4.0,
    "pin_clicks": 0.0,
@@ -708,8 +699,17 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289192459",
-   "title": "Korean Pant for Men · Under ₹699 today",
+   "id": "1096837684290645600",
+   "title": "Racing Jacket Street Look | Outfit idea for men",
+   "link": "",
+   "impressions": 4.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289309900",
+   "title": "Shirt Outfit Men Casual: U.S. Polo Assn. Men Blue Tailored Fit Printed Casual Shirt ₹1,374",
    "link": "",
    "impressions": 4.0,
    "pin_clicks": 0.0,
@@ -721,5 +721,5 @@
   "total": 3472.0,
   "engaged": 52.0
  },
- "fetched_at": "2026-12-14T00:16+05:30"
+ "fetched_at": "2026-12-14T07:02+05:30"
 }
