@@ -1,13 +1,13 @@
 {
  "summary": {
-  "impressions": 4957.0,
+  "impressions": 4959.0,
   "engagements": 83.0,
   "outbound_clicks": 3.0,
   "saves": 3.0,
   "days": 30
  },
  "deltas": {
-  "impression": 1.497,
+  "impression": 1.4975,
   "engagement": -0.0978,
   "outboundClick": -0.9091,
   "save": null
@@ -189,13 +189,13 @@
   },
   {
    "date": "2026-12-13",
-   "impressions": 165.0,
+   "impressions": 166.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
   {
    "date": "2026-12-14",
-   "impressions": 3.0,
+   "impressions": 4.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,7 +205,7 @@
    "name": "Social",
    "pins": 8,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 4240.0,
+   "impressions": 4242.0,
    "engagements": 60.0,
    "pin_clicks": 57.0,
    "outbound_clicks": 1.0,
@@ -213,7 +213,7 @@
   },
   {
    "name": "Men's Outfit Ideas",
-   "pins": 41,
+   "pins": 42,
    "url": "/getyourdeal45/mens-outfit-ideas/",
    "impressions": 189.0,
    "engagements": 7.0,
@@ -297,7 +297,7 @@
    "id": "1096837684290411350",
    "title": "",
    "link": "",
-   "impressions": 3052.0,
+   "impressions": 3054.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -324,7 +324,7 @@
    "id": "1096837684289837151",
    "title": "",
    "link": "",
-   "impressions": 197.0,
+   "impressions": 199.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -721,5 +721,5 @@
   "total": 4114.0,
   "engaged": 63.0
  },
- "fetched_at": "2026-12-14T09:33+05:30"
+ "fetched_at": "2026-12-15T01:49+05:30"
 }

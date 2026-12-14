@@ -1,9 +1,24 @@
 {
- "fetched_at": "2026-12-14T09:34+05:30",
+ "fetched_at": "2026-12-15T01:49+05:30",
  "username": "getyurdeal",
  "followers": 7,
- "media_count": 34,
+ "media_count": 35,
  "posts": [
+  {
+   "date": "2026-12-14",
+   "kind": "reel",
+   "link": "https://www.instagram.com/reel/Dg7hIdjoLQw/",
+   "key": "reel-2026-12-07-men-maroon-henley-baggy-jeans",
+   "title": "Maroon Henley + Baggy Jeans 🔥",
+   "likes": 1,
+   "comments": 0,
+   "reach": 11,
+   "views": 14,
+   "saves": 0,
+   "shares": 0,
+   "interactions": 1,
+   "watch_s": 2.9
+  },
   {
    "date": "2026-12-13",
    "kind": "reel",
@@ -12,12 +27,12 @@
    "title": "Kurta Pyjama Wedding Look 🔥",
    "likes": 1,
    "comments": 0,
-   "reach": 32,
-   "views": 39,
+   "reach": 115,
+   "views": 130,
    "saves": 0,
    "shares": 0,
    "interactions": 1,
-   "watch_s": 2.8
+   "watch_s": 2.5
   },
   {
    "date": "2026-12-12",
@@ -73,7 +88,7 @@
    "likes": 3,
    "comments": 0,
    "reach": 46,
-   "views": 0,
+   "views": 56,
    "saves": 0,
    "shares": 0,
    "interactions": 3,
@@ -363,28 +378,13 @@
    "shares": 2,
    "interactions": 6,
    "watch_s": 2.6
-  },
-  {
-   "date": "2026-11-07",
-   "kind": "reel",
-   "link": "https://www.instagram.com/reel/DfdD15GkVrX/",
-   "key": "diwali-wall-decor",
-   "title": "Diwali Wall Decor under ₹1,000 🔥",
-   "likes": 1,
-   "comments": 0,
-   "reach": 33,
-   "views": 43,
-   "saves": 0,
-   "shares": 0,
-   "interactions": 1,
-   "watch_s": 2.7
   }
  ],
  "account": {
-  "reach": 32,
+  "reach": 94,
   "profile_views": 0,
   "website_clicks": 0,
-  "accounts_engaged": 2
+  "accounts_engaged": 1
  },
  "errors": []
 }
