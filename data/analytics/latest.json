@@ -1,24 +1,18 @@
 {
  "summary": {
-  "impressions": 4959.0,
+  "impressions": 4960.0,
   "engagements": 83.0,
   "outbound_clicks": 3.0,
   "saves": 3.0,
   "days": 30
  },
  "deltas": {
-  "impression": 1.4975,
+  "impression": 1.5096,
   "engagement": -0.0978,
   "outboundClick": -0.9091,
   "save": null
  },
  "daily": [
-  {
-   "date": "2026-11-14",
-   "impressions": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
   {
    "date": "2026-11-15",
    "impressions": 48.0,
@@ -198,6 +192,12 @@
    "impressions": 4.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
+  },
+  {
+   "date": "2026-12-15",
+   "impressions": 1.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
   }
  ],
  "boards": [
@@ -205,7 +205,7 @@
    "name": "Social",
    "pins": 8,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 4242.0,
+   "impressions": 4243.0,
    "engagements": 60.0,
    "pin_clicks": 57.0,
    "outbound_clicks": 1.0,
@@ -243,7 +243,7 @@
   },
   {
    "name": "Indian Ethnic Wear & Wedding Guest Outfits",
-   "pins": 42,
+   "pins": 43,
    "url": "/getyourdeal45/indian-ethnic-wear-wedding-guest-outfits/",
    "impressions": 98.0,
    "engagements": 1.0,
@@ -297,7 +297,7 @@
    "id": "1096837684290411350",
    "title": "",
    "link": "",
-   "impressions": 3054.0,
+   "impressions": 3055.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -324,7 +324,7 @@
    "id": "1096837684289837151",
    "title": "",
    "link": "",
-   "impressions": 199.0,
+   "impressions": 200.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -721,5 +721,5 @@
   "total": 4114.0,
   "engaged": 63.0
  },
- "fetched_at": "2026-12-15T01:49+05:30"
+ "fetched_at": "2026-12-15T09:33+05:30"
 }
