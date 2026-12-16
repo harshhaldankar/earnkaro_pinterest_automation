@@ -1,9 +1,24 @@
 {
- "fetched_at": "2026-12-16T09:34+05:30",
+ "fetched_at": "2026-12-16T20:32+05:30",
  "username": "getyurdeal",
  "followers": 7,
- "media_count": 36,
+ "media_count": 37,
  "posts": [
+  {
+   "date": "2026-12-16",
+   "kind": "reel",
+   "link": "https://www.instagram.com/reel/DhAqw_kSvQW/",
+   "key": "reel-2026-12-07-women-anarkali-wedding-guest-look",
+   "title": "Anarkali Wedding Guest Look 🔥",
+   "likes": 2,
+   "comments": 0,
+   "reach": 4,
+   "views": 12,
+   "saves": 0,
+   "shares": 0,
+   "interactions": 2,
+   "watch_s": 8.4
+  },
   {
    "date": "2026-12-15",
    "kind": "carousel",
@@ -363,21 +378,6 @@
    "shares": 0,
    "interactions": 4,
    "watch_s": 3.2
-  },
-  {
-   "date": "2026-11-11",
-   "kind": "reel",
-   "link": "https://www.instagram.com/reel/DfmipCVE-G_/",
-   "key": "auto:2026-11-09:heels-for-women",
-   "title": "Heels for Women under ₹1,000 🔥",
-   "likes": 3,
-   "comments": 0,
-   "reach": 49,
-   "views": 61,
-   "saves": 0,
-   "shares": 0,
-   "interactions": 3,
-   "watch_s": 3.7
   }
  ],
  "account": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:34+05:30",
+ "updated": "2026-12-16T20:32+05:30",
  "posts": {
   "pinterest": 38,
   "instagram": 25
@@ -16,44 +16,44 @@
     "posts": 19,
     "avg": 0.6
    },
+   "reel": {
+    "weight": 1.18,
+    "posts": 16,
+    "avg": 1.24
+   },
    "carousel": {
     "weight": 0.72,
     "posts": 9,
-    "avg": 0.56
-   },
-   "reel": {
-    "weight": 1.19,
-    "posts": 16,
-    "avg": 1.25
+    "avg": 0.57
    }
   },
   "kind": {
    "clothing": {
-    "weight": 1.12,
-    "posts": 48,
-    "avg": 1.13
+    "weight": 1.11,
+    "posts": 49,
+    "avg": 1.12
    },
    "bag": {
     "weight": 0.71,
     "posts": 10,
-    "avg": 0.56
+    "avg": 0.57
    },
    "footwear": {
-    "weight": 0.87,
-    "posts": 4,
-    "avg": 0.72
+    "weight": 0.88,
+    "posts": 3,
+    "avg": 0.68
    },
    "accessory": {
     "weight": 0.88,
     "posts": 1,
-    "avg": 0.26
+    "avg": 0.27
    }
   },
   "occasion": {
    "weekend": {
     "weight": 1.8,
     "posts": 11,
-    "avg": 2.77
+    "avg": 2.78
    },
    "winter": {
     "weight": 0.77,
@@ -61,9 +61,9 @@
     "avg": 0.68
    },
    "everyday": {
-    "weight": 0.63,
-    "posts": 24,
-    "avg": 0.55
+    "weight": 0.62,
+    "posts": 23,
+    "avg": 0.54
    },
    "dinner date": {
     "weight": 0.92,
@@ -71,25 +71,25 @@
     "avg": 0.54
    },
    "office": {
-    "weight": 0.91,
+    "weight": 0.92,
     "posts": 2,
-    "avg": 0.7
+    "avg": 0.71
    },
    "wedding guest": {
-    "weight": 0.8,
-    "posts": 12,
-    "avg": 0.72
+    "weight": 0.79,
+    "posts": 13,
+    "avg": 0.71
    }
   },
   "style": {
    "western": {
-    "weight": 1.09,
-    "posts": 48,
-    "avg": 1.1
+    "weight": 1.1,
+    "posts": 47,
+    "avg": 1.11
    },
    "ethnic": {
-    "weight": 0.76,
-    "posts": 15,
+    "weight": 0.75,
+    "posts": 16,
     "avg": 0.68
    }
   },
@@ -102,37 +102,37 @@
    "women": {
     "weight": 0.79,
     "posts": 30,
-    "avg": 0.76
+    "avg": 0.75
    }
   },
   "words": {
    "korean": {
     "weight": 1.8,
     "posts": 12,
-    "avg": 2.92
+    "avg": 2.94
    },
    "pant": {
     "weight": 1.8,
     "posts": 5,
-    "avg": 4.34
+    "avg": 4.35
    },
    "right": {
     "weight": 1.8,
     "posts": 2,
-    "avg": 8.96
+    "avg": 8.98
    },
    "now": {
     "weight": 1.8,
     "posts": 2,
-    "avg": 8.96
+    "avg": 8.98
    },
    "maroon": {
-    "weight": 0.94,
+    "weight": 0.95,
     "posts": 2,
     "avg": 0.81
    },
    "henley": {
-    "weight": 0.89,
+    "weight": 0.9,
     "posts": 3,
     "avg": 0.72
    },
@@ -172,17 +172,17 @@
     "avg": 0.48
    },
    "straight": {
-    "weight": 0.78,
+    "weight": 0.79,
     "posts": 4,
     "avg": 0.52
    },
    "oversized": {
-    "weight": 1.01,
+    "weight": 1.02,
     "posts": 12,
-    "avg": 1.02
+    "avg": 1.03
    },
    "sweatshirt": {
-    "weight": 0.82,
+    "weight": 0.83,
     "posts": 6,
     "avg": 0.68
    },
@@ -192,22 +192,22 @@
     "avg": 0.68
    },
    "pants": {
-    "weight": 1.08,
+    "weight": 1.09,
     "posts": 9,
-    "avg": 1.13
+    "avg": 1.14
    },
    "puffer": {
-    "weight": 0.77,
+    "weight": 0.78,
     "posts": 9,
-    "avg": 0.64
+    "avg": 0.65
    },
    "jacket": {
-    "weight": 0.85,
+    "weight": 0.86,
     "posts": 14,
-    "avg": 0.8
+    "avg": 0.81
    },
    "winter": {
-    "weight": 0.74,
+    "weight": 0.75,
     "posts": 7,
     "avg": 0.56
    },
@@ -279,7 +279,7 @@
    "sneakers": {
     "weight": 0.93,
     "posts": 3,
-    "avg": 0.81
+    "avg": 0.82
    },
    "tape": {
     "weight": 0.92,
@@ -317,9 +317,9 @@
     "avg": 0.54
    },
    "heels": {
-    "weight": 0.9,
-    "posts": 3,
-    "avg": 0.74
+    "weight": 0.92,
+    "posts": 1,
+    "avg": 0.54
    },
    "chumbak": {
     "weight": 0.92,
@@ -352,9 +352,9 @@
     "avg": 0.54
    },
    "shirt": {
-    "weight": 0.83,
+    "weight": 0.84,
     "posts": 21,
-    "avg": 0.79
+    "avg": 0.8
    },
    "old": {
     "weight": 0.92,
@@ -369,7 +369,7 @@
    "dress": {
     "weight": 0.81,
     "posts": 4,
-    "avg": 0.57
+    "avg": 0.58
    },
    "office": {
     "weight": 0.92,
@@ -397,29 +397,29 @@
     "avg": 0.54
    },
    "kurta": {
-    "weight": 1.01,
+    "weight": 1.02,
     "posts": 5,
-    "avg": 1.02
+    "avg": 1.04
    },
    "pyjama": {
-    "weight": 1.05,
+    "weight": 1.06,
     "posts": 4,
-    "avg": 1.11
+    "avg": 1.13
    },
    "wedding": {
-    "weight": 0.93,
-    "posts": 4,
-    "avg": 0.85
+    "weight": 0.89,
+    "posts": 5,
+    "avg": 0.77
    },
    "anarkali": {
-    "weight": 0.92,
-    "posts": 1,
-    "avg": 0.54
+    "weight": 0.85,
+    "posts": 2,
+    "avg": 0.49
    },
    "guest": {
-    "weight": 0.92,
-    "posts": 1,
-    "avg": 0.54
+    "weight": 0.85,
+    "posts": 2,
+    "avg": 0.49
    },
    "handbags": {
     "weight": 0.68,
@@ -462,9 +462,9 @@
     "avg": 0.54
    },
    "casual": {
-    "weight": 0.76,
+    "weight": 0.77,
     "posts": 7,
-    "avg": 0.59
+    "avg": 0.6
    },
    "mufti": {
     "weight": 0.86,
@@ -507,12 +507,12 @@
     "avg": 0.45
    },
    "maxi": {
-    "weight": 0.84,
+    "weight": 0.85,
     "posts": 3,
     "avg": 0.59
    },
    "denim": {
-    "weight": 0.84,
+    "weight": 0.85,
     "posts": 3,
     "avg": 0.59
    },
@@ -549,12 +549,12 @@
    "racing": {
     "weight": 1.08,
     "posts": 4,
-    "avg": 1.17
+    "avg": 1.19
    },
    "street": {
     "weight": 0.97,
     "posts": 3,
-    "avg": 0.92
+    "avg": 0.93
    },
    "myshka": {
     "weight": 0.89,
@@ -574,22 +574,22 @@
    "ord": {
     "weight": 0.91,
     "posts": 1,
-    "avg": 0.44
+    "avg": 0.45
    },
    "set": {
     "weight": 0.87,
     "posts": 2,
-    "avg": 0.55
+    "avg": 0.56
    },
    "brunch": {
     "weight": 0.91,
     "posts": 1,
-    "avg": 0.44
+    "avg": 0.45
    },
    "flannel": {
     "weight": 0.85,
     "posts": 3,
-    "avg": 0.59
+    "avg": 0.6
    },
    "layered": {
     "weight": 0.84,
@@ -597,49 +597,49 @@
     "avg": 0.45
    },
    "reel": {
-    "weight": 1.51,
+    "weight": 1.53,
     "posts": 7,
-    "avg": 1.88
+    "avg": 1.91
    },
    "saree": {
-    "weight": 1.15,
+    "weight": 1.16,
     "posts": 1,
-    "avg": 1.91
+    "avg": 1.94
    },
    "sangeet": {
-    "weight": 1.15,
+    "weight": 1.16,
     "posts": 1,
-    "avg": 1.91
+    "avg": 1.94
    },
    "week": {
-    "weight": 1.1,
+    "weight": 1.11,
     "posts": 2,
-    "avg": 1.37
+    "avg": 1.39
    },
    "joggers": {
     "weight": 0.97,
     "posts": 1,
-    "avg": 0.82
+    "avg": 0.83
    },
    "haldi": {
     "weight": 0.94,
     "posts": 1,
-    "avg": 0.65
+    "avg": 0.66
    },
    "lehenga": {
     "weight": 0.94,
     "posts": 1,
-    "avg": 0.65
+    "avg": 0.66
    },
    "reception": {
     "weight": 0.94,
     "posts": 1,
-    "avg": 0.65
+    "avg": 0.66
    },
    "watches": {
     "weight": 0.79,
     "posts": 2,
-    "avg": 0.26
+    "avg": 0.27
    }
   }
  },
@@ -671,15 +671,15 @@
    "kind": "works",
    "dim": "words",
    "value": "reel",
-   "weight": 1.51,
+   "weight": 1.53,
    "text": "\"reel\": 1.9x the average over 7 posts"
   },
   {
    "kind": "weak",
    "dim": "occasion",
    "value": "everyday",
-   "weight": 0.63,
-   "text": "Everyday looks: 0.6x the average over 24 posts (shown less next week)"
+   "weight": 0.62,
+   "text": "Everyday looks: 0.5x the average over 23 posts (shown less next week)"
   },
   {
    "kind": "weak",
@@ -725,10 +725,10 @@
   },
   {
    "kind": "weak",
-   "dim": "words",
-   "value": "winter",
-   "weight": 0.74,
-   "text": "\"winter\": 0.6x the average over 7 posts (shown less next week)"
+   "dim": "style",
+   "value": "ethnic",
+   "weight": 0.75,
+   "text": "Ethnic wear: 0.7x the average over 16 posts (shown less next week)"
   },
   {
    "kind": "change",
