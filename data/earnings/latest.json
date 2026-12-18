@@ -1,36 +1,32 @@
 {
- "taken_at": "2026-12-17T16:13+05:30",
+ "taken_at": "2026-12-18T09:32+05:30",
  "range": "Last 14 Days",
  "orders": [],
  "totals": {
-  "total_earned": 57.7,
-  "total_ordervalue": 2147.0,
-  "pending_cashback": 41.7,
+  "total_earned": 16.0,
+  "total_ordervalue": 408.0,
+  "pending_cashback": 0.0,
   "confirmed_cashback": 16.0,
   "paid_cashback": 0.0,
   "requested_cashback": 0.0,
-  "cancelled_cashback": 0.0,
+  "cancelled_cashback": 41.7,
   "total_rewards_earned": 0.0,
   "total_referral_earned": 0.0,
   "payment_threshold": 10.0,
   "traffic_source_status": "Disapproved"
  },
  "yesterday": {
-  "clicks": 26.0,
+  "clicks": 21.0,
   "transactions": 0.0,
   "profit": 0.0,
-  "date": "2026-12-16"
+  "date": "2026-12-17"
  },
  "last14": {
-  "clicks": 319.0,
+  "clicks": 323.0,
   "transactions": 0.0,
   "profit": 0.0
  },
  "daily_profit": [
-  {
-   "date": "2026-12-02",
-   "profit": 0.0
-  },
   {
    "date": "2026-12-04",
    "profit": 0.0
@@ -94,14 +90,14 @@
   },
   {
    "store": "Flipkart",
-   "clicks": 2,
+   "clicks": 1,
    "transactions": 0,
    "profit": 0.0,
    "conversion": 0.0
   },
   {
    "store": "Myntra",
-   "clicks": 239,
+   "clicks": 244,
    "transactions": 0,
    "profit": 0.0,
    "conversion": 0.0
