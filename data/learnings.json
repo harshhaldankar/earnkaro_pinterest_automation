@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:34+05:30",
+ "updated": "2026-12-18T15:47+05:30",
  "posts": {
   "pinterest": 38,
   "instagram": 25
@@ -7,14 +7,14 @@
  "weights": {
   "format": {
    "deal pin": {
-    "weight": 1.31,
-    "posts": 19,
-    "avg": 1.4
+    "weight": 1.28,
+    "posts": 20,
+    "avg": 1.34
    },
    "outfit pin": {
-    "weight": 0.69,
-    "posts": 19,
-    "avg": 0.6
+    "weight": 0.7,
+    "posts": 18,
+    "avg": 0.62
    },
    "carousel": {
     "weight": 0.72,
@@ -29,9 +29,9 @@
   },
   "kind": {
    "clothing": {
-    "weight": 1.11,
-    "posts": 49,
-    "avg": 1.12
+    "weight": 1.12,
+    "posts": 48,
+    "avg": 1.14
    },
    "bag": {
     "weight": 0.72,
@@ -39,9 +39,9 @@
     "avg": 0.58
    },
    "footwear": {
-    "weight": 0.89,
-    "posts": 3,
-    "avg": 0.7
+    "weight": 0.83,
+    "posts": 4,
+    "avg": 0.61
    },
    "accessory": {
     "weight": 0.88,
@@ -95,14 +95,14 @@
   },
   "gender": {
    "men": {
-    "weight": 1.2,
-    "posts": 32,
-    "avg": 1.23
+    "weight": 1.22,
+    "posts": 31,
+    "avg": 1.26
    },
    "women": {
-    "weight": 0.8,
-    "posts": 31,
-    "avg": 0.76
+    "weight": 0.79,
+    "posts": 32,
+    "avg": 0.75
    }
   },
   "words": {
@@ -202,9 +202,9 @@
     "avg": 0.68
    },
    "jacket": {
-    "weight": 0.88,
-    "posts": 14,
-    "avg": 0.84
+    "weight": 0.91,
+    "posts": 13,
+    "avg": 0.87
    },
    "winter": {
     "weight": 0.75,
@@ -242,9 +242,9 @@
     "avg": 0.63
    },
    "grey": {
-    "weight": 0.94,
-    "posts": 1,
-    "avg": 0.63
+    "weight": 0.86,
+    "posts": 2,
+    "avg": 0.5
    },
    "black": {
     "weight": 0.83,
@@ -277,9 +277,9 @@
     "avg": 0.54
    },
    "sneakers": {
-    "weight": 0.94,
-    "posts": 3,
-    "avg": 0.85
+    "weight": 0.88,
+    "posts": 4,
+    "avg": 0.73
    },
    "tape": {
     "weight": 0.92,
@@ -546,15 +546,25 @@
     "posts": 2,
     "avg": 0.36
    },
-   "racing": {
-    "weight": 1.11,
-    "posts": 4,
-    "avg": 1.24
+   "crew": {
+    "weight": 0.89,
+    "posts": 1,
+    "avg": 0.36
    },
    "street": {
     "weight": 0.99,
     "posts": 3,
     "avg": 0.96
+   },
+   "charcoal": {
+    "weight": 0.89,
+    "posts": 1,
+    "avg": 0.36
+   },
+   "running": {
+    "weight": 0.89,
+    "posts": 1,
+    "avg": 0.36
    },
    "myshka": {
     "weight": 0.89,
@@ -621,6 +631,11 @@
     "posts": 1,
     "avg": 0.87
    },
+   "racing": {
+    "weight": 1.2,
+    "posts": 3,
+    "avg": 1.53
+   },
    "haldi": {
     "weight": 0.95,
     "posts": 1,
@@ -643,7 +658,7 @@
    }
   }
  },
- "women_share": 0.4,
+ "women_share": 0.39,
  "deal_pins_per_day": 2,
  "insights": [
   {
@@ -689,18 +704,18 @@
    "text": "\"handbags\": 0.4x the average over 5 posts (shown less next week)"
   },
   {
-   "kind": "works",
-   "dim": "format",
-   "value": "deal pin",
-   "weight": 1.31,
-   "text": "Deal pins: 1.4x the average over 19 posts"
-  },
-  {
    "kind": "weak",
    "dim": "format",
    "value": "outfit pin",
-   "weight": 0.69,
-   "text": "Outfit pins: 0.6x the average over 19 posts (shown less next week)"
+   "weight": 0.7,
+   "text": "Outfit pins: 0.6x the average over 18 posts (shown less next week)"
+  },
+  {
+   "kind": "works",
+   "dim": "format",
+   "value": "deal pin",
+   "weight": 1.28,
+   "text": "Deal pins: 1.3x the average over 20 posts"
   },
   {
    "kind": "weak",
@@ -732,7 +747,7 @@
   },
   {
    "kind": "change",
-   "text": "Next week's looks: 6 women's, 8 men's"
+   "text": "Next week's looks: 5 women's, 9 men's"
   },
   {
    "kind": "change",

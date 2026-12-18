@@ -1,15 +1,15 @@
 {
  "summary": {
-  "impressions": 4988.0,
-  "engagements": 83.0,
-  "outbound_clicks": 3.0,
+  "impressions": 5031.0,
+  "engagements": 85.0,
+  "outbound_clicks": 4.0,
   "saves": 3.0,
   "days": 30
  },
  "deltas": {
-  "impression": 2.0182,
-  "engagement": 0.0,
-  "outboundClick": -0.9,
+  "impression": 2.0351,
+  "engagement": 0.0241,
+  "outboundClick": -0.8667,
   "save": null
  },
  "daily": [
@@ -183,7 +183,7 @@
   },
   {
    "date": "2026-12-16",
-   "impressions": 21.0,
+   "impressions": 49.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
@@ -195,7 +195,7 @@
   },
   {
    "date": "2026-12-18",
-   "impressions": 5.0,
+   "impressions": 20.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,7 +205,7 @@
    "name": "Social",
    "pins": 10,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 4319.0,
+   "impressions": 4342.0,
    "engagements": 60.0,
    "pin_clicks": 57.0,
    "outbound_clicks": 1.0,
@@ -223,9 +223,9 @@
   },
   {
    "name": "Men's Outfit Ideas",
-   "pins": 45,
+   "pins": 46,
    "url": "/getyourdeal45/mens-outfit-ideas/",
-   "impressions": 177.0,
+   "impressions": 182.0,
    "engagements": 7.0,
    "pin_clicks": 5.0,
    "outbound_clicks": 2.0,
@@ -245,17 +245,17 @@
    "name": "Indian Ethnic Wear & Wedding Guest Outfits",
    "pins": 45,
    "url": "/getyourdeal45/indian-ethnic-wear-wedding-guest-outfits/",
-   "impressions": 90.0,
-   "engagements": 1.0,
-   "pin_clicks": 1.0,
-   "outbound_clicks": 0.0,
+   "impressions": 98.0,
+   "engagements": 3.0,
+   "pin_clicks": 2.0,
+   "outbound_clicks": 1.0,
    "saves": 0.0
   },
   {
    "name": "Outfit Ideas for Women",
    "pins": 25,
    "url": "/getyourdeal45/outfit-ideas-for-women/",
-   "impressions": 51.0,
+   "impressions": 56.0,
    "engagements": 5.0,
    "pin_clicks": 4.0,
    "outbound_clicks": 0.0,
@@ -265,7 +265,7 @@
    "name": "Jewellery & Accessories Ideas",
    "pins": 11,
    "url": "/getyourdeal45/jewellery-accessories-ideas/",
-   "impressions": 29.0,
+   "impressions": 31.0,
    "engagements": 2.0,
    "pin_clicks": 2.0,
    "outbound_clicks": 0.0,
@@ -297,7 +297,7 @@
    "id": "1096837684290411350",
    "title": "",
    "link": "",
-   "impressions": 3180.0,
+   "impressions": 3191.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -681,8 +681,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290645600",
-   "title": "Racing Jacket Street Look | Outfit idea for men",
+   "id": "1096837684289366226",
+   "title": "Sneakers for Women: Crew STREET Women Charcoal Grey Running Shoes ₹949",
    "link": "",
    "impressions": 4.0,
    "pin_clicks": 0.0,
@@ -718,8 +718,8 @@
   }
  ],
  "audience": {
-  "total": 4333.0,
+  "total": 4354.0,
   "engaged": 65.0
  },
- "fetched_at": "2026-12-18T09:34+05:30"
+ "fetched_at": "2026-12-18T15:46+05:30"
 }
