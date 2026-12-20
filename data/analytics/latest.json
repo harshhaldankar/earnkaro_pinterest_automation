@@ -1,13 +1,13 @@
 {
  "summary": {
-  "impressions": 4871.0,
+  "impressions": 4883.0,
   "engagements": 87.0,
   "outbound_clicks": 4.0,
   "saves": 3.0,
   "days": 30
  },
  "deltas": {
-  "impression": 1.659,
+  "impression": 1.6607,
   "engagement": 0.0488,
   "outboundClick": -0.8667,
   "save": null
@@ -183,7 +183,7 @@
   },
   {
    "date": "2026-12-18",
-   "impressions": 31.0,
+   "impressions": 34.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
@@ -195,7 +195,7 @@
   },
   {
    "date": "2026-12-20",
-   "impressions": 5.0,
+   "impressions": 14.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,7 +205,7 @@
    "name": "Social",
    "pins": 10,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 4391.0,
+   "impressions": 4403.0,
    "engagements": 62.0,
    "pin_clicks": 59.0,
    "outbound_clicks": 1.0,
@@ -297,7 +297,7 @@
    "id": "1096837684290411350",
    "title": "",
    "link": "",
-   "impressions": 3259.0,
+   "impressions": 3249.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -745,8 +745,8 @@
   }
  ],
  "audience": {
-  "total": 4354.0,
+  "total": 4391.0,
   "engaged": 65.0
  },
- "fetched_at": "2026-12-20T09:34+05:30"
+ "fetched_at": "2026-12-20T15:23+05:30"
 }
