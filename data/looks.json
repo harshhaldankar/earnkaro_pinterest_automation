@@ -1832,5 +1832,47 @@
   "page": "https://harshhaldankar.github.io/Getyourdeal/looks/2026-12-14-women-korean-pants-oversized-shirt/",
   "at": "2026-12-15T00:30+05:30",
   "pin_day": "2026-12-19"
+ },
+ {
+  "id": "2026-12-21-men-puffer-jacket-winter-fit",
+  "name": "Puffer Jacket Winter Fit",
+  "gender": "men",
+  "board": "Men's Outfit Ideas",
+  "searches": [
+   "puffer jacket men",
+   "grey hoodie men",
+   "black cargo pants men",
+   "white sneakers men"
+  ],
+  "pieces": [
+   {
+    "what": "black puffer jacket",
+    "search": "puffer jacket men",
+    "myntra": "https://myntr.it/lpf4Zru",
+    "amazon": "https://www.amazon.in/s?k=puffer+jacket+men&tag=getyourdeal00-21"
+   },
+   {
+    "what": "grey hoodie",
+    "search": "grey hoodie men",
+    "myntra": "https://myntr.it/vJC6gbS",
+    "amazon": "https://www.amazon.in/s?k=grey+hoodie+men&tag=getyourdeal00-21"
+   },
+   {
+    "what": "black cargo pants",
+    "search": "black cargo pants men",
+    "myntra": "https://myntr.it/OjL90a1",
+    "amazon": "https://www.amazon.in/s?k=black+cargo+pants+men&tag=getyourdeal00-21"
+   },
+   {
+    "what": "white sneakers",
+    "search": "white sneakers men",
+    "myntra": "https://myntr.it/JcnjBFQ",
+    "amazon": "https://www.amazon.in/s?k=white+sneakers+men&tag=getyourdeal00-21"
+   }
+  ],
+  "image": "docs/looks/2026-12-21-men-puffer-jacket-winter-fit/pin.jpg",
+  "page": "https://harshhaldankar.github.io/Getyourdeal/looks/2026-12-21-men-puffer-jacket-winter-fit/",
+  "at": "2026-12-21T12:06+05:30",
+  "pin_day": "2026-12-21"
  }
 ]
