@@ -2028,5 +2028,40 @@
   "page": "https://harshhaldankar.github.io/Getyourdeal/looks/2026-12-21-women-maxi-dress-denim-jacket/",
   "at": "2026-12-21T17:06+05:30",
   "pin_day": "2026-12-23"
+ },
+ {
+  "id": "2026-12-21-women-co-ord-set-brunch-look",
+  "name": "Co-ord Set Brunch Look",
+  "gender": "women",
+  "board": "Outfit Ideas for Women",
+  "searches": [
+   "co ord set women",
+   "flat sandals women",
+   "straw bag women"
+  ],
+  "pieces": [
+   {
+    "what": "sage green linen co-ord set, shirt and wide trousers",
+    "search": "co ord set women",
+    "myntra": "https://myntr.it/k79qiUc",
+    "amazon": "https://www.amazon.in/s?k=co+ord+set+women&tag=getyourdeal00-21"
+   },
+   {
+    "what": "white flat sandals",
+    "search": "flat sandals women",
+    "myntra": "https://myntr.it/mJGkAZn",
+    "amazon": "https://www.amazon.in/s?k=flat+sandals+women&tag=getyourdeal00-21"
+   },
+   {
+    "what": "straw bag",
+    "search": "straw bag women",
+    "myntra": "https://myntr.it/xK4W2mk",
+    "amazon": "https://www.amazon.in/s?k=straw+bag+women&tag=getyourdeal00-21"
+   }
+  ],
+  "image": "docs/looks/2026-12-21-women-co-ord-set-brunch-look/pin.jpg",
+  "page": "https://harshhaldankar.github.io/Getyourdeal/looks/2026-12-21-women-co-ord-set-brunch-look/",
+  "at": "2026-12-21T18:06+05:30",
+  "pin_day": "2026-12-23"
  }
 ]
