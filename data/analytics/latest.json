@@ -1,24 +1,18 @@
 {
  "summary": {
-  "impressions": 4883.0,
-  "engagements": 87.0,
+  "impressions": 4872.0,
+  "engagements": 86.0,
   "outbound_clicks": 4.0,
   "saves": 3.0,
   "days": 30
  },
  "deltas": {
-  "impression": 1.6607,
-  "engagement": 0.0488,
+  "impression": 1.939,
+  "engagement": 0.0617,
   "outboundClick": -0.8667,
   "save": null
  },
  "daily": [
-  {
-   "date": "2026-11-20",
-   "impressions": 32.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
   {
    "date": "2026-11-21",
    "impressions": 8.0,
@@ -195,7 +189,13 @@
   },
   {
    "date": "2026-12-20",
-   "impressions": 14.0,
+   "impressions": 33.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-21",
+   "impressions": 2.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,7 +205,7 @@
    "name": "Social",
    "pins": 10,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 4403.0,
+   "impressions": 4423.0,
    "engagements": 62.0,
    "pin_clicks": 59.0,
    "outbound_clicks": 1.0,
@@ -215,7 +215,7 @@
    "name": "Pins by you",
    "pins": 1,
    "url": "/getyourdeal45/_quick_creates/",
-   "impressions": 172.0,
+   "impressions": 169.0,
    "engagements": 8.0,
    "pin_clicks": 8.0,
    "outbound_clicks": 0.0,
@@ -225,7 +225,7 @@
    "name": "Men's Outfit Ideas",
    "pins": 46,
    "url": "/getyourdeal45/mens-outfit-ideas/",
-   "impressions": 130.0,
+   "impressions": 124.0,
    "engagements": 7.0,
    "pin_clicks": 5.0,
    "outbound_clicks": 2.0,
@@ -235,7 +235,7 @@
    "name": "Indian Ethnic Wear & Wedding Guest Outfits",
    "pins": 46,
    "url": "/getyourdeal45/indian-ethnic-wear-wedding-guest-outfits/",
-   "impressions": 74.0,
+   "impressions": 64.0,
    "engagements": 3.0,
    "pin_clicks": 2.0,
    "outbound_clicks": 1.0,
@@ -245,9 +245,9 @@
    "name": "Outfit Ideas for Women",
    "pins": 25,
    "url": "/getyourdeal45/outfit-ideas-for-women/",
-   "impressions": 52.0,
-   "engagements": 5.0,
-   "pin_clicks": 4.0,
+   "impressions": 51.0,
+   "engagements": 4.0,
+   "pin_clicks": 3.0,
    "outbound_clicks": 0.0,
    "saves": 1.0
   },
@@ -255,7 +255,7 @@
    "name": "Shoes & Sneaker Outfits",
    "pins": 14,
    "url": "/getyourdeal45/shoes-sneaker-outfits/",
-   "impressions": 27.0,
+   "impressions": 21.0,
    "engagements": 0.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
@@ -265,7 +265,7 @@
    "name": "Jewellery & Accessories Ideas",
    "pins": 11,
    "url": "/getyourdeal45/jewellery-accessories-ideas/",
-   "impressions": 21.0,
+   "impressions": 16.0,
    "engagements": 2.0,
    "pin_clicks": 2.0,
    "outbound_clicks": 0.0,
@@ -297,7 +297,7 @@
    "id": "1096837684290411350",
    "title": "",
    "link": "",
-   "impressions": 3249.0,
+   "impressions": 3291.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -324,7 +324,7 @@
    "id": "1096837684289151787",
    "title": "Korean Pant for Men is trending in India right now 🔥 Under ₹699 today 🛍️",
    "link": "",
-   "impressions": 172.0,
+   "impressions": 169.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -342,16 +342,7 @@
    "id": "1096837684289837151",
    "title": "",
    "link": "",
-   "impressions": 29.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684289186530",
-   "title": "Korean Pant for Men · Under ₹699 today",
-   "link": "",
-   "impressions": 16.0,
+   "impressions": 28.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -377,6 +368,15 @@
   {
    "id": "1096837684290423389",
    "title": "Varsity Sweater + Beige Trousers | Outfit idea for men",
+   "link": "",
+   "impressions": 9.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289186530",
+   "title": "Korean Pant for Men · Under ₹699 today",
    "link": "",
    "impressions": 9.0,
    "pin_clicks": 0.0,
@@ -591,15 +591,6 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289703619",
-   "title": "Kurti Designs Latest: Anouk Women Red & Green Printed A-Line Kurta ₹594",
-   "link": "",
-   "impressions": 5.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
    "id": "1096837684290186876",
    "title": "Maxi Dress + Denim Jacket | Outfit idea for women",
    "link": "",
@@ -618,15 +609,6 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289703508",
-   "title": "Korean Pants + Oversized Shirt | Outfit idea for women",
-   "link": "",
-   "impressions": 4.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
    "id": "1096837684290645600",
    "title": "Racing Jacket Street Look | Outfit idea for men",
    "link": "",
@@ -636,8 +618,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289703724",
-   "title": "Handbags 2026: Mast & Harbour Navy Shoulder Bag ₹1,682",
+   "id": "1096837684289703619",
+   "title": "Kurti Designs Latest: Anouk Women Red & Green Printed A-Line Kurta ₹594",
    "link": "",
    "impressions": 4.0,
    "pin_clicks": 0.0,
@@ -654,17 +636,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289379571",
-   "title": "Handbags 2026: Mast & Harbour Green Sling Bag ₹1,199",
-   "link": "",
-   "impressions": 3.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684289393126",
-   "title": "Heels for Women: SHEZONE Embellished Criss Cross Wedges ₹750",
+   "id": "1096837684289703508",
+   "title": "Korean Pants + Oversized Shirt | Outfit idea for women",
    "link": "",
    "impressions": 3.0,
    "pin_clicks": 0.0,
@@ -690,15 +663,6 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289372732",
-   "title": "T-shirt Outfit Men 2026: Roadster Men Brown & Black Striped Polo Collar T-shirt ₹439",
-   "link": "",
-   "impressions": 3.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
    "id": "1096837684291902238",
    "title": "Shirt Outfit Men Winter: 7 Picks from ₹587",
    "link": "",
@@ -708,8 +672,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289383468",
-   "title": "Shirt Outfit Men Casual: ARROW Slim Fit Chambray Shirt ₹2,199",
+   "id": "1096837684289703724",
+   "title": "Handbags 2026: Mast & Harbour Navy Shoulder Bag ₹1,682",
    "link": "",
    "impressions": 3.0,
    "pin_clicks": 0.0,
@@ -726,15 +690,6 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289398675",
-   "title": "T-shirt Outfit Men 2026: Roadster Men Navy Blue Embossed Printed Round Neck T-shirt ₹319",
-   "link": "",
-   "impressions": 3.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
    "id": "1096837684290924981",
    "title": "Lehenga Reception Look | Outfit idea for women",
    "link": "",
@@ -742,11 +697,56 @@
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
+  },
+  {
+   "id": "1096837684289189334",
+   "title": "Korean Pant for Men · Under ₹699 today",
+   "link": "",
+   "impressions": 2.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289372732",
+   "title": "T-shirt Outfit Men 2026: Roadster Men Brown & Black Striped Polo Collar T-shirt ₹439",
+   "link": "",
+   "impressions": 2.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289383468",
+   "title": "Shirt Outfit Men Casual: ARROW Slim Fit Chambray Shirt ₹2,199",
+   "link": "",
+   "impressions": 2.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289192459",
+   "title": "Korean Pant for Men · Under ₹699 today",
+   "link": "",
+   "impressions": 2.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290770872",
+   "title": "Suede Jacket + Black Trousers | Outfit idea for men",
+   "link": "",
+   "impressions": 2.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
   }
  ],
  "audience": {
-  "total": 4391.0,
+  "total": 4380.0,
   "engaged": 65.0
  },
- "fetched_at": "2026-12-20T15:23+05:30"
+ "fetched_at": "2026-12-21T07:02+05:30"
 }

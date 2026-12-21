@@ -120,122 +120,122 @@
   "week": "2026-11-16"
  },
  "video-watches-for-women-p1": {
-  "hook": "obsessed",
-  "scene": "bedroom",
-  "week": "2026-11-16"
- },
- "video-watches-for-women-p2": {
-  "hook": "rate",
-  "scene": "balcony",
-  "week": "2026-11-16"
- },
- "video-watches-for-women-p3": {
   "hook": "need",
   "scene": "bedroom",
-  "week": "2026-11-16"
+  "week": "2026-12-21"
+ },
+ "video-watches-for-women-p2": {
+  "hook": "obsessed",
+  "scene": "balcony",
+  "week": "2026-12-21"
+ },
+ "video-watches-for-women-p3": {
+  "hook": "found",
+  "scene": "living",
+  "week": "2026-12-21"
  },
  "video-watches-for-women-p4": {
-  "hook": "honest",
+  "hook": "obsessed",
   "scene": "door",
-  "week": "2026-11-16"
+  "week": "2026-12-21"
  },
  "video-watches-for-women-p5": {
-  "hook": "rate",
-  "scene": "living",
-  "week": "2026-11-16"
+  "hook": "found",
+  "scene": "balcony",
+  "week": "2026-12-21"
  },
  "video-watches-for-women-p6": {
-  "hook": "found",
-  "scene": "lift",
-  "week": "2026-11-16"
+  "hook": "need",
+  "scene": "bedroom",
+  "week": "2026-12-21"
  },
  "video-watches-for-women-p7": {
   "hook": "obsessed",
-  "scene": "balcony",
-  "week": "2026-11-16"
+  "scene": "living",
+  "week": "2026-12-21"
  },
  "video-watches-for-women-p8": {
-  "hook": "obsessed",
+  "hook": "found",
   "scene": "lift",
-  "week": "2026-11-16"
+  "week": "2026-12-21"
  },
  "video-jeans-outfit-for-women-p1": {
-  "hook": "found",
+  "hook": "obsessed",
   "scene": "door",
-  "move": "fix",
-  "week": "2026-11-16"
+  "move": "turn",
+  "week": "2026-12-21"
  },
  "video-jeans-outfit-for-women-p2": {
   "hook": "honest",
-  "scene": "living",
-  "move": "turn",
-  "week": "2026-11-16"
+  "scene": "balcony",
+  "move": "fix",
+  "week": "2026-12-21"
  },
  "video-jeans-outfit-for-women-p3": {
-  "hook": "need",
+  "hook": "found",
   "scene": "bedroom",
-  "move": "spin",
-  "week": "2026-11-16"
+  "move": "walk",
+  "week": "2026-12-21"
  },
  "video-jeans-outfit-for-women-p4": {
-  "hook": "rate",
-  "scene": "balcony",
-  "move": "walk",
-  "week": "2026-11-16"
+  "hook": "obsessed",
+  "scene": "living",
+  "move": "wink",
+  "week": "2026-12-21"
  },
  "video-jeans-outfit-for-women-p5": {
   "hook": "rate",
-  "scene": "door",
-  "move": "fix",
-  "week": "2026-11-16"
+  "scene": "lift",
+  "move": "turn",
+  "week": "2026-12-21"
  },
  "video-jeans-outfit-for-women-p6": {
-  "hook": "honest",
-  "scene": "lift",
-  "move": "wink",
-  "week": "2026-11-16"
+  "hook": "need",
+  "scene": "door",
+  "move": "spin",
+  "week": "2026-12-21"
  },
  "video-jeans-outfit-for-women-p7": {
-  "hook": "need",
-  "scene": "living",
-  "move": "turn",
-  "week": "2026-11-16"
+  "hook": "honest",
+  "scene": "balcony",
+  "move": "fix",
+  "week": "2026-12-21"
  },
  "video-jeans-outfit-for-women-p8": {
   "hook": "obsessed",
   "scene": "bedroom",
-  "move": "fix",
-  "week": "2026-11-16"
+  "move": "walk",
+  "week": "2026-12-21"
  },
  "video-sunglasses-for-women-p1": {
-  "hook": "found",
-  "scene": "balcony",
-  "week": "2026-11-16"
+  "hook": "rate",
+  "scene": "living",
+  "week": "2026-12-21"
  },
  "video-sunglasses-for-women-p2": {
   "hook": "found",
   "scene": "lift",
-  "week": "2026-11-16"
+  "week": "2026-12-21"
  },
  "video-sunglasses-for-women-p3": {
-  "hook": "need",
-  "scene": "living",
-  "week": "2026-11-16"
+  "hook": "obsessed",
+  "scene": "balcony",
+  "week": "2026-12-21"
  },
  "video-sunglasses-for-women-p4": {
   "hook": "honest",
-  "scene": "bedroom",
-  "week": "2026-11-16"
+  "scene": "door",
+  "week": "2026-12-21"
  },
  "video-sunglasses-for-women-p5": {
   "hook": "rate",
-  "scene": "door",
-  "week": "2026-11-16"
+  "scene": "bedroom",
+  "week": "2026-12-21"
  },
  "video-sunglasses-for-women-p6": {
   "hook": "obsessed",
-  "scene": "balcony",
-  "week": "2026-11-16"
+  "scene": "living",
+  "week": "2026-12-21"
  },
  "video-perfumes-for-women-p1": {
   "hook": "found",
@@ -1137,5 +1137,217 @@
   "scene": "bedroom",
   "move": "turn",
   "week": "2026-12-14"
+ },
+ "video-dresses-p1": {
+  "hook": "need",
+  "scene": "door",
+  "move": "turn",
+  "week": "2026-12-21"
+ },
+ "video-dresses-p2": {
+  "hook": "honest",
+  "scene": "bedroom",
+  "move": "wink",
+  "week": "2026-12-21"
+ },
+ "video-dresses-p3": {
+  "hook": "rate",
+  "scene": "balcony",
+  "move": "turn",
+  "week": "2026-12-21"
+ },
+ "video-dresses-p4": {
+  "hook": "obsessed",
+  "scene": "living",
+  "move": "spin",
+  "week": "2026-12-21"
+ },
+ "video-dresses-p5": {
+  "hook": "need",
+  "scene": "lift",
+  "move": "wink",
+  "week": "2026-12-21"
+ },
+ "video-dresses-p6": {
+  "hook": "found",
+  "scene": "door",
+  "move": "walk",
+  "week": "2026-12-21"
+ },
+ "video-dresses-p7": {
+  "hook": "honest",
+  "scene": "balcony",
+  "move": "fix",
+  "week": "2026-12-21"
+ },
+ "video-dresses-p8": {
+  "hook": "need",
+  "scene": "bedroom",
+  "move": "spin",
+  "week": "2026-12-21"
+ },
+ "video-heels-for-women-p1": {
+  "hook": "need",
+  "scene": "lift",
+  "week": "2026-12-21"
+ },
+ "video-heels-for-women-p2": {
+  "hook": "found",
+  "scene": "door",
+  "week": "2026-12-21"
+ },
+ "video-heels-for-women-p3": {
+  "hook": "honest",
+  "scene": "balcony",
+  "week": "2026-12-21"
+ },
+ "video-heels-for-women-p4": {
+  "hook": "found",
+  "scene": "bedroom",
+  "week": "2026-12-21"
+ },
+ "video-heels-for-women-p5": {
+  "hook": "obsessed",
+  "scene": "living",
+  "week": "2026-12-21"
+ },
+ "video-heels-for-women-p6": {
+  "hook": "rate",
+  "scene": "lift",
+  "week": "2026-12-21"
+ },
+ "video-heels-for-women-p7": {
+  "hook": "need",
+  "scene": "door",
+  "week": "2026-12-21"
+ },
+ "video-heels-for-women-p8": {
+  "hook": "honest",
+  "scene": "balcony",
+  "week": "2026-12-21"
+ },
+ "video-sneakers-for-women-p1": {
+  "hook": "rate",
+  "scene": "bedroom",
+  "week": "2026-12-21"
+ },
+ "video-sneakers-for-women-p2": {
+  "hook": "obsessed",
+  "scene": "living",
+  "week": "2026-12-21"
+ },
+ "video-sneakers-for-women-p3": {
+  "hook": "need",
+  "scene": "door",
+  "week": "2026-12-21"
+ },
+ "video-sneakers-for-women-p4": {
+  "hook": "honest",
+  "scene": "lift",
+  "week": "2026-12-21"
+ },
+ "video-sneakers-for-women-p5": {
+  "hook": "found",
+  "scene": "bedroom",
+  "week": "2026-12-21"
+ },
+ "video-sneakers-for-women-p6": {
+  "hook": "rate",
+  "scene": "balcony",
+  "week": "2026-12-21"
+ },
+ "video-sneakers-for-women-p7": {
+  "hook": "need",
+  "scene": "living",
+  "week": "2026-12-21"
+ },
+ "video-sneakers-for-women-p8": {
+  "hook": "found",
+  "scene": "lift",
+  "week": "2026-12-21"
+ },
+ "reel-2026-12-21-men-puffer-jacket-winter-fit": {
+  "hook": "tip",
+  "scene": "balcony",
+  "move": "turn",
+  "week": "2026-12-21"
+ },
+ "reel-2026-12-21-women-puffer-jacket-joggers": {
+  "hook": "cute",
+  "scene": "bedroom",
+  "move": "wink",
+  "week": "2026-12-21"
+ },
+ "reel-2026-12-21-men-polo-straight-jeans": {
+  "hook": "honest",
+  "scene": "living",
+  "move": "spin",
+  "week": "2026-12-21"
+ },
+ "reel-2026-12-21-women-maxi-dress-denim-jacket": {
+  "hook": "cute",
+  "scene": "balcony",
+  "move": "turn",
+  "week": "2026-12-21"
+ },
+ "reel-2026-12-21-men-kurta-pyjama-wedding-look": {
+  "hook": "occasion",
+  "scene": "door",
+  "move": "fix",
+  "week": "2026-12-21"
+ },
+ "reel-2026-12-21-women-co-ord-set-brunch-look": {
+  "hook": "cute",
+  "scene": "bedroom",
+  "move": "wink",
+  "week": "2026-12-21"
+ },
+ "reel-2026-12-21-men-maroon-henley-baggy-jeans": {
+  "hook": "clean",
+  "scene": "living",
+  "move": "walk",
+  "week": "2026-12-21"
+ },
+ "reel-2026-12-21-women-oversized-sweatshirt-biker-shorts": {
+  "hook": "pov",
+  "scene": "lift",
+  "move": "spin",
+  "week": "2026-12-21"
+ },
+ "reel-2026-12-21-men-korean-pants-oversized-shirt": {
+  "hook": "rate",
+  "scene": "balcony",
+  "move": "turn",
+  "week": "2026-12-21"
+ },
+ "reel-2026-12-21-women-saree-sangeet-look": {
+  "hook": "tip",
+  "scene": "door",
+  "move": "walk",
+  "week": "2026-12-21"
+ },
+ "reel-2026-12-21-men-racing-jacket-street-look": {
+  "hook": "honest",
+  "scene": "bedroom",
+  "move": "wink",
+  "week": "2026-12-21"
+ },
+ "reel-2026-12-21-men-suede-jacket-black-trousers": {
+  "hook": "pov",
+  "scene": "living",
+  "move": "fix",
+  "week": "2026-12-21"
+ },
+ "reel-2026-12-21-men-flannel-shirt-layered-look": {
+  "hook": "occasion",
+  "scene": "lift",
+  "move": "turn",
+  "week": "2026-12-21"
+ },
+ "reel-2026-12-21-men-oversized-sweatshirt-cargo-pants": {
+  "hook": "clean",
+  "scene": "door",
+  "move": "spin",
+  "week": "2026-12-21"
  }
 }
