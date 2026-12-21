@@ -1916,5 +1916,117 @@
   "page": "https://harshhaldankar.github.io/Getyourdeal/looks/2026-12-21-women-puffer-jacket-joggers/",
   "at": "2026-12-21T13:06+05:30",
   "pin_day": "2026-12-21"
+ },
+ {
+  "id": "2026-12-21-men-kurta-pyjama-wedding-look",
+  "name": "Kurta Pyjama Wedding Look",
+  "gender": "men",
+  "board": "Indian Ethnic Wear & Wedding Guest Outfits",
+  "searches": [
+   "silk kurta men",
+   "churidar men",
+   "nehru jacket men",
+   "mojari men"
+  ],
+  "pieces": [
+   {
+    "what": "ivory silk kurta",
+    "search": "silk kurta men",
+    "myntra": "https://myntr.it/eR8aqXR",
+    "amazon": "https://www.amazon.in/s?k=silk+kurta+men&tag=getyourdeal00-21"
+   },
+   {
+    "what": "ivory churidar",
+    "search": "churidar men",
+    "myntra": "https://myntr.it/ohDFzGe",
+    "amazon": "https://www.amazon.in/s?k=churidar+men&tag=getyourdeal00-21"
+   },
+   {
+    "what": "maroon embroidered nehru jacket",
+    "search": "nehru jacket men",
+    "myntra": "https://myntr.it/Wo68R09",
+    "amazon": "https://www.amazon.in/s?k=nehru+jacket+men&tag=getyourdeal00-21"
+   },
+   {
+    "what": "tan mojaris",
+    "search": "mojari men",
+    "myntra": "https://myntr.it/4WH3A7z",
+    "amazon": "https://www.amazon.in/s?k=mojari+men&tag=getyourdeal00-21"
+   }
+  ],
+  "image": "docs/looks/2026-12-21-men-kurta-pyjama-wedding-look/pin.jpg",
+  "page": "https://harshhaldankar.github.io/Getyourdeal/looks/2026-12-21-men-kurta-pyjama-wedding-look/",
+  "at": "2026-12-21T17:06+05:30",
+  "pin_day": "2026-12-22"
+ },
+ {
+  "id": "2026-12-21-men-polo-straight-jeans",
+  "name": "Polo + Straight Jeans",
+  "gender": "men",
+  "board": "Men's Outfit Ideas",
+  "searches": [
+   "knitted polo men",
+   "straight fit jeans men",
+   "white sneakers men"
+  ],
+  "pieces": [
+   {
+    "what": "navy knitted polo t-shirt",
+    "search": "knitted polo men",
+    "myntra": "https://myntr.it/mAy0ERD",
+    "amazon": "https://www.amazon.in/s?k=knitted+polo+men&tag=getyourdeal00-21"
+   },
+   {
+    "what": "light blue straight-fit jeans",
+    "search": "straight fit jeans men",
+    "myntra": "https://myntr.it/f4E9Nxk",
+    "amazon": "https://www.amazon.in/s?k=straight+fit+jeans+men&tag=getyourdeal00-21"
+   },
+   {
+    "what": "white sneakers",
+    "search": "white sneakers men",
+    "myntra": "https://myntr.it/JcnjBFQ",
+    "amazon": "https://www.amazon.in/s?k=white+sneakers+men&tag=getyourdeal00-21"
+   }
+  ],
+  "image": "docs/looks/2026-12-21-men-polo-straight-jeans/pin.jpg",
+  "page": "https://harshhaldankar.github.io/Getyourdeal/looks/2026-12-21-men-polo-straight-jeans/",
+  "at": "2026-12-21T17:06+05:30",
+  "pin_day": "2026-12-22"
+ },
+ {
+  "id": "2026-12-21-women-maxi-dress-denim-jacket",
+  "name": "Maxi Dress + Denim Jacket",
+  "gender": "women",
+  "board": "Outfit Ideas for Women",
+  "searches": [
+   "floral maxi dress",
+   "denim jacket women",
+   "white sneakers women"
+  ],
+  "pieces": [
+   {
+    "what": "floral maxi dress",
+    "search": "floral maxi dress",
+    "myntra": "https://myntr.it/Ms4h7MP",
+    "amazon": "https://www.amazon.in/s?k=floral+maxi+dress&tag=getyourdeal00-21"
+   },
+   {
+    "what": "light denim jacket",
+    "search": "denim jacket women",
+    "myntra": "https://myntr.it/sDQZPKh",
+    "amazon": "https://www.amazon.in/s?k=denim+jacket+women&tag=getyourdeal00-21"
+   },
+   {
+    "what": "white sneakers",
+    "search": "white sneakers women",
+    "myntra": "https://myntr.it/cJretdd",
+    "amazon": "https://www.amazon.in/s?k=white+sneakers+women&tag=getyourdeal00-21"
+   }
+  ],
+  "image": "docs/looks/2026-12-21-women-maxi-dress-denim-jacket/pin.jpg",
+  "page": "https://harshhaldankar.github.io/Getyourdeal/looks/2026-12-21-women-maxi-dress-denim-jacket/",
+  "at": "2026-12-21T17:06+05:30",
+  "pin_day": "2026-12-23"
  }
 ]
