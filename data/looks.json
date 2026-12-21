@@ -1874,5 +1874,47 @@
   "page": "https://harshhaldankar.github.io/Getyourdeal/looks/2026-12-21-men-puffer-jacket-winter-fit/",
   "at": "2026-12-21T12:06+05:30",
   "pin_day": "2026-12-21"
+ },
+ {
+  "id": "2026-12-21-women-puffer-jacket-joggers",
+  "name": "Puffer Jacket + Joggers",
+  "gender": "women",
+  "board": "Outfit Ideas for Women",
+  "searches": [
+   "puffer jacket women",
+   "joggers women",
+   "white sneakers women",
+   "beanie women"
+  ],
+  "pieces": [
+   {
+    "what": "cream puffer jacket",
+    "search": "puffer jacket women",
+    "myntra": "https://myntr.it/Lb12Ocx",
+    "amazon": "https://www.amazon.in/s?k=puffer+jacket+women&tag=getyourdeal00-21"
+   },
+   {
+    "what": "grey joggers",
+    "search": "joggers women",
+    "myntra": "https://myntr.it/814ZX7G",
+    "amazon": "https://www.amazon.in/s?k=joggers+women&tag=getyourdeal00-21"
+   },
+   {
+    "what": "white sneakers",
+    "search": "white sneakers women",
+    "myntra": "https://myntr.it/cJretdd",
+    "amazon": "https://www.amazon.in/s?k=white+sneakers+women&tag=getyourdeal00-21"
+   },
+   {
+    "what": "beige beanie",
+    "search": "beanie women",
+    "myntra": "https://myntr.it/u6KByaW",
+    "amazon": "https://www.amazon.in/s?k=beanie+women&tag=getyourdeal00-21"
+   }
+  ],
+  "image": "docs/looks/2026-12-21-women-puffer-jacket-joggers/pin.jpg",
+  "page": "https://harshhaldankar.github.io/Getyourdeal/looks/2026-12-21-women-puffer-jacket-joggers/",
+  "at": "2026-12-21T13:06+05:30",
+  "pin_day": "2026-12-21"
  }
 ]
