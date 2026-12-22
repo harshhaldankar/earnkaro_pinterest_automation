@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:34+05:30",
+ "updated": "2026-12-22T16:29+05:30",
  "posts": {
   "pinterest": 42,
   "instagram": 25
@@ -7,12 +7,12 @@
  "weights": {
   "format": {
    "deal pin": {
-    "weight": 1.34,
+    "weight": 1.33,
     "posts": 19,
     "avg": 1.42
    },
    "outfit pin": {
-    "weight": 0.71,
+    "weight": 0.72,
     "posts": 23,
     "avg": 0.65
    },
@@ -31,7 +31,7 @@
    "clothing": {
     "weight": 1.11,
     "posts": 53,
-    "avg": 1.11
+    "avg": 1.12
    },
    "bag": {
     "weight": 0.77,
@@ -56,14 +56,14 @@
     "avg": 2.83
    },
    "winter": {
-    "weight": 0.8,
+    "weight": 0.79,
     "posts": 16,
     "avg": 0.73
    },
    "everyday": {
     "weight": 0.61,
     "posts": 20,
-    "avg": 0.51
+    "avg": 0.52
    },
    "dinner date": {
     "weight": 0.84,
@@ -109,22 +109,22 @@
    "korean": {
     "weight": 1.8,
     "posts": 12,
-    "avg": 2.92
+    "avg": 2.91
    },
    "pant": {
     "weight": 1.8,
     "posts": 4,
-    "avg": 4.95
+    "avg": 4.93
    },
    "right": {
     "weight": 1.8,
     "posts": 1,
-    "avg": 18.58
+    "avg": 18.53
    },
    "now": {
     "weight": 1.8,
     "posts": 1,
-    "avg": 18.58
+    "avg": 18.53
    },
    "maroon": {
     "weight": 0.94,
@@ -134,7 +134,7 @@
    "henley": {
     "weight": 0.95,
     "posts": 3,
-    "avg": 0.86
+    "avg": 0.85
    },
    "baggy": {
     "weight": 0.96,
@@ -142,7 +142,7 @@
     "avg": 0.89
    },
    "jeans": {
-    "weight": 0.86,
+    "weight": 0.85,
     "posts": 10,
     "avg": 0.78
    },
@@ -194,7 +194,7 @@
    "pants": {
     "weight": 1.12,
     "posts": 10,
-    "avg": 1.18
+    "avg": 1.17
    },
    "puffer": {
     "weight": 0.79,
@@ -202,7 +202,7 @@
     "avg": 0.69
    },
    "jacket": {
-    "weight": 0.83,
+    "weight": 0.84,
     "posts": 18,
     "avg": 0.79
    },
@@ -357,9 +357,9 @@
     "avg": 0.66
    },
    "dress": {
-    "weight": 0.8,
+    "weight": 0.81,
     "posts": 5,
-    "avg": 0.6
+    "avg": 0.62
    },
    "office": {
     "weight": 0.94,
@@ -402,14 +402,14 @@
     "avg": 0.82
    },
    "anarkali": {
-    "weight": 0.84,
+    "weight": 0.83,
     "posts": 3,
     "avg": 0.56
    },
    "guest": {
     "weight": 0.88,
     "posts": 2,
-    "avg": 0.59
+    "avg": 0.58
    },
    "biker": {
     "weight": 0.94,
@@ -472,17 +472,17 @@
     "avg": 0.44
    },
    "maxi": {
-    "weight": 0.82,
+    "weight": 0.83,
     "posts": 4,
-    "avg": 0.59
+    "avg": 0.61
    },
    "denim": {
-    "weight": 0.82,
+    "weight": 0.83,
     "posts": 4,
-    "avg": 0.59
+    "avg": 0.61
    },
    "flannel": {
-    "weight": 0.83,
+    "weight": 0.82,
     "posts": 4,
     "avg": 0.61
    },
@@ -670,7 +670,7 @@
    "dim": "words",
    "value": "pant",
    "weight": 1.8,
-   "text": "\"pant\": 5.0x the average over 4 posts"
+   "text": "\"pant\": 4.9x the average over 4 posts"
   },
   {
    "kind": "weak",
@@ -690,7 +690,7 @@
    "kind": "works",
    "dim": "format",
    "value": "deal pin",
-   "weight": 1.34,
+   "weight": 1.33,
    "text": "Deal pins: 1.4x the average over 19 posts"
   },
   {
@@ -704,7 +704,7 @@
    "kind": "weak",
    "dim": "format",
    "value": "outfit pin",
-   "weight": 0.71,
+   "weight": 0.72,
    "text": "Outfit pins: 0.7x the average over 23 posts (shown less next week)"
   },
   {
