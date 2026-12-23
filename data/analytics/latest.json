@@ -1,24 +1,18 @@
 {
  "summary": {
-  "impressions": 4901.0,
-  "engagements": 86.0,
+  "impressions": 4895.0,
+  "engagements": 85.0,
   "outbound_clicks": 4.0,
   "saves": 3.0,
   "days": 30
  },
  "deltas": {
-  "impression": 2.0511,
-  "engagement": 0.0617,
+  "impression": 2.0385,
+  "engagement": 0.0366,
   "outboundClick": -0.8667,
   "save": null
  },
  "daily": [
-  {
-   "date": "2026-11-22",
-   "impressions": 28.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
   {
    "date": "2026-11-23",
    "impressions": 0.0,
@@ -195,7 +189,13 @@
   },
   {
    "date": "2026-12-22",
-   "impressions": 7.0,
+   "impressions": 26.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-23",
+   "impressions": 3.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -203,9 +203,9 @@
  "boards": [
   {
    "name": "Social",
-   "pins": 11,
+   "pins": 12,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 4459.0,
+   "impressions": 4479.0,
    "engagements": 62.0,
    "pin_clicks": 59.0,
    "outbound_clicks": 1.0,
@@ -225,37 +225,37 @@
    "name": "Men's Outfit Ideas",
    "pins": 49,
    "url": "/getyourdeal45/mens-outfit-ideas/",
-   "impressions": 124.0,
-   "engagements": 7.0,
-   "pin_clicks": 5.0,
+   "impressions": 116.0,
+   "engagements": 6.0,
+   "pin_clicks": 4.0,
    "outbound_clicks": 2.0,
-   "saves": 0.0
-  },
-  {
-   "name": "Indian Ethnic Wear & Wedding Guest Outfits",
-   "pins": 47,
-   "url": "/getyourdeal45/indian-ethnic-wear-wedding-guest-outfits/",
-   "impressions": 56.0,
-   "engagements": 3.0,
-   "pin_clicks": 2.0,
-   "outbound_clicks": 1.0,
    "saves": 0.0
   },
   {
    "name": "Outfit Ideas for Women",
    "pins": 25,
    "url": "/getyourdeal45/outfit-ideas-for-women/",
-   "impressions": 52.0,
+   "impressions": 51.0,
    "engagements": 4.0,
    "pin_clicks": 3.0,
    "outbound_clicks": 0.0,
    "saves": 1.0
   },
   {
+   "name": "Indian Ethnic Wear & Wedding Guest Outfits",
+   "pins": 47,
+   "url": "/getyourdeal45/indian-ethnic-wear-wedding-guest-outfits/",
+   "impressions": 46.0,
+   "engagements": 3.0,
+   "pin_clicks": 2.0,
+   "outbound_clicks": 1.0,
+   "saves": 0.0
+  },
+  {
    "name": "Shoes & Sneaker Outfits",
    "pins": 14,
    "url": "/getyourdeal45/shoes-sneaker-outfits/",
-   "impressions": 21.0,
+   "impressions": 16.0,
    "engagements": 0.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
@@ -265,7 +265,7 @@
    "name": "Jewellery & Accessories Ideas",
    "pins": 12,
    "url": "/getyourdeal45/jewellery-accessories-ideas/",
-   "impressions": 16.0,
+   "impressions": 14.0,
    "engagements": 2.0,
    "pin_clicks": 2.0,
    "outbound_clicks": 0.0,
@@ -297,7 +297,7 @@
    "id": "1096837684290411350",
    "title": "",
    "link": "",
-   "impressions": 3300.0,
+   "impressions": 3343.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -306,7 +306,7 @@
    "id": "1096837684290007288",
    "title": "",
    "link": "",
-   "impressions": 586.0,
+   "impressions": 585.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -342,7 +342,7 @@
    "id": "1096837684289837151",
    "title": "",
    "link": "",
-   "impressions": 28.0,
+   "impressions": 27.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -402,24 +402,6 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289186530",
-   "title": "Korean Pant for Men · Under ₹699 today",
-   "link": "",
-   "impressions": 7.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684290018760",
-   "title": "Grey Sweatshirt + Black Baggy Jeans | Outfit idea for men",
-   "link": "",
-   "impressions": 7.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
    "id": "1096837684290276024",
    "title": "Kurti Designs Latest: Anouk Women Pink & Mustard Yellow Printed Straight Kurta ₹559",
    "link": "",
@@ -438,8 +420,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290030064",
-   "title": "Sneakers for Women: Red Tape Women Black Mesh Mid-Top Walking Shoes ₹1,536",
+   "id": "1096837684290429254",
+   "title": "Wide-Leg Jeans + Cropped Cardigan | Outfit idea for women",
    "link": "",
    "impressions": 6.0,
    "pin_clicks": 0.0,
@@ -449,15 +431,6 @@
   {
    "id": "1096837684290114941",
    "title": "Heels for Women: Chumbak Women Brown & White Comfort Sandals ₹1,356",
-   "link": "",
-   "impressions": 6.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684290429254",
-   "title": "Wide-Leg Jeans + Cropped Cardigan | Outfit idea for women",
    "link": "",
    "impressions": 6.0,
    "pin_clicks": 0.0,
@@ -501,6 +474,15 @@
    "saves": 0.0
   },
   {
+   "id": "1096837684290018760",
+   "title": "Grey Sweatshirt + Black Baggy Jeans | Outfit idea for men",
+   "link": "",
+   "impressions": 6.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
    "id": "1096837684290134671",
    "title": "Korean Pants + Oversized Shirt | Outfit idea for women",
    "link": "",
@@ -512,15 +494,6 @@
   {
    "id": "1096837684290295196",
    "title": "Kurta Pyjama Wedding Look | Outfit idea for men",
-   "link": "",
-   "impressions": 6.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684290024365",
-   "title": "Anarkali Wedding Guest Look | Outfit idea for women",
    "link": "",
    "impressions": 6.0,
    "pin_clicks": 0.0,
@@ -546,17 +519,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290052099",
-   "title": "Oversized Sweatshirt + Cargo Pants | Outfit idea for men",
-   "link": "",
-   "impressions": 6.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684289949152",
-   "title": "Shirt Outfit Men Casual: MUFTI Checked Slim Fit Shirt with Flap Pockets ₹2,099",
+   "id": "1096837684290030064",
+   "title": "Sneakers for Women: Red Tape Women Black Mesh Mid-Top Walking Shoes ₹1,536",
    "link": "",
    "impressions": 5.0,
    "pin_clicks": 0.0,
@@ -591,8 +555,26 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289939700",
-   "title": "Flannel Shirt Layered Look | Outfit idea for men",
+   "id": "1096837684290024365",
+   "title": "Anarkali Wedding Guest Look | Outfit idea for women",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290052099",
+   "title": "Oversized Sweatshirt + Cargo Pants | Outfit idea for men",
+   "link": "",
+   "impressions": 5.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289949152",
+   "title": "Shirt Outfit Men Casual: MUFTI Checked Slim Fit Shirt with Flap Pockets ₹2,099",
    "link": "",
    "impressions": 4.0,
    "pin_clicks": 0.0,
@@ -609,15 +591,6 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289703619",
-   "title": "Kurti Designs Latest: Anouk Women Red & Green Printed A-Line Kurta ₹594",
-   "link": "",
-   "impressions": 4.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
    "id": "1096837684291963500",
    "title": "Maxi Dress + Denim Jacket | Outfit idea for women",
    "link": "",
@@ -627,17 +600,17 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289944606",
-   "title": "Puffer Jacket Winter Fit | Outfit idea for men",
+   "id": "1096837684289939700",
+   "title": "Flannel Shirt Layered Look | Outfit idea for men",
    "link": "",
-   "impressions": 4.0,
+   "impressions": 3.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
   {
-   "id": "1096837684289703508",
-   "title": "Korean Pants + Oversized Shirt | Outfit idea for women",
+   "id": "1096837684289186530",
+   "title": "Korean Pant for Men · Under ₹699 today",
    "link": "",
    "impressions": 3.0,
    "pin_clicks": 0.0,
@@ -654,6 +627,15 @@
    "saves": 0.0
   },
   {
+   "id": "1096837684289703619",
+   "title": "Kurti Designs Latest: Anouk Women Red & Green Printed A-Line Kurta ₹594",
+   "link": "",
+   "impressions": 3.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
    "id": "1096837684291902238",
    "title": "Shirt Outfit Men Winter: 7 Picks from ₹587",
    "link": "",
@@ -663,8 +645,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289703724",
-   "title": "Handbags 2026: Mast & Harbour Navy Shoulder Bag ₹1,682",
+   "id": "1096837684289944606",
+   "title": "Puffer Jacket Winter Fit | Outfit idea for men",
    "link": "",
    "impressions": 3.0,
    "pin_clicks": 0.0,
@@ -690,8 +672,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290852966",
-   "title": "Sunglasses for Women: 6 Picks from ₹679",
+   "id": "1096837684291897561",
+   "title": "Handbags 2026: 8 Picks from ₹1,199",
    "link": "",
    "impressions": 2.0,
    "pin_clicks": 0.0,
@@ -699,8 +681,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289183684",
-   "title": "Korean Pant for Men · Under ₹699 today",
+   "id": "1096837684291980788",
+   "title": "Kurti Designs Latest: 8 Picks from ₹399",
    "link": "",
    "impressions": 2.0,
    "pin_clicks": 0.0,
@@ -708,8 +690,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289372732",
-   "title": "T-shirt Outfit Men 2026: Roadster Men Brown & Black Striped Polo Collar T-shirt ₹439",
+   "id": "1096837684290857704",
+   "title": "Jeans Outfit for Women: 8 Picks from ₹769",
    "link": "",
    "impressions": 2.0,
    "pin_clicks": 0.0,
@@ -717,8 +699,26 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684289383468",
-   "title": "Shirt Outfit Men Casual: ARROW Slim Fit Chambray Shirt ₹2,199",
+   "id": "1096837684291337696",
+   "title": "Wedding Guest Dress: 8 Picks from ₹399",
+   "link": "",
+   "impressions": 2.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684291810846",
+   "title": "Wedding Guest Dress: W omen Mustard Yellow Yoke Design Straight Kurta ₹599",
+   "link": "",
+   "impressions": 2.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684290930598",
+   "title": "Watches for Women: 8 Picks from ₹1,239",
    "link": "",
    "impressions": 2.0,
    "pin_clicks": 0.0,
@@ -745,8 +745,8 @@
   }
  ],
  "audience": {
-  "total": 4445.0,
+  "total": 4441.0,
   "engaged": 67.0
  },
- "fetched_at": "2026-12-22T16:28+05:30"
+ "fetched_at": "2026-12-23T09:33+05:30"
 }
