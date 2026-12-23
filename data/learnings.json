@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:34+05:30",
+ "updated": "2026-12-23T16:37+05:30",
  "posts": {
   "pinterest": 42,
   "instagram": 25
@@ -22,7 +22,7 @@
     "avg": 0.6
    },
    "reel": {
-    "weight": 1.27,
+    "weight": 1.26,
     "posts": 13,
     "avg": 1.37
    }
@@ -83,7 +83,7 @@
    "brunch": {
     "weight": 0.95,
     "posts": 1,
-    "avg": 0.71
+    "avg": 0.72
    }
   },
   "style": {
@@ -369,7 +369,7 @@
    "kurta": {
     "weight": 1.04,
     "posts": 6,
-    "avg": 1.08
+    "avg": 1.07
    },
    "pyjama": {
     "weight": 1.07,
