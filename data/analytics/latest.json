@@ -1,13 +1,13 @@
 {
  "summary": {
-  "impressions": 4925.0,
-  "engagements": 86.0,
+  "impressions": 4934.0,
+  "engagements": 87.0,
   "outbound_clicks": 4.0,
   "saves": 3.0,
   "days": 30
  },
  "deltas": {
-  "impression": 2.2115,
+  "impression": 2.2121,
   "engagement": 0.1169,
   "outboundClick": -0.8621,
   "save": null
@@ -183,7 +183,7 @@
   },
   {
    "date": "2026-12-22",
-   "impressions": 26.0,
+   "impressions": 27.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
@@ -195,7 +195,7 @@
   },
   {
    "date": "2026-12-24",
-   "impressions": 5.0,
+   "impressions": 13.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,9 +205,9 @@
    "name": "Social",
    "pins": 12,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 4509.0,
-   "engagements": 63.0,
-   "pin_clicks": 60.0,
+   "impressions": 4518.0,
+   "engagements": 64.0,
+   "pin_clicks": 61.0,
    "outbound_clicks": 1.0,
    "saves": 2.0
   },
@@ -297,7 +297,7 @@
    "id": "1096837684290411350",
    "title": "",
    "link": "",
-   "impressions": 3372.0,
+   "impressions": 3363.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -420,8 +420,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290429254",
-   "title": "Wide-Leg Jeans + Cropped Cardigan | Outfit idea for women",
+   "id": "1096837684290114941",
+   "title": "Heels for Women: Chumbak Women Brown & White Comfort Sandals ₹1,356",
    "link": "",
    "impressions": 6.0,
    "pin_clicks": 0.0,
@@ -429,8 +429,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290114941",
-   "title": "Heels for Women: Chumbak Women Brown & White Comfort Sandals ₹1,356",
+   "id": "1096837684290429254",
+   "title": "Wide-Leg Jeans + Cropped Cardigan | Outfit idea for women",
    "link": "",
    "impressions": 6.0,
    "pin_clicks": 0.0,
@@ -672,8 +672,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684291897561",
-   "title": "Handbags 2026: 8 Picks from ₹1,199",
+   "id": "1096837684290842715",
+   "title": "Co-ord Set Brunch Look | Outfit idea for women",
    "link": "",
    "impressions": 2.0,
    "pin_clicks": 0.0,
@@ -690,17 +690,8 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290857704",
-   "title": "Jeans Outfit for Women: 8 Picks from ₹769",
-   "link": "",
-   "impressions": 2.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
-  {
-   "id": "1096837684291337696",
-   "title": "Wedding Guest Dress: 8 Picks from ₹399",
+   "id": "1096837684290852966",
+   "title": "Sunglasses for Women: 6 Picks from ₹679",
    "link": "",
    "impressions": 2.0,
    "pin_clicks": 0.0,
@@ -710,6 +701,15 @@
   {
    "id": "1096837684291810846",
    "title": "Wedding Guest Dress: W omen Mustard Yellow Yoke Design Straight Kurta ₹599",
+   "link": "",
+   "impressions": 2.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "id": "1096837684289703724",
+   "title": "Handbags 2026: Mast & Harbour Navy Shoulder Bag ₹1,682",
    "link": "",
    "impressions": 2.0,
    "pin_clicks": 0.0,
@@ -745,8 +745,8 @@
   }
  ],
  "audience": {
-  "total": 4472.0,
+  "total": 4488.0,
   "engaged": 68.0
  },
- "fetched_at": "2026-12-24T09:34+05:30"
+ "fetched_at": "2026-12-24T16:38+05:30"
 }
