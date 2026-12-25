@@ -1,13 +1,13 @@
 {
  "summary": {
-  "impressions": 4964.0,
+  "impressions": 4975.0,
   "engagements": 87.0,
   "outbound_clicks": 4.0,
   "saves": 3.0,
   "days": 30
  },
  "deltas": {
-  "impression": 2.2703,
+  "impression": 2.2729,
   "engagement": 0.1447,
   "outboundClick": -0.8621,
   "save": null
@@ -183,7 +183,7 @@
   },
   {
    "date": "2026-12-23",
-   "impressions": 26.0,
+   "impressions": 30.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
@@ -195,7 +195,7 @@
   },
   {
    "date": "2026-12-25",
-   "impressions": 3.0,
+   "impressions": 10.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,7 +205,7 @@
    "name": "Social",
    "pins": 12,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 4546.0,
+   "impressions": 4557.0,
    "engagements": 64.0,
    "pin_clicks": 61.0,
    "outbound_clicks": 1.0,
@@ -223,7 +223,7 @@
   },
   {
    "name": "Men's Outfit Ideas",
-   "pins": 50,
+   "pins": 51,
    "url": "/getyourdeal45/mens-outfit-ideas/",
    "impressions": 118.0,
    "engagements": 6.0,
@@ -283,7 +283,7 @@
   },
   {
    "name": "Home Decor Ideas India",
-   "pins": 11,
+   "pins": 12,
    "url": "/getyourdeal45/home-decor-ideas-india/",
    "impressions": 1.0,
    "engagements": 0.0,
@@ -297,7 +297,7 @@
    "id": "1096837684290411350",
    "title": "",
    "link": "",
-   "impressions": 3422.0,
+   "impressions": 3414.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -745,8 +745,8 @@
   }
  ],
  "audience": {
-  "total": 4487.0,
+  "total": 4519.0,
   "engaged": 68.0
  },
- "fetched_at": "2026-12-25T09:33+05:30"
+ "fetched_at": "2026-12-25T16:48+05:30"
 }
