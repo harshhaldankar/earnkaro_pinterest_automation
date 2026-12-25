@@ -1,24 +1,18 @@
 {
  "summary": {
-  "impressions": 4934.0,
+  "impressions": 4964.0,
   "engagements": 87.0,
   "outbound_clicks": 4.0,
   "saves": 3.0,
   "days": 30
  },
  "deltas": {
-  "impression": 2.2121,
-  "engagement": 0.1169,
+  "impression": 2.2703,
+  "engagement": 0.1447,
   "outboundClick": -0.8621,
   "save": null
  },
  "daily": [
-  {
-   "date": "2026-11-24",
-   "impressions": 1.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
-  },
   {
    "date": "2026-11-25",
    "impressions": 31.0,
@@ -195,7 +189,13 @@
   },
   {
    "date": "2026-12-24",
-   "impressions": 13.0,
+   "impressions": 41.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
+   "date": "2026-12-25",
+   "impressions": 3.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   }
@@ -205,7 +205,7 @@
    "name": "Social",
    "pins": 12,
    "url": "/getyourdeal45/_tpd_social/",
-   "impressions": 4518.0,
+   "impressions": 4546.0,
    "engagements": 64.0,
    "pin_clicks": 61.0,
    "outbound_clicks": 1.0,
@@ -225,7 +225,7 @@
    "name": "Men's Outfit Ideas",
    "pins": 50,
    "url": "/getyourdeal45/mens-outfit-ideas/",
-   "impressions": 116.0,
+   "impressions": 118.0,
    "engagements": 6.0,
    "pin_clicks": 4.0,
    "outbound_clicks": 2.0,
@@ -233,7 +233,7 @@
   },
   {
    "name": "Outfit Ideas for Women",
-   "pins": 25,
+   "pins": 26,
    "url": "/getyourdeal45/outfit-ideas-for-women/",
    "impressions": 51.0,
    "engagements": 4.0,
@@ -297,7 +297,7 @@
    "id": "1096837684290411350",
    "title": "",
    "link": "",
-   "impressions": 3363.0,
+   "impressions": 3422.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
@@ -384,17 +384,17 @@
    "saves": 0.0
   },
   {
-   "id": "1096837684290180971",
-   "title": "Oversized Sweatshirt + Cargo Pants | Outfit idea for men",
+   "id": "1096837684290344041",
+   "title": "Puffer Jacket Winter Fit | Outfit idea for men",
    "link": "",
-   "impressions": 9.0,
+   "impressions": 8.0,
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
   },
   {
-   "id": "1096837684290344041",
-   "title": "Puffer Jacket Winter Fit | Outfit idea for men",
+   "id": "1096837684290180971",
+   "title": "Oversized Sweatshirt + Cargo Pants | Outfit idea for men",
    "link": "",
    "impressions": 8.0,
    "pin_clicks": 0.0,
@@ -609,6 +609,15 @@
    "saves": 0.0
   },
   {
+   "id": "1096837684292119133",
+   "title": "Varsity Sweater + Beige Trousers | Outfit idea for men",
+   "link": "",
+   "impressions": 3.0,
+   "pin_clicks": 0.0,
+   "outbound_clicks": 0.0,
+   "saves": 0.0
+  },
+  {
    "id": "1096837684289186530",
    "title": "Korean Pant for Men · Under ₹699 today",
    "link": "",
@@ -733,20 +742,11 @@
    "pin_clicks": 0.0,
    "outbound_clicks": 0.0,
    "saves": 0.0
-  },
-  {
-   "id": "1096837684290770872",
-   "title": "Suede Jacket + Black Trousers | Outfit idea for men",
-   "link": "",
-   "impressions": 2.0,
-   "pin_clicks": 0.0,
-   "outbound_clicks": 0.0,
-   "saves": 0.0
   }
  ],
  "audience": {
-  "total": 4488.0,
+  "total": 4487.0,
   "engaged": 68.0
  },
- "fetched_at": "2026-12-24T16:38+05:30"
+ "fetched_at": "2026-12-25T09:33+05:30"
 }
