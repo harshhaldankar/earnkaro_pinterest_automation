@@ -311,44 +311,44 @@
   "week": "2026-11-16"
  },
  "video-makeup-looks-p1": {
-  "hook": "rate",
-  "scene": "living",
-  "week": "2026-12-07"
+  "hook": "obsessed",
+  "scene": "bedroom",
+  "week": "2026-12-28"
  },
  "video-makeup-looks-p2": {
   "hook": "honest",
   "scene": "balcony",
-  "week": "2026-12-07"
+  "week": "2026-12-28"
  },
  "video-makeup-looks-p3": {
   "hook": "need",
-  "scene": "bedroom",
-  "week": "2026-12-07"
+  "scene": "door",
+  "week": "2026-12-28"
  },
  "video-makeup-looks-p4": {
-  "hook": "found",
-  "scene": "balcony",
-  "week": "2026-12-07"
+  "hook": "rate",
+  "scene": "living",
+  "week": "2026-12-28"
  },
  "video-makeup-looks-p5": {
-  "hook": "obsessed",
+  "hook": "need",
   "scene": "door",
-  "week": "2026-12-07"
+  "week": "2026-12-28"
  },
  "video-makeup-looks-p6": {
   "hook": "obsessed",
-  "scene": "living",
-  "week": "2026-12-07"
+  "scene": "balcony",
+  "week": "2026-12-28"
  },
  "video-makeup-looks-p7": {
   "hook": "found",
   "scene": "bedroom",
-  "week": "2026-12-07"
+  "week": "2026-12-28"
  },
  "video-makeup-looks-p8": {
   "hook": "honest",
-  "scene": "door",
-  "week": "2026-12-07"
+  "scene": "living",
+  "week": "2026-12-28"
  },
  "video-saree-look-p1": {
   "hook": "found",
@@ -401,88 +401,88 @@
  "video-winter-outfits-for-men-p1": {
   "hook": "rate",
   "scene": "lift",
-  "move": "turn",
-  "week": "2026-12-07"
+  "move": "spin",
+  "week": "2026-12-28"
  },
  "video-winter-outfits-for-men-p2": {
-  "hook": "need",
-  "scene": "balcony",
-  "move": "walk",
-  "week": "2026-12-07"
- },
- "video-winter-outfits-for-men-p3": {
   "hook": "obsessed",
-  "scene": "living",
-  "move": "fix",
-  "week": "2026-12-07"
- },
- "video-winter-outfits-for-men-p4": {
-  "hook": "found",
-  "scene": "lift",
-  "week": "2026-12-07"
- },
- "video-winter-outfits-for-men-p5": {
-  "hook": "honest",
-  "scene": "bedroom",
-  "week": "2026-12-07"
- },
- "video-winter-outfits-for-men-p6": {
-  "hook": "need",
-  "scene": "door",
-  "move": "spin",
-  "week": "2026-12-07"
- },
- "video-winter-outfits-for-men-p7": {
-  "hook": "rate",
   "scene": "lift",
   "move": "turn",
-  "week": "2026-12-07"
+  "week": "2026-12-28"
+ },
+ "video-winter-outfits-for-men-p3": {
+  "hook": "found",
+  "scene": "lift",
+  "move": "fix",
+  "week": "2026-12-28"
+ },
+ "video-winter-outfits-for-men-p4": {
+  "hook": "honest",
+  "scene": "door",
+  "week": "2026-12-28"
+ },
+ "video-winter-outfits-for-men-p5": {
+  "hook": "need",
+  "scene": "balcony",
+  "week": "2026-12-28"
+ },
+ "video-winter-outfits-for-men-p6": {
+  "hook": "rate",
+  "scene": "bedroom",
+  "move": "wink",
+  "week": "2026-12-28"
+ },
+ "video-winter-outfits-for-men-p7": {
+  "hook": "found",
+  "scene": "living",
+  "move": "walk",
+  "week": "2026-12-28"
  },
  "video-winter-outfits-for-men-p8": {
-  "hook": "rate",
-  "scene": "balcony",
-  "move": "wink",
-  "week": "2026-12-07"
+  "hook": "need",
+  "scene": "lift",
+  "move": "turn",
+  "week": "2026-12-28"
  },
  "video-wall-decor-ideas-p1": {
-  "hook": "need",
-  "scene": "living",
-  "week": "2026-12-07"
+  "hook": "honest",
+  "scene": "door",
+  "week": "2026-12-28"
  },
  "video-wall-decor-ideas-p2": {
   "hook": "obsessed",
   "scene": "bedroom",
-  "week": "2026-12-07"
+  "week": "2026-12-28"
  },
  "video-wall-decor-ideas-p3": {
-  "hook": "honest",
-  "scene": "door",
-  "week": "2026-12-07"
+  "hook": "rate",
+  "scene": "balcony",
+  "week": "2026-12-28"
  },
  "video-wall-decor-ideas-p4": {
-  "hook": "found",
-  "scene": "balcony",
-  "week": "2026-12-07"
+  "hook": "obsessed",
+  "scene": "living",
+  "week": "2026-12-28"
  },
  "video-wall-decor-ideas-p5": {
   "hook": "honest",
-  "scene": "living",
-  "week": "2026-12-07"
+  "scene": "balcony",
+  "week": "2026-12-28"
  },
  "video-wall-decor-ideas-p6": {
   "hook": "need",
-  "scene": "bedroom",
-  "week": "2026-12-07"
+  "scene": "door",
+  "week": "2026-12-28"
  },
  "video-wall-decor-ideas-p7": {
-  "hook": "obsessed",
-  "scene": "door",
-  "week": "2026-12-07"
+  "hook": "found",
+  "scene": "bedroom",
+  "week": "2026-12-28"
  },
  "video-wall-decor-ideas-p8": {
-  "hook": "found",
+  "hook": "rate",
   "scene": "living",
-  "week": "2026-12-07"
+  "week": "2026-12-28"
  },
  "video-wedding-guest-dress-p1": {
   "hook": "rate",
@@ -531,50 +531,50 @@
   "week": "2026-12-07"
  },
  "video-winter-outfits-for-women-p1": {
-  "hook": "rate",
-  "scene": "lift",
+  "hook": "need",
+  "scene": "door",
   "move": "walk",
-  "week": "2026-12-07"
+  "week": "2026-12-28"
  },
  "video-winter-outfits-for-women-p2": {
-  "hook": "found",
-  "scene": "lift",
+  "hook": "rate",
+  "scene": "bedroom",
   "move": "fix",
-  "week": "2026-12-07"
+  "week": "2026-12-28"
  },
  "video-winter-outfits-for-women-p3": {
   "hook": "need",
-  "scene": "balcony",
-  "move": "spin",
-  "week": "2026-12-07"
+  "scene": "living",
+  "move": "wink",
+  "week": "2026-12-28"
  },
  "video-winter-outfits-for-women-p4": {
-  "hook": "rate",
-  "scene": "bedroom",
-  "week": "2026-12-07"
+  "hook": "found",
+  "scene": "lift",
+  "week": "2026-12-28"
  },
  "video-winter-outfits-for-women-p5": {
   "hook": "obsessed",
   "scene": "balcony",
-  "week": "2026-12-07"
+  "week": "2026-12-28"
  },
  "video-winter-outfits-for-women-p6": {
   "hook": "honest",
   "scene": "door",
   "move": "turn",
-  "week": "2026-12-07"
+  "week": "2026-12-28"
  },
  "video-winter-outfits-for-women-p7": {
-  "hook": "found",
-  "scene": "lift",
-  "move": "wink",
-  "week": "2026-12-07"
+  "hook": "rate",
+  "scene": "bedroom",
+  "move": "spin",
+  "week": "2026-12-28"
  },
  "video-winter-outfits-for-women-p8": {
-  "hook": "honest",
+  "hook": "found",
   "scene": "living",
   "move": "walk",
-  "week": "2026-12-07"
+  "week": "2026-12-28"
  },
  "reel-2026-11-23-men-kurta-pyjama-wedding-look": {
   "hook": "honest",
@@ -807,44 +807,44 @@
  "video-shirt-outfit-men-winter-p1": {
   "hook": "found",
   "scene": "balcony",
-  "move": "wink",
-  "week": "2026-12-14"
+  "move": "turn",
+  "week": "2026-12-28"
  },
  "video-shirt-outfit-men-winter-p2": {
   "hook": "need",
   "scene": "bedroom",
-  "move": "turn",
-  "week": "2026-12-14"
+  "move": "wink",
+  "week": "2026-12-28"
  },
  "video-shirt-outfit-men-winter-p3": {
-  "hook": "honest",
-  "scene": "lift",
-  "move": "fix",
-  "week": "2026-12-14"
+  "hook": "obsessed",
+  "scene": "living",
+  "move": "spin",
+  "week": "2026-12-28"
  },
  "video-shirt-outfit-men-winter-p4": {
-  "hook": "rate",
-  "scene": "living",
-  "move": "walk",
-  "week": "2026-12-14"
+  "hook": "obsessed",
+  "scene": "balcony",
+  "move": "turn",
+  "week": "2026-12-28"
  },
  "video-shirt-outfit-men-winter-p5": {
   "hook": "found",
   "scene": "door",
-  "move": "spin",
-  "week": "2026-12-14"
+  "move": "fix",
+  "week": "2026-12-28"
  },
  "video-shirt-outfit-men-winter-p6": {
-  "hook": "obsessed",
-  "scene": "balcony",
-  "move": "wink",
-  "week": "2026-12-14"
+  "hook": "need",
+  "scene": "bedroom",
+  "move": "walk",
+  "week": "2026-12-28"
  },
  "video-shirt-outfit-men-winter-p7": {
-  "hook": "need",
-  "scene": "lift",
-  "move": "turn",
-  "week": "2026-12-14"
+  "hook": "found",
+  "scene": "living",
+  "move": "wink",
+  "week": "2026-12-28"
  },
  "video-handbags-2026-p1": {
   "hook": "honest",
@@ -1349,5 +1349,135 @@
   "scene": "door",
   "move": "spin",
   "week": "2026-12-21"
+ },
+ "video-wedding-guest-looks-p1": {
+  "hook": "found",
+  "scene": "lift",
+  "move": "spin",
+  "week": "2026-12-28"
+ },
+ "video-wedding-guest-looks-p2": {
+  "hook": "need",
+  "scene": "lift",
+  "move": "wink",
+  "week": "2026-12-28"
+ },
+ "video-wedding-guest-looks-p3": {
+  "hook": "obsessed",
+  "scene": "balcony",
+  "week": "2026-12-28"
+ },
+ "video-wedding-guest-looks-p4": {
+  "hook": "honest",
+  "scene": "bedroom",
+  "move": "fix",
+  "week": "2026-12-28"
+ },
+ "video-wedding-guest-looks-p5": {
+  "hook": "rate",
+  "scene": "door",
+  "move": "walk",
+  "week": "2026-12-28"
+ },
+ "video-wedding-guest-looks-p6": {
+  "hook": "found",
+  "scene": "living",
+  "week": "2026-12-28"
+ },
+ "video-wedding-guest-looks-p7": {
+  "hook": "honest",
+  "scene": "lift",
+  "move": "turn",
+  "week": "2026-12-28"
+ },
+ "video-wedding-guest-looks-p8": {
+  "hook": "obsessed",
+  "scene": "balcony",
+  "move": "spin",
+  "week": "2026-12-28"
+ },
+ "reel-2026-12-28-men-linen-shirt-old-money-look": {
+  "hook": "tip",
+  "scene": "balcony",
+  "move": "turn",
+  "week": "2026-12-28"
+ },
+ "reel-2026-12-28-women-korean-pants-oversized-shirt": {
+  "hook": "cute",
+  "scene": "bedroom",
+  "move": "wink",
+  "week": "2026-12-28"
+ },
+ "reel-2026-12-28-men-varsity-sweater-beige-trousers": {
+  "hook": "honest",
+  "scene": "living",
+  "move": "turn",
+  "week": "2026-12-28"
+ },
+ "reel-2026-12-28-women-anarkali-wedding-guest-look": {
+  "hook": "cute",
+  "scene": "balcony",
+  "move": "spin",
+  "week": "2026-12-28"
+ },
+ "reel-2026-12-28-men-racing-jacket-street-look": {
+  "hook": "occasion",
+  "scene": "door",
+  "move": "walk",
+  "week": "2026-12-28"
+ },
+ "reel-2026-12-28-women-shirt-dress-office-look": {
+  "hook": "cute",
+  "scene": "bedroom",
+  "move": "fix",
+  "week": "2026-12-28"
+ },
+ "reel-2026-12-28-men-korean-pants-oversized-shirt": {
+  "hook": "pov",
+  "scene": "living",
+  "move": "wink",
+  "week": "2026-12-28"
+ },
+ "reel-2026-12-28-women-long-coat-winter-look": {
+  "hook": "rate",
+  "scene": "lift",
+  "move": "turn",
+  "week": "2026-12-28"
+ },
+ "reel-2026-12-28-men-grey-sweatshirt-black-baggy-jeans": {
+  "hook": "clean",
+  "scene": "balcony",
+  "move": "spin",
+  "week": "2026-12-28"
+ },
+ "reel-2026-12-28-women-lehenga-reception-look": {
+  "hook": "tip",
+  "scene": "door",
+  "move": "walk",
+  "week": "2026-12-28"
+ },
+ "reel-2026-12-28-men-flannel-shirt-layered-look": {
+  "hook": "honest",
+  "scene": "bedroom",
+  "move": "fix",
+  "week": "2026-12-28"
+ },
+ "reel-2026-12-28-men-suede-jacket-black-trousers": {
+  "hook": "clean",
+  "scene": "living",
+  "move": "wink",
+  "week": "2026-12-28"
+ },
+ "reel-2026-12-28-men-kurta-pyjama-wedding-look": {
+  "hook": "occasion",
+  "scene": "lift",
+  "move": "turn",
+  "week": "2026-12-28"
+ },
+ "reel-2026-12-28-men-maroon-henley-baggy-jeans": {
+  "hook": "pov",
+  "scene": "balcony",
+  "move": "spin",
+  "week": "2026-12-28"
  }
 }
